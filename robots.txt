@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /admin.htlm
+Disallow: /backend/
+Sitemap: https://www.upstyle-destock.fr/sitemap.xml
