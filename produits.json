@@ -7688,7 +7688,6 @@
     ]
   },
   {
-    "id": "g-star-robe-g-star",
     "nom": "Robe courte G-Star femme bleu foncé sans manches et zippée",
     "marque": "G-Star",
     "etatProduit": "Neuf avec étiquettes",
@@ -7696,18 +7695,27 @@
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Robes",
     "genre": "Femmes",
-    "taille": "",
     "prixRetail": 249,
     "prixVente": 31,
     "statut": "Disponible",
     "sku": "",
+    "gtin": "",
     "stock": 1,
     "description": "Robe G-Star pour femme, bleu foncé à l’aspect délavé, neuve avec étiquettes. Sa coupe courte et ajustée présente une encolure ronde et un haut sans manches. Une fermeture zippée sur le devant et des coutures apparentes structurent la silhouette. Des poches à l’avant et à l’arrière, ainsi que des passants à la taille, complètent le modèle.",
     "photos": [
       "photos/1005.png",
       "photos/1006.png",
       "photos/1007.jpg"
-    ]
+    ],
+    "id": "g-star-robe-g-star",
+    "variantGroupId": "g-star-robe-g-star",
+    "variantSize": "34-36",
+    "tailles": [
+      "34-36"
+    ],
+    "taille": "34-36",
+    "createdAt": "2026-11-29T22:10:55.601Z",
+    "updatedAt": "2026-11-29T22:10:55.601Z"
   },
   {
     "id": "g-star-combi-short-g-star",
