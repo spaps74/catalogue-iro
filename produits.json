@@ -6472,7 +6472,6 @@
     ]
   },
   {
-    "id": "ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes",
     "nom": "Blouson IKKS homme en cuir de chèvre kaki – Taille S – Neuf avec étiquettes",
     "marque": "IKKS",
     "etatProduit": "Neuf avec étiquettes",
@@ -6480,11 +6479,11 @@
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Blousons homme",
     "genre": "Hommes",
-    "taille": "",
     "prixRetail": 455,
     "prixVente": 85,
     "statut": "Disponible",
     "sku": "",
+    "gtin": "",
     "stock": 1,
     "description": "Ce blouson IKKS pour homme est confectionné en cuir de chèvre kaki et proposé en taille S. Sa coupe courte de style bomber présente une fermeture zippée sur le devant et deux poches latérales obliques. Le col, les poignets et la base sont finis en bord-côte.",
     "photos": [
@@ -6493,7 +6492,16 @@
       "photos/ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes-1794986278728-3.jpg",
       "photos/ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes-1794986280210-4.webp",
       "photos/ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes-1794986281959-5.jpg"
-    ]
+    ],
+    "id": "ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes",
+    "variantGroupId": "ikks-blouson-ikks-homme-en-cuir-de-chevre-kaki-taille-s-neuf-avec-etiquettes",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-11-18T07:17:55.316Z",
+    "updatedAt": "2026-11-29T22:06:38.994Z"
   },
   {
     "id": "futru-wolker-support-futrue-wolker-starlink-gen-3-ajustable-pour-montage-mural",
