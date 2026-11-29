@@ -195,12 +195,13 @@ function renderProductVariant(selected){
   const pc=discount(selected);
   const available=isAvailable(selected);
   const hasSizes=variants.some(v=>String(v.taille||'').trim());
+  const sizeTerm=/^(mode\b|v[êe]tements?$)/i.test(String(selected.categorie||'').trim())?'Taille':'Pointure';
 
   document.title=`${selected.marque?selected.marque+' - ':''}${selected.nom||'Produit'} | Upstyle Destock`;
 
   const sizeSelector=hasSizes && variants.length>1
     ? `<div style="margin:14px 0">
-        <label for="productVariantSize" style="display:block;font-weight:900;margin-bottom:7px">Choisir la pointure</label>
+        <label for="productVariantSize" style="display:block;font-weight:900;margin-bottom:7px">Choisir la ${sizeTerm.toLowerCase()}</label>
         <select id="productVariantSize" style="width:100%;max-width:260px;padding:11px;border-radius:10px;border:1px solid #ddd;background:#fff">
           ${variants.map(v=>`<option value="${esc(v.id)}" ${v.id===selected.id?'selected':''} ${isAvailable(v)?'':'disabled'}>${esc(v.taille||productSizeLabel(v)||'—')}${isAvailable(v)?'':' — Indisponible'}</option>`).join('')}
         </select>
@@ -223,13 +224,13 @@ function renderProductVariant(selected){
           <button type="button" id="questionBtn" class="quick-icon quick-question" title="Poser une question">✉</button>
           <button type="button" id="whatsappBtn" class="quick-icon quick-whatsapp" title="Partager sur WhatsApp">☏</button>
         </div>
-        <div class="meta">${esc(selected.categorie||'')}${selected.sousCategorie?` · ${esc(selected.sousCategorie)}`:''}${selected.taille?` · Pointure ${esc(selected.taille)}`:''}${selected.sku?` · Réf. ${esc(selected.sku)}`:''}</div>
+        <div class="meta">${esc(selected.categorie||'')}${selected.sousCategorie?` · ${esc(selected.sousCategorie)}`:''}${selected.taille?` · ${sizeTerm} ${esc(selected.taille)}`:''}${selected.sku?` · Réf. ${esc(selected.sku)}`:''}</div>
         ${sizeSelector}
         <div class="desc">${esc(selected.description||'Aucune description renseignée.')}</div>
         <div class="pricebox"><span class="sale">${euro(selected.prixVente)}</span>${Number(selected.prixRetail||0)>Number(selected.prixVente||0)?`<span class="retail">${euro(selected.prixRetail)}</span>`:''}${pc>0?`<span class="discount">-${pc}%</span>`:''}</div>
         <div class="stock ${available?'ok':'no'}">${available?'✓ Disponible':'Indisponible'}</div>
         <div class="actions"><button class="primary" ${available?'':'disabled'} id="addBtn">Ajouter au panier</button><a class="btn secondary" href="/">Continuer mes achats</a></div>
-        <div class="note">Livraison Mondial Relay : 4 € sous 50 €, offerte dès 50 €. Expédition sous 48 h après paiement. <a href="/informations/livraison/">Conditions de livraison</a></div><div class="note">Stock limité — chaque pointure est gérée séparément.</div>
+        <div class="note">Livraison Mondial Relay : 4 € sous 50 €, offerte dès 50 €. Expédition sous 48 h après paiement. <a href="/informations/livraison/">Conditions de livraison</a></div><div class="note">Stock limité — chaque ${sizeTerm.toLowerCase()} est gérée séparément.</div>
       </div>
     </section>`;
 
