@@ -1,0 +1,63 @@
+name: Upstyle - Publication SEO automatique
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: upstyle-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Prepare site
+        run: |
+          mkdir -p _site
+          for f in index.html produit.html admin.html admin.htlm CNAME robots.txt produits.json produits.csv marques.json assets photos upstyle-email-logo.jpg upstyle_header_logo_exact.jpg; do
+            if [ -e "$f" ]; then cp -a "$f" _site/; fi
+          done
+          touch _site/.nojekyll
+      - name: Generate SEO and Merchant XML
+        run: node scripts/generate-seo.mjs _site
+      - name: Validate XML and links
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlparse
+          root = Path('_site')
+          s = ET.parse(root/'sitemap.xml')
+          m = ET.parse(root/'merchant.xml')
+          urls = s.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')
+          assert urls and len({x.text for x in urls}) == len(urls)
+          for x in urls:
+              assert (root / urlparse(x.text).path.strip('/') / 'index.html').is_file(), x.text
+          for item in m.findall('./channel/item'):
+              for field in ('id','title','description','link','image_link','availability','price','condition'):
+                  assert item.find('{http://base.google.com/ns/1.0}'+field).text
+          print('Validated', len(urls), 'URLs and',len(m.findall('./channel/item')),'merchant items')
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
