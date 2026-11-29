@@ -621,7 +621,7 @@
     "genre": "",
     "prixRetail": 65,
     "prixVente": 35,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -638,7 +638,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T17:20:28.833Z",
-    "updatedAt": "2026-11-25T17:20:28.833Z"
+    "updatedAt": "2026-11-29T21:43:09.955Z"
   },
   {
     "nom": "Lame Blender Tm21 Accessoires Thermomix Vorwerk Pièces Lame Acier Inoxydable pour Remplacement Produits Inoxydables Accessoires",
