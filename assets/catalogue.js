@@ -124,6 +124,7 @@ let products=[],category='Tous',saleTypeFilter='',saleSubcatFilter='',saleGenreF
 let favoriteOnly=false;
 let favorites=loadFavorites();
 let paypalReady=false;
+let paypalShippingReady=false;
 const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(Number(n||0));
 const norm=s=>String(s||'')
   .toLowerCase()
@@ -1547,7 +1548,7 @@ function updateCart(){
   document.getElementById('cartShipping').textContent=cart.length?(cartShippingAmount()?euro(cartShippingAmount()):'Offerte'):'—';
   document.getElementById('cartTotal').textContent=euro(cartTotalAmount());
   const shippingNote=document.getElementById('shippingPaymentNote');
-  if(shippingNote)shippingNote.hidden=!cartShippingAmount();
+  if(shippingNote)shippingNote.hidden=!cartShippingAmount()||paypalShippingReady;
 }
 const MONDIAL_RELAY_KEY='upstyle_mondial_relay_point';
 
@@ -1709,6 +1710,8 @@ async function loadPayPal(){
     if(!r.ok) throw new Error(await r.text());
     const cfg=await r.json();
     if(!cfg.clientId) throw new Error('Client ID PayPal absent.');
+    paypalShippingReady=cfg.shippingPolicy==='mondial-relay-fr-4-under-50-v1';
+    updateCart();
 
     await new Promise((resolve,reject)=>{
       if(window.paypal){resolve();return;}
@@ -1732,7 +1735,9 @@ async function loadPayPal(){
 
         paypalMessage('Création de la commande…','info');
 
-        if(cartShippingAmount()>0) throw new Error('Pour inclure les frais de livraison, utilisez la commande par e-mail.');
+        if(cartShippingAmount()>0&&!paypalShippingReady) throw new Error('Pour inclure les frais de livraison, utilisez la commande par e-mail.');
+        const expectedTotalCents=Math.round(cartTotalAmount()*100);
+        const expectedShippingCents=Math.round(cartShippingAmount()*100);
         const response=await fetch(WORKER_URL+'/paypal/create-order',{
           method:'POST',
           headers:accountHeaders({'Content-Type':'application/json'}),
@@ -1750,6 +1755,7 @@ async function loadPayPal(){
           throw new Error(detail+debugId);
         }
         if(!data.id) throw new Error('Aucun identifiant de commande PayPal. Réponse: '+parsed.raw);
+        if(paypalShippingReady && (data.currency!=='EUR'||data.totalCents!==expectedTotalCents||data.shippingCents!==expectedShippingCents)) throw new Error('Le montant confirmé par le serveur diffère du panier. Actualisez le catalogue avant de réessayer.');
         return data.id;
       },
 
