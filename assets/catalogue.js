@@ -1266,7 +1266,7 @@ function card(p){
       ? `<button class="btn add" onclick="details('${p.id}')">Choisir la pointure</button>`
       : `<button class="btn add" disabled aria-disabled="true">Indisponible</button>`;
 
-  return `<article class="card">
+  return `<article class="card${groupStatus==='Vendu'?' card-sold':''}">
     <div class="pic" onclick="details('${p.id}')" title="Voir le produit">
       ${img?`<img src="${img}" alt="${p.nom||''}">`:'<div class="empty">PHOTO</div>'}
       <span class="badge status ${groupStatusClass}">${groupStatus}</span>

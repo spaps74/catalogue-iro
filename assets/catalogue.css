@@ -1736,3 +1736,6 @@ body.category-focus #catalogTitle{
 /* Bouton bons plans sous la carte livraison */
 .hero-copy .shipping-banner + .hero-cta{margin-top:16px;align-self:flex-start;max-width:100%;box-sizing:border-box}
 @media(max-width:600px){.hero-copy .shipping-banner + .hero-cta{margin-top:12px}}
+
+/* Produits vendus : atténuation légère, badge et liens toujours lisibles. */
+.card.card-sold .pic img,.card.card-sold .pic .empty,.card.card-sold .info{opacity:.68;transition:opacity .18s ease}.card.card-sold{background:#f8f8f8}.card.card-sold .badge.status.status-sold{opacity:1}.card.card-sold:hover .pic img,.card.card-sold:focus-within .pic img{opacity:.85}
