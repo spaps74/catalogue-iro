@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="fr"><head><base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Upstyle Destock | Déstockage grandes marques, mode et high-tech</title><meta name="description" content="Découvrez Upstyle Destock : mode, chaussures, high-tech, maison et loisirs à prix déstockage. Boutique en ligne en Haute-Savoie."><link rel="canonical" href="https://www.upstyle-destock.fr/">
 <style>
 :root{--bg:#f5f5f3;--card:#fff;--ink:#111;--muted:#727272;--line:#e5e5e2;--yellow:#ffd600}
@@ -3258,7 +3258,7 @@ function card(p){
       </div>
       <div class="card-actions">
         ${p.marque?`<span class="brand-badge">${escapeHtml(p.marque)}</span>`:''}
-        <button class="btn details" onclick="details('${p.id}')">Voir le détail</button>
+        <a class="btn details" style="text-decoration:none;text-align:center" href="/p/${encodeURIComponent(productShareKey(p.id))}/" onclick="if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();details('${p.id}')">Voir le détail</a>
         ${cartButton}
       </div>
     </div>
@@ -3282,7 +3282,9 @@ function toggleGroupFavorite(id,event){
   updateFavoritesHeader();
 }
 
-function details(id){
+let catalogueReturnUrl=null;
+const catalogueTitle=document.title;
+function details(id,fromHistory=false){
   const requested=products.find(x=>x.id===id);
   if(!requested) return;
 
@@ -3290,6 +3292,12 @@ function details(id){
   const selected=variants.find(v=>v.id===id) || variants.find(canAddToCart) || variants[0];
   if(!selected) return;
 
+  const target='/p/'+encodeURIComponent(productShareKey(selected.id))+'/';
+  if(!fromHistory && location.pathname!==target){
+    if(catalogueReturnUrl===null){catalogueReturnUrl=location.pathname+location.search+location.hash;history.pushState({upstyleProduct:selected.id},'',target);}
+    else history.replaceState({upstyleProduct:selected.id},'',target);
+  }
+  document.title=(selected.marque?selected.marque+' — ':'')+selected.nom+' | Upstyle Destock';
   const available=canAddToCart(selected);
   const fav=variants.some(v=>isFavorite(v.id));
   const hasSizes=variants.some(v=>String(v.taille||'').trim());
@@ -3438,7 +3446,8 @@ async function sendProductQuestion(event){
   }
 }
 
-function closeDetail(){document.getElementById('detail').classList.remove('open')}
+function closeDetail(){document.getElementById('detail').classList.remove('open');document.title=catalogueTitle;if(catalogueReturnUrl!==null){const back=catalogueReturnUrl;catalogueReturnUrl=null;history.replaceState(null,'',back);}}
+window.addEventListener('popstate',()=>{const p=products.find(x=>location.pathname==='/p/'+encodeURIComponent(productShareKey(x.id))+'/');if(p){catalogueReturnUrl='/';details(p.id,true);}else{catalogueReturnUrl=null;document.getElementById('detail').classList.remove('open');document.title=catalogueTitle;}});
 function addFavoritesToCart(){
   const favProducts=products.filter(p=>isFavorite(p.id)&&canAddToCart(p));
   if(!favProducts.length) return;
