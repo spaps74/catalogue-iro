@@ -119,7 +119,7 @@ function trackVisit(){
     keepalive:true
   }).catch(()=>{});
 }
-trackVisit();
+// Mesure des visites désactivée en l’absence de consentement préalable.
 let products=[],category='Tous',saleTypeFilter='',saleSubcatFilter='',saleGenreFilter='',cart=JSON.parse(localStorage.getItem('upstyle_cart_v2')||'[]');
 let favoriteOnly=false;
 let favorites=loadFavorites();

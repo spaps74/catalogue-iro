@@ -25,7 +25,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          for f in index.html produit.html admin.html admin.htlm CNAME robots.txt produits.json produits.csv marques.json assets photos upstyle-email-logo.jpg upstyle_header_logo_exact.jpg; do
+          for f in index.html produit.html admin.html admin.htlm CNAME robots.txt produits.json produits.csv marques.json assets photos informations upstyle-email-logo.jpg upstyle_header_logo_exact.jpg; do
             if [ -e "$f" ]; then cp -a "$f" _site/; fi
           done
           touch _site/.nojekyll

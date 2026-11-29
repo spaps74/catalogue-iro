@@ -26,7 +26,7 @@ button,.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:900;cursor
 .question-modal{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:18px}.question-modal.open{display:flex}.question-box{width:min(560px,100%);background:#fff;border-radius:18px;padding:20px}.question-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.question-head h3{margin:0}.question-close{width:38px;height:38px;border:0;border-radius:50%;font-size:22px}.question-product{margin:14px 0 12px;padding:10px 12px;background:#f7f7f5;border-radius:10px;font-weight:850;font-size:13px}.question-form{display:grid;gap:10px}.question-form label{font-size:12px;font-weight:850}.question-form input,.question-form textarea{width:100%;box-sizing:border-box;border:1px solid #ddd;border-radius:10px;padding:10px;font:inherit}.question-form textarea{min-height:130px;resize:vertical}.question-form button{background:#111;color:#fff}
 @media(max-width:760px){.card{grid-template-columns:1fr}.info{padding:22px}h1{font-size:25px}.hero-img{aspect-ratio:4/3}}
 </style>
-</head>
+<link rel="stylesheet" href="/assets/legal.css"></head>
 <body>
 <header><div class="header-inner"><a class="brand" href="/">UPSTYLE<span>-DESTOCK</span></a><a class="back" href="/">Voir le catalogue</a></div></header>
 <main><div id="app" class="status">Chargement du produit…</div></main>
@@ -67,7 +67,7 @@ function trackVisit(){
     keepalive:true
   }).catch(()=>{});
 }
-trackVisit();
+// Mesure des visites désactivée en l’absence de consentement préalable.
 const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(Number(n||0));
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#039;");
 const productSizes=p=>{
@@ -297,5 +297,5 @@ async function loadProduct(){
 }
 loadProduct();
 </script>
-</body>
+<footer class="upstyle-legal"><div><strong>UPSTYLE DESTOCK</strong><p>51 allée du Cèdre, 74160 Vers, France<br>SIRET : 100 863 596 00019<br><a href="mailto:stephane@upstyle-destock.fr">stephane@upstyle-destock.fr</a> · <a href="tel:+33652623094">06 52 62 30 94</a></p></div><nav aria-label="Informations et service client"><a href="/informations/a-propos/">À propos d’Upstyle</a><a href="/informations/mentions-legales/">Mentions légales</a><a href="/informations/cgv/">Conditions générales de vente</a><a href="/informations/livraison/">Livraison et expédition</a><a href="/informations/retours/">Retours et remboursements – 14 jours</a><a href="/informations/confidentialite/">Politique de confidentialité</a><a href="/informations/contact/">Contact et service client</a></nav></footer></body>
 </html>
