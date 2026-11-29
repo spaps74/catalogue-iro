@@ -403,7 +403,7 @@ function productDiscount(p){
 }
 
 function maxCatalogueDiscount(){
-  return products.reduce((max,p)=>Math.max(max,productDiscount(p)),0);
+  return products.filter(canAddToCart).reduce((max,p)=>Math.max(max,productDiscount(p)),0);
 }
 
 function updateMaxDiscountBadges(){
