@@ -1533,7 +1533,9 @@ function setCartQty(id,value){
   }
   row.quantity=q;persistCart();updateCart();render();
 }
-function cartTotalAmount(){return cart.reduce((s,x)=>s+Number(x.prixVente||0)*cartQty(x),0)}
+function cartSubtotalAmount(){return Math.round(cart.reduce((s,x)=>s+Number(x.prixVente||0)*cartQty(x),0)*100)/100}
+function cartShippingAmount(){const subtotal=cartSubtotalAmount();return cart.length&&subtotal<50?4:0;}
+function cartTotalAmount(){return cartSubtotalAmount()+cartShippingAmount();}
 function validCartStock(){return cart.every(x=>{const p=products.find(p=>p.id===x.id);return p&&canAddToCart(p)&&cartQty(x)<=stockQty(p)})}
 function updateCart(){
   document.getElementById('cartCount').textContent=cart.reduce((n,x)=>n+cartQty(x),0);
@@ -1541,7 +1543,11 @@ function updateCart(){
     const p=products.find(p=>p.id===x.id),max=p&&canAddToCart(p)?stockQty(p):0,q=cartQty(x);
     return `<div class="cartrow"><div><b>${escapeHtml(x.marque||'')} ${escapeHtml(x.nom||'')}</b><div class="meta">${x.taille?'Taille '+escapeHtml(x.taille)+' · ':''}${euro(x.prixVente)} / unité</div><label class="quantity-picker">Quantité <input type="number" min="1" max="${Math.max(1,max)}" step="1" value="${q}" onchange="setCartQty('${escapeHtml(x.id)}',this.value)" ${max?'':'disabled'}></label>${q>max?'<div class="meta">Stock insuffisant — ajustez ou retirez cet article.</div>':''}<b>${euro(Number(x.prixVente||0)*q)}</b></div><button onclick="removeItem('${escapeHtml(x.id)}')">Retirer</button></div>`;
   }).join(''):'Panier vide';
+  document.getElementById('cartSubtotal').textContent=euro(cartSubtotalAmount());
+  document.getElementById('cartShipping').textContent=cart.length?(cartShippingAmount()?euro(cartShippingAmount()):'Offerte'):'—';
   document.getElementById('cartTotal').textContent=euro(cartTotalAmount());
+  const shippingNote=document.getElementById('shippingPaymentNote');
+  if(shippingNote)shippingNote.hidden=!cartShippingAmount();
 }
 const MONDIAL_RELAY_KEY='upstyle_mondial_relay_point';
 
@@ -1726,6 +1732,7 @@ async function loadPayPal(){
 
         paypalMessage('Création de la commande…','info');
 
+        if(cartShippingAmount()>0) throw new Error('Pour inclure les frais de livraison, utilisez la commande par e-mail.');
         const response=await fetch(WORKER_URL+'/paypal/create-order',{
           method:'POST',
           headers:accountHeaders({'Content-Type':'application/json'}),
@@ -1865,7 +1872,9 @@ function order(){
     '',
     ...cart.map((x,i)=>`${i+1}. ${x.marque||''} ${x.nom}${x.taille?' - Taille '+x.taille:''} - Quantité : ${cartQty(x)} - ${euro(x.prixVente)} / unité - Sous-total : ${euro(Number(x.prixVente||0)*cartQty(x))}`),
     '',
-    `Total : ${euro(total)}`,
+    `Sous-total articles : ${euro(cartSubtotalAmount())}`,
+    `Livraison Mondial Relay : ${euro(cartShippingAmount())}`,
+    `Total avec livraison : ${euro(total)}`,
     '',
     'Point Mondial Relay / Locker choisi :',
     relayPoint,
