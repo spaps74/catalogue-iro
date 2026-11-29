@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Alpina HAARLEM - Casque de vélo Urbain Robuste, sûr et réglable Individuellement léger pour Adulte Noir Mat 57-61",
+    "marque": "Alpina",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Casques de vélo",
+    "genre": "",
+    "prixRetail": 59,
+    "prixVente": 30,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Casque de vélo urbain Alpina HAARLEM, un accessoire robuste et sûr conçu pour les trajets en ville.\n- Type de produit : Casque\n- Marque : Alpina\n- Modèle : HAARLEM\n- Pratique : Urbain / Vélotaf\n- Taille : M (57-61 cm)\n- Univers : Mixte\n- Couleur : Noir mat\n- Caractéristiques : Réglage individuel, léger, robuste",
+    "photos": [
+      "photos/alpina-1795931756246-1.jpg",
+      "photos/alpina-1795931758286-2.jpg",
+      "photos/alpina-1795931759843-3.jpg"
+    ],
+    "id": "alpina-alpina-haarlem-casque-de-velo-urbain-robuste-sur-et-reglable-individuellement-leger-pour-adulte-noir-mat-57-61-1795931755416--taille-m",
+    "variantGroupId": "alpina-alpina-haarlem-casque-de-velo-urbain-robuste-sur-et-reglable-individuellement-leger-pour-adulte-noir-mat-57-61-1795931755416",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-11-29T05:56:01.168Z",
+    "updatedAt": "2026-11-29T05:56:01.168Z"
+  },
+  {
     "nom": "Chaussettes de compression 20-30 mmHg – 3 paires gris, violet et rose – EU 39-42",
     "marque": "Autres",
     "etatProduit": "Neuf",
