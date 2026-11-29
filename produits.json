@@ -6613,7 +6613,6 @@
     "updatedAt": "2026-11-20T02:54:24.154Z"
   },
   {
-    "id": "shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique",
     "nom": "Combinaison kigurumi unisexe Shelovely à capuche – taille unique",
     "marque": "Shelovely",
     "etatProduit": "Neuf avec étiquettes",
@@ -6621,12 +6620,12 @@
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Déguisements",
     "genre": "Mixte",
-    "taille": "Unique",
     "prixRetail": 35,
     "prixVente": 14,
     "statut": "Disponible",
     "sku": "",
-    "stock": 1,
+    "gtin": "",
+    "stock": 2,
     "description": "Cette combinaison kigurumi unisexe Shelovely à capuche est un déguisement animal pour le cosplay. Proposée en taille unique, elle est neuve avec étiquettes.",
     "photos": [
       "photos/shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique-1794940204926-1.avif",
@@ -6634,7 +6633,16 @@
       "photos/shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique-1794940207549-3.avif",
       "photos/shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique-1794940209082-4.avif",
       "photos/shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique-1794940210458-5.avif"
-    ]
+    ],
+    "id": "shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique",
+    "variantGroupId": "shelovely-combinaison-kigurumi-unisexe-shelovely-a-capuche-taille-unique-unique",
+    "variantSize": "Unique",
+    "tailles": [
+      "Unique"
+    ],
+    "taille": "Unique",
+    "createdAt": "2026-11-17T18:30:04.926Z",
+    "updatedAt": "2026-11-29T21:20:45.721Z"
   },
   {
     "nom": "uvex exxential III – Casque d’équitation Unisexe léger – Ajustement Individuel",
