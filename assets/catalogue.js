@@ -1254,6 +1254,7 @@ function card(p){
   const variants=productVariants(p);
   const availableVariants=variants.filter(canAddToCart);
   const sizes=groupSizeLabels(p);
+  const sizeTerm=inferredSaleType(p)==='Mode, Soins de la personne, Cosmétique'?'taille':'pointure';
   const pc=discountPercent(p);
   const img=p.photos?.[0]||'';
   const groupStatus=groupAvailabilityStatus(p);
@@ -1263,7 +1264,7 @@ function card(p){
   const cartButton=availableVariants.length===1
     ? `<button class="btn add" onclick="add('${availableVariants[0].id}',1)">Ajouter au panier</button>`
     : availableVariants.length>1
-      ? `<button class="btn add" onclick="details('${p.id}')">Choisir la pointure</button>`
+      ? `<button class="btn add" onclick="details('${p.id}')">Choisir la ${sizeTerm}</button>`
       : `<button class="btn add" disabled aria-disabled="true">Indisponible</button>`;
 
   return `<article class="card${groupStatus==='Vendu'?' card-sold':''}">
@@ -1275,7 +1276,7 @@ function card(p){
     </div>
     <div class="info">
       <div class="name">${p.nom}</div>
-      <div class="meta">${p.categorie||''}${sizes.length?' · Pointure'+(sizes.length>1?'s':'')+' '+sizes.join(' · '):''}${p.sku?' · Réf. '+p.sku:''}</div>
+      <div class="meta">${p.categorie||''}${sizes.length?' · '+sizeTerm[0].toUpperCase()+sizeTerm.slice(1)+(sizes.length>1?'s':'')+' '+sizes.join(' · '):''}${p.sku?' · Réf. '+p.sku:''}</div>
       <div class="desc">${p.description||''}</div>
       <div class="prices">
         ${p.prixRetail?`<span class="retail">${euro(p.prixRetail)}</span>`:''}
@@ -1327,10 +1328,11 @@ function details(id,fromHistory=false){
   const available=canAddToCart(selected);
   const fav=variants.some(v=>isFavorite(v.id));
   const hasSizes=variants.some(v=>String(v.taille||'').trim());
+  const sizeTerm=inferredSaleType(selected)==='Mode, Soins de la personne, Cosmétique'?'Taille':'Pointure';
 
   const sizeSelector=hasSizes && variants.length>1
     ? `<div class="variant-size-picker" style="margin:12px 0">
-        <label for="detailVariantSize" style="display:block;font-weight:900;margin-bottom:6px">Choisir la pointure</label>
+        <label for="detailVariantSize" style="display:block;font-weight:900;margin-bottom:6px">Choisir la ${sizeTerm.toLowerCase()}</label>
         <select id="detailVariantSize" onchange="details(this.value)" style="width:100%;max-width:240px;padding:10px;border-radius:10px;border:1px solid #ddd">
           ${variants.map(v=>{
             const label=escapeHtml(v.taille||productSizeLabel(v)||'—');
@@ -1346,13 +1348,13 @@ function details(id,fromHistory=false){
       <h2>${selected.marque? escapeHtml(selected.marque)+' — ':''}${escapeHtml(selected.nom||'')}</h2>
       <div class="detail-actions">
         <button type="button" class="detail-action favorite-btn ${fav?'active':''}" onclick="toggleGroupFavorite('${selected.id}',event)" aria-label="${fav?'Retirer des favoris':'Ajouter aux favoris'}" title="${fav?'Retirer des favoris':'Ajouter aux favoris'}">${fav?'♥':'♡'}</button>
-        <button type="button" class="detail-action detail-cart-btn" ${available?`onclick="addFromDetail('${selected.id}')"`:'disabled aria-disabled="true"'} aria-label="Ajouter au panier" title="${available?'Ajouter au panier':'Pointure indisponible'}">🛒</button>
+        <button type="button" class="detail-action detail-cart-btn" ${available?`onclick="addFromDetail('${selected.id}')"`:'disabled aria-disabled="true"'} aria-label="Ajouter au panier" title="${available?'Ajouter au panier':sizeTerm+' indisponible'}">🛒</button>
         <button type="button" class="detail-action detail-question-btn" onclick="openProductQuestion('${selected.id}')" aria-label="Poser une question sur ce produit" title="Poser une question">✉</button>
         <button type="button" class="detail-action detail-whatsapp-btn" onclick="shareProductWhatsApp('${selected.id}')" aria-label="Partager sur WhatsApp" title="Partager sur WhatsApp">☏</button>
       </div>
     </div>
     ${stateBadge(selected)}
-    <div class="meta">${escapeHtml(selected.categorie||'')}${selected.taille?' · Pointure '+escapeHtml(selected.taille):''} <span class="detail-status ${statusClass(selected)}">${escapeHtml(selected.statut||'')}</span></div>
+    <div class="meta">${escapeHtml(selected.categorie||'')}${selected.taille?' · '+sizeTerm+' '+escapeHtml(selected.taille):''} <span class="detail-status ${statusClass(selected)}">${escapeHtml(selected.statut||'')}</span></div>
     ${sizeSelector}
     <div class="detailphotos">${(selected.photos||[]).map((x,i)=>`<img src="${x}" onclick="openZoomGallery('${selected.id}',${i})" title="Cliquer pour agrandir">`).join('')}</div>
     <p class="detail-description">${escapeHtml(selected.description||'Aucune description renseignée.')}</p>
