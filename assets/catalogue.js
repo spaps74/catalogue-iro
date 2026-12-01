@@ -856,7 +856,7 @@ function setupCategoryDropdowns(){
       const button=document.createElement('button');
       button.type='button';
       button.className='subcat-btn';
-      button.style.cssText='display:flex;align-items:center;gap:8px;min-width:0;margin:0;padding:6px;border-radius:9px;text-align:left;white-space:normal;';
+      button.style.cssText='display:flex;align-items:center;gap:8px;min-width:0;min-height:58px;margin:0;padding:6px;border-radius:9px;text-align:left;white-space:normal;overflow-wrap:anywhere;';
       const photo=images.get(normSaleTxt(sub))?.photos[0];
       if(photo && sub){
         const img=document.createElement('img');
@@ -888,7 +888,8 @@ function setupCategoryDropdowns(){
       heading.textContent=label;
       heading.style.cssText='margin:14px 0 6px;font-size:14px;';
       const grid=document.createElement('div');
-      grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:6px;';
+      const columns=window.matchMedia('(max-width: 520px)').matches?2:3;
+      grid.style.cssText='display:grid;grid-template-columns:repeat('+columns+',minmax(0,1fr));gap:6px;';
       for(const sub of groups.get(label)) grid.append(option(sub,sub));
       panel.append(heading,grid);
     }
