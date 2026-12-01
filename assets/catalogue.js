@@ -789,60 +789,150 @@ function setupCategoryDropdowns(){
   const triggers=[...document.querySelectorAll('.sale-types .sale-type-btn[data-sale-category]')];
   if(!triggers.length) return;
 
+  const themes={
+    'Mode, Soins de la personne, Cosmétique':[
+      ['Hauts & vestes',/pull|sweat|t-shirt|top|bustier|veste|doudoune|manteau|blouson/],
+      ['Bas & tenues',/pantalon|jogging|short|robe|jupe|deguisement/],
+      ['Beauté & accessoires',/soin|cosmetique|chaussette|foulard|accessoire/]
+    ],
+    'Chaussures / Baskets':[
+      ['Sport & plein air',/running|randonnee|basket/],
+      ['Sandales & mules',/sandale|mule|sabot/],
+      ['Ville & habillé',/bottine|escarpin|lacets|ballerine/]
+    ],
+    'Maison, Déco, Animaux':[
+      ['Intérieur',/rangement|luminaire|decoration|cuisine/],
+      ['Jardin & bricolage',/jardin|bricolage/],
+      ['Animaux',/bete|anima/]
+    ],
+    'High-Tech':[
+      ['Protection & accessoires',/coque|housse|etui|adaptateur/],
+      ['Énergie & connexion',/power|led|starlink|usb|tesla/],
+      ['Audio, jeu & sécurité',/casque|manette|camera/]
+    ],
+    'Loisirs':[
+      ['Camping & plein air',/camping|chasse/],
+      ['Vélo & mobilité',/velo|moto|trottinette/],
+      ['Sport & équitation',/gym|equitation/]
+    ]
+  };
   const panel=document.createElement('div');
   panel.id='headerSubcategories';
   panel.hidden=true;
-  panel.style.cssText='position:fixed;z-index:1000;box-sizing:border-box;width:min(320px,calc(100vw - 16px));overflow:auto;padding:6px;border:1px solid #ddd;border-radius:12px;background:#fff;box-shadow:0 12px 30px #0003;';
+  panel.style.cssText='position:fixed;z-index:1000;box-sizing:border-box;width:min(760px,calc(100vw - 16px));overflow:auto;overscroll-behavior:contain;padding:14px;border:1px solid #e5e5e5;border-top:4px solid #ffd400;border-radius:14px;background:#fff;color:#161616;box-shadow:0 12px 30px #0003;';
   document.body.append(panel);
   let current=null;
+  let closeTimer;
 
   function close(restoreFocus=false){
+    clearTimeout(closeTimer);
     if(!current) return;
-    current.setAttribute('aria-expanded','false');
-    panel.hidden=true;
-    if(restoreFocus) current.focus();
+    const trigger=current;
     current=null;
+    trigger.setAttribute('aria-expanded','false');
+    panel.hidden=true;
+    if(restoreFocus) trigger.focus({preventScroll:true});
+  }
+  function scheduleClose(){
+    clearTimeout(closeTimer);
+    closeTimer=setTimeout(()=>{if(!panel.contains(document.activeElement)) close();},180);
   }
 
+  function open(trigger,type,subs){
+    clearTimeout(closeTimer);
+    if(current===trigger) return;
+    close();
+    current=trigger;
+    trigger.setAttribute('aria-expanded','true');
+    const groups=new Map();
+    const images=new Map();
+    for(const product of products){
+      if(inferredSaleType(product)!==type || !product.photos?.[0]) continue;
+      const key=normSaleTxt(explicitSubcategory(product));
+      const saved=images.get(key);
+      if(!saved || (!canAddToCart(saved)&&canAddToCart(product))) images.set(key,product);
+    }
+    function option(label,sub){
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='subcat-btn';
+      button.style.cssText='display:flex;align-items:center;gap:8px;min-width:0;margin:0;padding:6px;border-radius:9px;text-align:left;white-space:normal;';
+      const photo=images.get(normSaleTxt(sub))?.photos[0];
+      if(photo && sub){
+        const img=document.createElement('img');
+        img.alt='';
+        img.loading='lazy';
+        img.width=44;
+        img.height=44;
+        img.style.cssText='flex:none;border-radius:7px;object-fit:contain;background:#f5f5f5;';
+        img.src=/^(https?:)?\/\//i.test(photo)?photo:'/'+photo.replace(/^\/+/, '');
+        img.addEventListener('error',()=>img.remove(),{once:true});
+        button.append(img);
+      }
+      const title=document.createElement('span');
+      title.textContent=label;
+      button.append(title);
+      button.addEventListener('click',()=>{close(true);selectSaleType(type,trigger,sub);});
+      return button;
+    }
+    const defs=themes[type]||[];
+    for(const sub of subs){
+      const label=defs.find(([,pattern])=>pattern.test(normSaleTxt(sub)))?.[0]||'Autres sous-catégories';
+      if(!groups.has(label)) groups.set(label,[]);
+      groups.get(label).push(sub);
+    }
+    panel.replaceChildren(option(saleTypeAllLabel(type),''));
+    for(const label of [...defs.map(([label])=>label),'Autres sous-catégories']){
+      if(!groups.has(label)) continue;
+      const heading=document.createElement('h3');
+      heading.textContent=label;
+      heading.style.cssText='margin:14px 0 6px;font-size:14px;';
+      const grid=document.createElement('div');
+      grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:6px;';
+      for(const sub of groups.get(label)) grid.append(option(sub,sub));
+      panel.append(heading,grid);
+    }
+    const rect=trigger.getBoundingClientRect();
+    const viewport=document.documentElement.clientWidth;
+    panel.style.top=Math.max(8,rect.bottom+3)+'px';
+    panel.style.left=Math.max(8,Math.min(rect.left,viewport-Math.min(760,viewport-16)-8))+'px';
+    panel.style.maxHeight=Math.max(80,window.innerHeight-rect.bottom-12)+'px';
+    panel.hidden=false;
+  }
+
+  panel.addEventListener('pointerenter',()=>clearTimeout(closeTimer));
+  panel.addEventListener('pointerleave',scheduleClose);
   for(const trigger of triggers){
     const type=trigger.dataset.saleCategory;
-    if(!subcategoriesForSaleType(type).length) continue;
+    const subs=subcategoriesForSaleType(type);
+    if(!subs.length) continue;
     trigger.removeAttribute('onclick');
     trigger.setAttribute('aria-expanded','false');
     trigger.setAttribute('aria-controls',panel.id);
+    trigger.addEventListener('pointerenter',event=>{
+      if(event.pointerType==='mouse') open(trigger,type,subs);
+    });
+    trigger.addEventListener('pointerleave',event=>{
+      if(event.pointerType==='mouse') scheduleClose();
+    });
     trigger.addEventListener('click',()=>{
       if(current===trigger){close();return;}
-      close();
-      current=trigger;
-      trigger.setAttribute('aria-expanded','true');
-      panel.replaceChildren();
-      for(const sub of ['',...subcategoriesForSaleType(type)]){
-        const button=document.createElement('button');
-        button.type='button';
-        button.className='subcat-btn';
-        button.style.cssText='display:block;width:100%;margin:2px 0;text-align:left;';
-        button.textContent=sub||saleTypeAllLabel(type);
-        button.addEventListener('click',()=>{
-          close(true);
-          selectSaleType(type,trigger,sub);
-        });
-        panel.append(button);
-      }
-      const rect=trigger.getBoundingClientRect();
-      panel.style.top=Math.max(8,rect.bottom+6)+'px';
-      panel.style.left=Math.max(8,Math.min(rect.left,document.documentElement.clientWidth-Math.min(320,document.documentElement.clientWidth-16)-8))+'px';
-      panel.style.maxHeight=Math.max(80,window.innerHeight-rect.bottom-14)+'px';
-      panel.hidden=false;
+      open(trigger,type,subs);
+      panel.firstElementChild.focus({preventScroll:true});
+    });
+    trigger.addEventListener('keydown',event=>{
+      if(event.key!=='ArrowDown') return;
+      event.preventDefault();
+      open(trigger,type,subs);
       panel.firstElementChild.focus({preventScroll:true});
     });
   }
 
-  document.addEventListener('click',event=>{
-    if(current&&!current.contains(event.target)&&!panel.contains(event.target)) close();
-  });
-  document.addEventListener('focusin',event=>{
-    if(current&&!current.contains(event.target)&&!panel.contains(event.target)) close();
-  });
+  for(const name of ['click','focusin']){
+    document.addEventListener(name,event=>{
+      if(current&&!current.contains(event.target)&&!panel.contains(event.target)) close();
+    });
+  }
   document.addEventListener('keydown',event=>{
     if(current&&event.key==='Escape'){event.preventDefault();close(true);}
   });
