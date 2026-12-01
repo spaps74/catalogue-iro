@@ -225,7 +225,7 @@ async function load(){
     console.warn('Catalogue Worker indisponible, utilisation de produits.json en secours',e);
 
     const r=await fetch(
-      'produits.json?ts='+Date.now(),
+      '/produits.json?ts='+Date.now(),
       {cache:'no-store'}
     );
 
@@ -237,6 +237,7 @@ async function load(){
   }
 
   build();
+  setupCategoryDropdowns();
   if(location.pathname.startsWith('/categories/'))restoreCategoryPath();
   updateMaxDiscountBadges();
   render();
@@ -784,14 +785,79 @@ function restoreCategoryPath(){
  document.body.classList.toggle('category-focus',!!type);
  renderSubcategoryMenu(type||'');refreshSizeOptionsForCurrentCategory();updateGenreFilterVisibility();updateFavoritesHeader();categoryMetadata();return true;
 }
-function selectSaleType(type,btn){
+function setupCategoryDropdowns(){
+  const triggers=[...document.querySelectorAll('.sale-types .sale-type-btn[data-sale-category]')];
+  if(!triggers.length) return;
+
+  const panel=document.createElement('div');
+  panel.id='headerSubcategories';
+  panel.hidden=true;
+  panel.style.cssText='position:fixed;z-index:1000;box-sizing:border-box;width:min(320px,calc(100vw - 16px));overflow:auto;padding:6px;border:1px solid #ddd;border-radius:12px;background:#fff;box-shadow:0 12px 30px #0003;';
+  document.body.append(panel);
+  let current=null;
+
+  function close(restoreFocus=false){
+    if(!current) return;
+    current.setAttribute('aria-expanded','false');
+    panel.hidden=true;
+    if(restoreFocus) current.focus();
+    current=null;
+  }
+
+  for(const trigger of triggers){
+    const type=trigger.dataset.saleCategory;
+    if(!subcategoriesForSaleType(type).length) continue;
+    trigger.removeAttribute('onclick');
+    trigger.setAttribute('aria-expanded','false');
+    trigger.setAttribute('aria-controls',panel.id);
+    trigger.addEventListener('click',()=>{
+      if(current===trigger){close();return;}
+      close();
+      current=trigger;
+      trigger.setAttribute('aria-expanded','true');
+      panel.replaceChildren();
+      for(const sub of ['',...subcategoriesForSaleType(type)]){
+        const button=document.createElement('button');
+        button.type='button';
+        button.className='subcat-btn';
+        button.style.cssText='display:block;width:100%;margin:2px 0;text-align:left;';
+        button.textContent=sub||saleTypeAllLabel(type);
+        button.addEventListener('click',()=>{
+          close(true);
+          selectSaleType(type,trigger,sub);
+        });
+        panel.append(button);
+      }
+      const rect=trigger.getBoundingClientRect();
+      panel.style.top=Math.max(8,rect.bottom+6)+'px';
+      panel.style.left=Math.max(8,Math.min(rect.left,document.documentElement.clientWidth-Math.min(320,document.documentElement.clientWidth-16)-8))+'px';
+      panel.style.maxHeight=Math.max(80,window.innerHeight-rect.bottom-14)+'px';
+      panel.hidden=false;
+      panel.firstElementChild.focus({preventScroll:true});
+    });
+  }
+
+  document.addEventListener('click',event=>{
+    if(current&&!current.contains(event.target)&&!panel.contains(event.target)) close();
+  });
+  document.addEventListener('focusin',event=>{
+    if(current&&!current.contains(event.target)&&!panel.contains(event.target)) close();
+  });
+  document.addEventListener('keydown',event=>{
+    if(current&&event.key==='Escape'){event.preventDefault();close(true);}
+  });
+  window.addEventListener('resize',()=>close());
+  window.addEventListener('scroll',()=>close(),{passive:true});
+}
+
+function selectSaleType(type,btn,sub=''){
   if(!products.some(p=>inferredSaleType(p)===type)) return;
   btn=Array.from(document.querySelectorAll('.sale-type-btn[data-sale-category]')).find(b=>b.dataset.saleCategory===type)||btn;
   favoriteOnly=false;
   updateFavoritesHeader();
   category='Tous';
   saleTypeFilter=type;
-  saleSubcatFilter='';
+  saleSubcatFilter=sub;
   saleGenreFilter='';
 
   // Nettoyer les filtres issus de la catégorie précédente.
