@@ -103,6 +103,7 @@ let favoriteOnly=false;
 let favorites=loadFavorites();
 let paypalReady=false;
 let paypalShippingReady=false;
+let lotDiscountReady=false;
 const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(Number(n||0));
 const norm=s=>String(s||'')
   .toLowerCase()
@@ -1516,7 +1517,13 @@ function setCartQty(id,value){
 }
 function cartSubtotalAmount(){return Math.round(cart.reduce((s,x)=>s+Number(x.prixVente||0)*cartQty(x),0)*100)/100}
 function cartShippingAmount(){const subtotal=cartSubtotalAmount();return cart.length&&subtotal<50?4:0;}
-function cartTotalAmount(){return cartSubtotalAmount()+cartShippingAmount();}
+function cartLotRate(){
+  if(!lotDiscountReady) return 0;
+  const count=cart.reduce((sum,item)=>sum+cartQty(item),0);
+  return count>=5?15:count>=3?10:count===2?5:0;
+}
+function cartLotAmount(){return Math.round(cartSubtotalAmount()*cartLotRate())/100;}
+function cartTotalAmount(){return (Math.round(cartSubtotalAmount()*100)+cartShippingAmount()*100-Math.round(cartLotAmount()*100))/100;}
 function validCartStock(){return cart.every(x=>{const p=products.find(p=>p.id===x.id);return p&&canAddToCart(p)&&cartQty(x)<=stockQty(p)})}
 function updateCart(){
   document.getElementById('cartCount').textContent=cart.reduce((n,x)=>n+cartQty(x),0);
@@ -1524,7 +1531,20 @@ function updateCart(){
     const p=products.find(p=>p.id===x.id),max=p&&canAddToCart(p)?stockQty(p):0,q=cartQty(x);
     return `<div class="cartrow"><div><b>${escapeHtml(x.marque||'')} ${escapeHtml(x.nom||'')}</b><div class="meta">${x.taille?'Taille '+escapeHtml(x.taille)+' · ':''}${euro(x.prixVente)} / unité</div><label class="quantity-picker">Quantité <input type="number" min="1" max="${Math.max(1,max)}" step="1" value="${q}" onchange="setCartQty('${escapeHtml(x.id)}',this.value)" ${max?'':'disabled'}></label>${q>max?'<div class="meta">Stock insuffisant — ajustez ou retirez cet article.</div>':''}<b>${euro(Number(x.prixVente||0)*q)}</b></div><button onclick="removeItem('${escapeHtml(x.id)}')">Retirer</button></div>`;
   }).join(''):'Panier vide';
-  document.getElementById('cartSubtotal').textContent=euro(cartSubtotalAmount());
+  const subtotal=document.getElementById('cartSubtotal');
+  subtotal.textContent=euro(cartSubtotalAmount());
+  let discountRow=document.getElementById('cartLotDiscount');
+  if(!discountRow){
+    discountRow=document.createElement('div');
+    discountRow.id='cartLotDiscount';
+    discountRow.className='total';
+    discountRow.innerHTML='<span></span><span></span>';
+    subtotal.parentElement.after(discountRow);
+  }
+  const discount=cartLotAmount();
+  discountRow.style.display=discount>0?'':'none';
+  discountRow.firstElementChild.textContent='Remise par lot ('+cartLotRate()+' %)';
+  discountRow.lastElementChild.textContent=euro(-discount);
   document.getElementById('cartShipping').textContent=cart.length?(cartShippingAmount()?euro(cartShippingAmount()):'Offerte'):'—';
   document.getElementById('cartTotal').textContent=euro(cartTotalAmount());
   const shippingNote=document.getElementById('shippingPaymentNote');
@@ -1691,6 +1711,7 @@ async function loadPayPal(){
     const cfg=await r.json();
     if(!cfg.clientId) throw new Error('Client ID PayPal absent.');
     paypalShippingReady=cfg.shippingPolicy==='mondial-relay-fr-4-under-50-v1';
+    lotDiscountReady=cfg.lotDiscountPolicy==='upstyle-lot-v1';
     updateCart();
 
     await new Promise((resolve,reject)=>{
@@ -1859,6 +1880,7 @@ function order(){
     ...cart.map((x,i)=>`${i+1}. ${x.marque||''} ${x.nom}${x.taille?' - Taille '+x.taille:''} - Quantité : ${cartQty(x)} - ${euro(x.prixVente)} / unité - Sous-total : ${euro(Number(x.prixVente||0)*cartQty(x))}`),
     '',
     `Sous-total articles : ${euro(cartSubtotalAmount())}`,
+    ...(cartLotAmount()>0?[`Remise par lot (${cartLotRate()} %) : ${euro(-cartLotAmount())}`]:[]),
     `Livraison Mondial Relay : ${euro(cartShippingAmount())}`,
     `Total avec livraison : ${euro(total)}`,
     '',
