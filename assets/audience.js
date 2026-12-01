@@ -15,7 +15,7 @@
   panel.setAttribute('aria-label', 'Mesure d’audience');
   panel.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;margin:auto;max-width:38rem;padding:1rem;background:#fff;color:#171717;border:1px solid #ccc;border-radius:12px;box-shadow:0 4px 24px #0003;z-index:10000;';
   panel.innerHTML = '<strong>Statistiques de visites</strong><p>Upstyle mesure la fréquentation du site avec votre accord. <a href="/informations/confidentialite/">Politique de confidentialité</a></p><button type="button" value="refused">Refuser</button> <button type="button" value="accepted">Accepter</button>';
-  panel.hidden = preference === 'accepted' || preference === 'refused';
+  panel.hidden = true;
   document.body.append(panel);
 
   const settings = document.createElement('button');
