@@ -1516,7 +1516,7 @@ function setCartQty(id,value){
   row.quantity=q;persistCart();updateCart();render();
 }
 function cartSubtotalAmount(){return Math.round(cart.reduce((s,x)=>s+Number(x.prixVente||0)*cartQty(x),0)*100)/100}
-function cartShippingAmount(){const subtotal=cartSubtotalAmount();return cart.length&&subtotal<50?4:0;}
+function cartShippingAmount(){const netCents=Math.round(cartSubtotalAmount()*100)-Math.round(cartLotAmount()*100);return cart.length&&netCents<5000?4:0;}
 function cartLotRate(){
   if(!lotDiscountReady) return 0;
   const count=cart.reduce((sum,item)=>sum+cartQty(item),0);
