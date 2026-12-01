@@ -1712,6 +1712,8 @@ async function loadPayPal(){
     if(!cfg.clientId) throw new Error('Client ID PayPal absent.');
     paypalShippingReady=cfg.shippingPolicy==='mondial-relay-fr-4-under-50-v1';
     lotDiscountReady=cfg.lotDiscountPolicy==='upstyle-lot-v1';
+    const lotOffer=document.getElementById('homeLotOffer');
+    if(lotOffer) lotOffer.hidden=!lotDiscountReady;
     updateCart();
 
     await new Promise((resolve,reject)=>{
