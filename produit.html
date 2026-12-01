@@ -46,28 +46,6 @@ button,.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:900;cursor
 </div>
 <script>
 const WORKER_URL='https://soft-tree-927f.stephane-0f5.workers.dev';
-function upstyleVisitorId(){
-  let id=localStorage.getItem('upstyle_visitor_id_v1');
-  if(!id){
-    id=(crypto.randomUUID?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2)));
-    localStorage.setItem('upstyle_visitor_id_v1',id);
-  }
-  return id;
-}
-function trackVisit(){
-  fetch(WORKER_URL+'/track-visit',{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({
-      visitorId:upstyleVisitorId(),
-      path:location.pathname+location.search,
-      pageTitle:document.title||'Produit Upstyle',
-      referrer:document.referrer||''
-    }),
-    keepalive:true
-  }).catch(()=>{});
-}
-// Mesure des visites désactivée en l’absence de consentement préalable.
 const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(Number(n||0));
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#039;");
 const productSizes=p=>{
@@ -298,5 +276,5 @@ async function loadProduct(){
 }
 loadProduct();
 </script>
-<footer class="upstyle-legal"><p class="upstyle-pickup">📦 Récupération colis possible dans le secteur Saint-Julien – Cruseilles</p><nav aria-label="Informations et service client"><a href="/informations/a-propos/">À propos d’Upstyle</a><a href="/informations/mentions-legales/">Mentions légales</a><a href="/informations/cgv/">Conditions générales de vente</a><a href="/informations/livraison/">Livraison et expédition</a><a href="/informations/retours/">Retours et remboursements – 14 jours</a><a href="/informations/confidentialite/">Politique de confidentialité</a><a href="/informations/contact/">Contact et service client</a></nav></footer></body>
+<footer class="upstyle-legal"><p class="upstyle-pickup">📦 Récupération colis possible dans le secteur Saint-Julien – Cruseilles</p><nav aria-label="Informations et service client"><a href="/informations/a-propos/">À propos d’Upstyle</a><a href="/informations/mentions-legales/">Mentions légales</a><a href="/informations/cgv/">Conditions générales de vente</a><a href="/informations/livraison/">Livraison et expédition</a><a href="/informations/retours/">Retours et remboursements – 14 jours</a><a href="/informations/confidentialite/">Politique de confidentialité</a><a href="/informations/contact/">Contact et service client</a></nav></footer><script defer src="/assets/audience.js"></script></body>
 </html>
