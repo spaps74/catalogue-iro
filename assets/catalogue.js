@@ -555,7 +555,7 @@ function saleTypeAllLabel(type){
   if(type==='Colis Perdus') return 'Tous les colis perdus';
   if(type==='Chaussures / Baskets') return 'Toutes les chaussures / baskets';
   if(type==='High-Tech') return 'Tout le high-tech';
-  if(type==='Loisirs') return 'Tous les loisirs';
+  if(type==='Loisirs') return 'Tous les loisirs et sports';
   return 'Tous';
 }
 
@@ -761,7 +761,7 @@ function updateGenreFilterVisibility(){
 
 function categorySlug(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function currentCategoryPath(){return saleTypeFilter?'/categories/'+[saleTypeFilter,saleGenreFilter,saleSubcatFilter].filter(Boolean).map(categorySlug).join('/')+'/':'/';}
-function categoryMetadata(){const parts=[saleTypeFilter,saleGenreFilter,saleSubcatFilter].filter(Boolean);document.title=parts.length?parts.join(' — ')+' | Upstyle Destock':catalogueTitle;const canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href='https://www.upstyle-destock.fr'+currentCategoryPath();}
+function categoryMetadata(){const parts=[saleTypeFilter==='Loisirs'?'Loisirs/Sports':saleTypeFilter,saleGenreFilter,saleSubcatFilter].filter(Boolean);document.title=parts.length?parts.join(' — ')+' | Upstyle Destock':catalogueTitle;const canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href='https://www.upstyle-destock.fr'+currentCategoryPath();}
 function syncCategoryUrl(){const path=currentCategoryPath();if(location.pathname!==path||location.search||location.hash)history.pushState({upstyleCategory:true},'',path);categoryMetadata();}
 function restoreCategoryPath(){
  const parts=location.pathname.split('/').filter(Boolean);if(parts[0]!=='categories'&&parts.length)return false;
@@ -1184,7 +1184,7 @@ function render(){
     }else if(q){
       title.textContent=`Résultats : ${document.getElementById('q').value}`;
     }else if(saleTypeFilter){
-      title.textContent=[saleTypeFilter,saleGenreFilter,saleSubcatFilter].filter(Boolean).join(' — ');
+      title.textContent=[saleTypeFilter==='Loisirs'?'Loisirs/Sports':saleTypeFilter,saleGenreFilter,saleSubcatFilter].filter(Boolean).join(' — ');
     }else{
       title.textContent='Tout le catalogue';
     }
