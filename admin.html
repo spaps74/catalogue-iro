@@ -524,7 +524,10 @@
 .question-email-link{color:#111;font-weight:800}
 
 .analytics-kpis{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:10px;margin:12px 0 16px}
-.analytics-kpi{background:#111;color:#fff;border-radius:14px;padding:14px}
+.analytics-kpi{background:#111;color:#fff;border:2px solid transparent;border-radius:14px;padding:14px;text-align:left;cursor:pointer}
+.analytics-kpi:hover{background:#292929}
+.analytics-kpi[aria-pressed="true"]{border-color:#ffd600}
+.analytics-kpi:focus-visible{outline:2px solid #111;outline-offset:3px}
 .analytics-kpi b{display:block;font-size:24px;line-height:1;margin-bottom:6px}
 .analytics-kpi span{font-size:11px;color:#ccc;font-weight:800}
 .analytics-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
@@ -885,18 +888,27 @@ let newsletterSubscribers=[];
 let adminProductQuestions=[];
 
 let adminAnalytics=null;
-let visitPeriodHours=24;
+let visitPeriod='24';
+const visitPeriods=[
+  ['today','Aujourd’hui'],
+  ['24','Dernières 24 h'],
+  ['168','7 derniers jours'],
+  ['720','30 derniers jours'],
+  ['all','Depuis le début']
+];
 
-function visitsInPeriod(visits, hours, now=Date.now()){
-  const start=now-hours*60*60*1000;
+function visitsInPeriod(visits, period, now=Date.now()){
+  const start=period==='today' ? Math.floor(now/86400000)*86400000
+    : period==='all' ? -Infinity : now-Number(period)*3600000;
   return visits.filter(visit=>{
     const time=Date.parse(visit.createdAt);
     return time>=start && time<=now;
   });
 }
 
-function setVisitPeriod(hours){
-  visitPeriodHours=hours===168?168:24;
+function setVisitPeriod(period){
+  if(!visitPeriods.some(([value])=>value===period)) return;
+  visitPeriod=period;
   renderAnalytics();
   $('analyticsVisitPeriod')?.focus();
 }
@@ -957,11 +969,11 @@ function renderAnalytics(){
     return Number.isNaN(d.getTime())?String(v||''):d.toLocaleString('fr-FR');
   };
 
-  const kpi=(label,obj)=>`
-    <div class="analytics-kpi">
+  const kpi=(period,label,obj)=>`
+    <button type="button" class="analytics-kpi" aria-pressed="${visitPeriod===period}" aria-controls="analyticsRecentVisits" onclick="setVisitPeriod('${period}')">
       <b>${fmt(obj?.visits)}</b>
       <span>${escapeHtmlValue(label)} · ${fmt(obj?.uniqueVisitors)} visiteur${Number(obj?.uniqueVisitors||0)>1?'s':''} unique${Number(obj?.uniqueVisitors||0)>1?'s':''}</span>
-    </div>`;
+    </button>`;
 
   const topVisits=Math.max(1,...(a.cities||[]).map(x=>Number(x.visits||0)));
   const cityRows=(a.cities||[]).slice(0,20).map(x=>{
@@ -994,7 +1006,7 @@ function renderAnalytics(){
     </div>`
   ).join('');
 
-  const recentRows=visitsInPeriod(a.recent||[],visitPeriodHours).map(x=>`
+  const recentRows=visitsInPeriod(a.recent||[],visitPeriod).map(x=>`
     <tr>
       <td>${escapeHtmlValue(dateFmt(x.createdAt))}</td>
       <td>${escapeHtmlValue([x.city,x.region,analyticsCountryName(x.country)].filter(Boolean).join(' · ')||'—')}</td>
@@ -1005,10 +1017,10 @@ function renderAnalytics(){
 
   target.innerHTML=`
     <div class="analytics-kpis">
-      ${kpi('Aujourd’hui',a.today)}
-      ${kpi('7 derniers jours',a.last7Days)}
-      ${kpi('30 derniers jours',a.last30Days)}
-      ${kpi('Depuis le début',a.totals)}
+      ${kpi('today','Aujourd’hui',a.today)}
+      ${kpi('168','7 derniers jours',a.last7Days)}
+      ${kpi('720','30 derniers jours',a.last30Days)}
+      ${kpi('all','Depuis le début',a.totals)}
     </div>
 
     <div class="analytics-grid">
@@ -1032,12 +1044,11 @@ function renderAnalytics(){
       </div>
     </div>
 
-    <div class="analytics-panel" style="margin-top:14px">
+    <div id="analyticsRecentVisits" class="analytics-panel" style="margin-top:14px">
       <h3>Dernières visites</h3>
       <label for="analyticsVisitPeriod">Période</label>
-      <select id="analyticsVisitPeriod" onchange="setVisitPeriod(Number(this.value))">
-        <option value="24" ${visitPeriodHours===24?'selected':''}>Dernières 24 h</option>
-        <option value="168" ${visitPeriodHours===168?'selected':''}>7 derniers jours</option>
+      <select id="analyticsVisitPeriod" onchange="setVisitPeriod(this.value)">
+        ${visitPeriods.map(([value,label])=>`<option value="${value}" ${visitPeriod===value?'selected':''}>${label}</option>`).join('')}
       </select>
       <p class="muted">Filtre appliqué aux 100 visites les plus récentes fournies par le serveur.</p>
       <div class="orders-table-wrap">
