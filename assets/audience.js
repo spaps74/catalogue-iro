@@ -13,10 +13,11 @@
 
   const panel = document.createElement('section');
   panel.setAttribute('aria-label', 'Mesure d’audience');
-  panel.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;margin:auto;max-width:38rem;padding:1rem;background:#fff;color:#171717;border:1px solid #ccc;border-radius:12px;box-shadow:0 4px 24px #0003;z-index:10000;';
+  panel.style.cssText = 'margin:1rem auto;max-width:38rem;padding:1rem;background:#fff;color:#171717;border:1px solid #ccc;border-radius:12px;';
   panel.innerHTML = '<strong>Statistiques de visites</strong><p>Upstyle mesure la fréquentation du site avec votre accord. <a href="/informations/confidentialite/">Politique de confidentialité</a></p><button type="button" value="refused">Refuser</button> <button type="button" value="accepted">Accepter</button>';
-  panel.hidden = true;
-  document.body.append(panel);
+  panel.hidden = preference === 'accepted' || preference === 'refused';
+  const footer = document.querySelector('footer.upstyle-legal') || document.body;
+  footer.append(panel);
 
   const settings = document.createElement('button');
   settings.type = 'button';
@@ -25,7 +26,7 @@
     panel.hidden = false;
     panel.querySelector('button').focus();
   });
-  (document.querySelector('footer.upstyle-legal') || document.body).append(settings);
+  footer.append(settings);
 
   function trackVisit() {
     if (preference !== 'accepted' || sent) return;
@@ -51,8 +52,9 @@
         referrer: document.referrer ? new URL(document.referrer).origin : ''
       }),
       keepalive: true
-    }).then(response => {
+    }).then(async response => {
       if (!response.ok) throw new Error('HTTP ' + response.status);
+      if (!(await response.json()).ok) throw new Error('Visite non enregistrée');
     }).catch(error => {
       sent = false;
       console.warn('Statistiques Upstyle : envoi de la visite impossible', error);
