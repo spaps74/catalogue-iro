@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Casque vélo Westt mixte blanc route/VTT avec LED USB-C et lunettes magnétiques",
+    "marque": "Westt",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": true,
+    "categorie": "Loisirs",
+    "sousCategorie": "Casques de vélo",
+    "genre": "Mixte",
+    "prixRetail": 43,
+    "prixVente": 23,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Casque de vélo Westt mixte, neuf, pour la route et le VTT. Son coloris blanc est contrasté par une visière noire amovible et de nombreuses ouvertures d’aération. Il dispose de lunettes de soleil teintées à fixation magnétique, utilisables avec ou sans la visière. Il est équipé d’un éclairage LED rechargeable par USB-C, avec câble de recharge fourni. Les sangles noires se ferment sous le menton par une boucle à clip.",
+    "photos": [
+      "photos/westt-1796405312195-1.jpg",
+      "photos/westt-1796405314057-2.jpg",
+      "photos/westt-1796405315684-3.jpg",
+      "photos/westt-1796405317727-4.jpg",
+      "photos/westt-1796405320155-5.jpg"
+    ],
+    "id": "westt-casque-velo-westt-mixte-blanc-route-vtt-avec-led-usb-c-et-lunettes-magnetiques-1796405310409--taille-unique",
+    "variantGroupId": "westt-casque-velo-westt-mixte-blanc-route-vtt-avec-led-usb-c-et-lunettes-magnetiques-1796405310409",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:28:41.876Z",
+    "updatedAt": "2026-12-04T17:28:41.876Z"
+  },
+  {
     "nom": "Support d'épaule chauffant avec vibration, bandoulière électrique réglable et repose-bras pour soutenir l'épaule, attelle d'épaule pour homme/femme, pour épaule gauche/droite, noir",
     "marque": "Afdeal",
     "etatProduit": "Retour Amazon comme neuf",
