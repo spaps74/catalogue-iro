@@ -1163,6 +1163,15 @@ function renderProductQuestions(){
             const productLabel=`${item.productBrand?item.productBrand+' — ':''}${item.productName||'Produit'}`;
             const productUrl=`https://www.upstyle-destock.fr/produit.html?id=${encodeURIComponent(item.productId||'')}`;
 
+            const offer=/^Offre de prix Upstyle : (\d+\.\d{2}) EUR(?:\s|$)/.exec(item.question||'');
+            const email=String(item.customerEmail||'');
+            const canReply=offer && /^[^\s?&#@]+@[^\s?&#@]+\.[^\s?&#@]+$/.test(email);
+            const reply=(accepted)=>{
+              const decision=accepted?'acceptée':'refusée';
+              const subject='Votre offre Upstyle '+decision;
+              const body='Bonjour '+(item.customerName||'')+',\n\nVotre offre de '+offer[1].replace('.',',')+' € pour '+productLabel+' est '+decision+'.\n\nCommentaire : \n\nCordialement,\nUpstyle';
+              return 'mailto:'+encodeURIComponent(email).replace('%40','@')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+            };
             return `
               <tr>
                 <td>${escapeHtmlValue(dateFmt(item.createdAt))}</td>
@@ -1185,7 +1194,8 @@ function renderProductQuestions(){
                     ${escapeHtmlValue(item.customerEmail||'—')}
                   </a>
                 </td>
-                <td><div class="question-text">${escapeHtmlValue(item.question||'')}</div></td>
+                <td><div class="question-text">${escapeHtmlValue(item.question||'')}</div>
+                  ${canReply?`<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px"><a href="${escapeHtmlValue(reply(true))}">Accepter par e-mail</a><a href="${escapeHtmlValue(reply(false))}">Refuser par e-mail</a></div>`:''}</td>
               </tr>
             `;
           }).join('')}
