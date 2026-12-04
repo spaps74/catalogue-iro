@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Moko Étui Smart Folio pour reMarkable 2 (2020) céladon avec porte-stylet",
+    "marque": "Moko",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Étuis pour tablettes",
+    "genre": "",
+    "prixRetail": 26,
+    "prixVente": 15,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cet étui Moko Smart Folio est conçu pour la tablette reMarkable 2 (2020). Son format ultra-fin associe un dos magnétique et un porte-stylet intégré. Sa finition texturée vert céladon est rehaussée d’un logo discret sur la couverture. Produit neuf.",
+    "photos": [
+      "photos/moko-1796409718857-1.jpg",
+      "photos/moko-1796409720567-2.jpg",
+      "photos/moko-1796409722533-3.jpg",
+      "photos/moko-1796409725225-4.jpg",
+      "photos/moko-1796409727314-5.jpg"
+    ],
+    "id": "moko-moko-etui-smart-folio-pour-remarkable-2-2020-celadon-avec-porte-stylet-1796409717253--taille-unique",
+    "variantGroupId": "moko-moko-etui-smart-folio-pour-remarkable-2-2020-celadon-avec-porte-stylet-1796409717253",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T18:42:09.076Z",
+    "updatedAt": "2026-12-04T18:42:09.076Z"
+  },
+  {
     "nom": "Casque vélo Westt mixte blanc route/VTT avec LED USB-C et lunettes magnétiques",
     "marque": "Westt",
     "etatProduit": "Neuf",
