@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Velmia – Tige de selle à ressort en aluminium noire, 27,2–31,6 mm",
+    "marque": "Velmia",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Accessoires vélo",
+    "genre": "",
+    "prixRetail": 39.99,
+    "prixVente": 20,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Tige de selle Velmia en aluminium avec suspension à ressort, de couleur noire avec logo blanc. La plage de diamètre indiquée est de 27,2 à 31,6 mm : vérifiez la correspondance avec votre vélo avant l’achat. La tête de fixation de selle comporte deux vis de serrage. État : Retour Amazon comme neuf.",
+    "photos": [
+      "photos/velmia-1796414477526-1.jpg",
+      "photos/velmia-1796414479352-2.jpg"
+    ],
+    "id": "velmia-velmia-tige-de-selle-a-ressort-en-aluminium-noire-27-2-31-6-mm-1796414475638--taille-unique",
+    "variantGroupId": "velmia-velmia-tige-de-selle-a-ressort-en-aluminium-noire-27-2-31-6-mm-1796414475638",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T20:01:21.175Z",
+    "updatedAt": "2026-12-04T20:01:21.175Z"
+  },
+  {
     "nom": "Lampe anti-moustiques UV LED Stvst blanche pour intérieur – Neuf",
     "marque": "Stvst",
     "etatProduit": "Neuf",
