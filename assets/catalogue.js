@@ -1493,14 +1493,14 @@ function details(id,fromHistory=false){
     ${stateBadge(selected)}
     <div class="meta">${escapeHtml(selected.categorie||'')}${selected.taille?' · '+sizeTerm+' '+escapeHtml(selected.taille):''} <span class="detail-status ${statusClass(selected)}">${escapeHtml(selected.statut||'')}</span></div>
     ${sizeSelector}
-    <div class="detailphotos">${(selected.photos||[]).map((x,i)=>`<img src="${x}" onclick="openZoomGallery('${selected.id}',${i})" title="Cliquer pour agrandir">`).join('')}</div>
-    <p class="detail-description">${escapeHtml(selected.description||'Aucune description renseignée.')}</p>
-    
     <div class="detail-price-row">
       ${discountPercent(selected)>0?`<span class="retail">${euro(selected.prixRetail)}</span>`:''}
       <span class="sale">${euro(selected.prixVente)}</span>
       ${discountPercent(selected)>0?`<span class="discount">-${discountPercent(selected)} %</span>`:''}
     </div>
+    <div class="detailphotos">${(selected.photos||[]).map((x,i)=>`<img src="${x}" onclick="openZoomGallery('${selected.id}',${i})" title="Cliquer pour agrandir">`).join('')}</div>
+    <p class="detail-description">${escapeHtml(selected.description||'Aucune description renseignée.')}</p>
+    
   `;
 
   document.getElementById('detail').classList.add('open');
