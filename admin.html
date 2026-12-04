@@ -578,6 +578,17 @@
   <div id="analyticsContent"><div class="muted">Cliquez sur « Visites » pour charger les statistiques.</div></div>
 </div>
 
+<div class="box hidden" id="offersBox">
+  <div class="check-head">
+    <h2 style="margin:0">Offres</h2>
+    <button type="button" onclick="hideOffers()">Fermer</button>
+  </div>
+  <div class="orders-toolbar">
+    <button type="button" onclick="loadOffers()">↻ Actualiser</button>
+  </div>
+  <div id="offersContent" aria-live="polite"></div>
+</div>
+
 <div class="box hidden" id="questionsBox">
   <div class="check-head">
     <div>
@@ -1093,7 +1104,9 @@ async function loadProductQuestions(){
     const data=await r.json().catch(()=>({}));
     if(!r.ok) throw new Error(data.error || `HTTP ${r.status}`);
 
-    adminProductQuestions=Array.isArray(data.questions)?data.questions:[];
+    adminProductQuestions=Array.isArray(data.questions)
+      ? data.questions.filter(item=>!/^Offre de prix Upstyle\s*:/i.test(String(item.question||'').trimStart()))
+      : [];
     renderProductQuestions();
 
   }catch(e){
@@ -1119,18 +1132,16 @@ function filteredProductQuestions(){
   });
 }
 
-async function showOffers(){
-  let dialog=$('offersDialog');
-  if(!dialog){
-    dialog=document.createElement('dialog');
-    dialog.id='offersDialog';
-    dialog.style.cssText='width:min(920px,94vw);max-height:85vh;border:1px solid #ddd;border-radius:14px;padding:20px';
-    dialog.setAttribute('aria-labelledby','offersTitle');
-    dialog.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h2 id="offersTitle">Offres</h2><button type="button" data-close>Fermer</button></div><div id="offersContent"></div>';
-    dialog.querySelector('[data-close]').onclick=()=>dialog.close();
-    document.body.append(dialog);
-  }
-  if(!dialog.open) dialog.showModal();
+function showOffers(){
+  $('offersBox')?.classList.remove('hidden');
+  loadOffers();
+}
+
+function hideOffers(){
+  $('offersBox')?.classList.add('hidden');
+}
+
+async function loadOffers(){
   const list=$('offersContent');
   list.textContent='Chargement des offres…';
   try{
@@ -1191,7 +1202,7 @@ async function showOffers(){
             id:offer.id,decision:decision.value,counterCents:decision.value==='counter'?Math.round(Number(counter.value)*100):null,comment:comment.value
           })});
           if(!answer.ok) throw Error('Envoi non confirmé.');
-          await showOffers();
+          await loadOffers();
         }catch(error){
           status.textContent=error.message;
           submit.disabled=false;
