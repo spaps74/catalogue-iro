@@ -740,10 +740,10 @@
     "genre": "",
     "prixRetail": 80,
     "prixVente": 49,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
-    "stock": 1,
+    "stock": 0,
     "description": "Ce rouleau de gymnastique gonflable PPXIA Air Roll accompagne les exercices de gym et de fitness à la maison. Son format cylindrique violet présente un logo blanc et deux poignées sur une extrémité. Il est fourni avec une pompe, un tuyau et trois embouts. État : neuf avec étiquettes.",
     "photos": [
       "photos/ppxia-1795630370746-1.jpg",
