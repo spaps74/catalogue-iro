@@ -43,9 +43,10 @@ export function openPriceOffer(product, endpoint){
     button.disabled=true;
     status.textContent='Envoi de votre offre…';
     try{
+      const token=localStorage.getItem("upstyle_account_token");
       const response=await fetch(endpoint,{
         method:'POST',
-        headers:{'Content-Type':'application/json'},
+        headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},
         body:JSON.stringify({productId:product.id,name,email:String(values.get('email')).trim(),question,website:String(values.get('website'))})
       });
       const result=await response.json().catch(()=>({}));
