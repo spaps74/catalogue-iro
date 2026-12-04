@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Caméra de chasse iZEEKER 20 MP 1080P camouflage, vision nocturne et IP66",
+    "marque": "iZEEKER",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Caméras de chasse",
+    "genre": "",
+    "prixRetail": 55,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette caméra de chasse iZEEKER capture des photos de 20 MP et des vidéos en 1080P avec déclenchement par détection de mouvement. Sa vision nocturne utilise des LED infrarouges invisibles de 940 nm pour observer la faune dans l’obscurité. Son boîtier à motif camouflage bénéficie d’un indice de protection IP66. Un écran couleur et des boutons de commande sont accessibles à l’ouverture du boîtier. Un câble USB et une sangle de fixation sont visibles sur la photo de présentation. État : Retour Amazon comme neuf.",
+    "photos": [
+      "photos/izeeker-1796414088654-1.jpg",
+      "photos/izeeker-1796414090598-2.jpg",
+      "photos/izeeker-1796414092380-3.jpg",
+      "photos/izeeker-1796414094185-4.jpg",
+      "photos/izeeker-1796414095985-5.jpg"
+    ],
+    "id": "izeeker-camera-de-chasse-izeeker-20-mp-1080p-camouflage-vision-nocturne-et-ip66-1796414085404--taille-unique",
+    "variantGroupId": "izeeker-camera-de-chasse-izeeker-20-mp-1080p-camouflage-vision-nocturne-et-ip66-1796414085404",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T19:54:57.495Z",
+    "updatedAt": "2026-12-04T19:54:57.495Z"
+  },
+  {
     "nom": "Moko Étui Smart Folio pour reMarkable 2 (2020) céladon avec porte-stylet",
     "marque": "Moko",
     "etatProduit": "Neuf",
