@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Lampe anti-moustiques UV LED Stvst blanche pour intérieur – Neuf",
+    "marque": "Stvst",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Accessoires",
+    "genre": "",
+    "prixRetail": 29.9,
+    "prixVente": 15,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette lampe anti-moustiques UV LED Stvst est destinée à un usage intérieur. Son boîtier blanc présente une forme cylindrique avec une ouverture circulaire et une bande contrastante sombre. Un câble avec connecteur USB est visible sur la photo. Produit neuf.",
+    "photos": [
+      "photos/stvst-1796414372439-1.jpg"
+    ],
+    "id": "stvst-lampe-anti-moustiques-uv-led-stvst-blanche-pour-interieur-neuf-1796414370506--taille-unique",
+    "variantGroupId": "stvst-lampe-anti-moustiques-uv-led-stvst-blanche-pour-interieur-neuf-1796414370506",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T19:59:34.194Z",
+    "updatedAt": "2026-12-04T19:59:34.194Z"
+  },
+  {
     "nom": "iClever Clavier Bluetooth sans Fil AZERTY Français, Multi-Appareils avec Connexion 1 à 3 Appareils, Ultra-Mince Rechargeable, Compatible Mac iPad iPhone iOS Android Windows PC, Blanc",
     "marque": "iclever",
     "etatProduit": "Retour Amazon comme neuf",
