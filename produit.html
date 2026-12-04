@@ -207,7 +207,7 @@ function renderProductVariant(selected){
         <div class="desc">${esc(selected.description||'Aucune description renseignée.')}</div>
         <div class="pricebox"><span class="sale">${euro(selected.prixVente)}</span>${Number(selected.prixRetail||0)>Number(selected.prixVente||0)?`<span class="retail">${euro(selected.prixRetail)}</span>`:''}${pc>0?`<span class="discount">-${pc}%</span>`:''}</div>
         <div class="stock ${available?'ok':'no'}">${available?'✓ Disponible':'Indisponible'}</div>
-        <div class="actions"><button class="primary" ${available?'':'disabled'} id="addBtn">Ajouter au panier</button><a class="btn secondary" href="/">Continuer mes achats</a></div>
+        <div class="actions"><button class="primary" ${available?'':'disabled'} id="addBtn">Ajouter au panier</button>${available?'<button type="button" class="btn" id="makeOfferBtn" style="border:1px solid #171717;border-radius:8px;padding:8px 12px;font-weight:800">Faire une offre</button>':''}<a class="btn secondary" href="/">Continuer mes achats</a></div>
         <div class="note">Livraison Mondial Relay : 4 € sous 50 €, offerte dès 50 €. Expédition sous 48 h après paiement. <a href="/informations/livraison/">Conditions de livraison</a></div><div class="note">Stock limité — chaque ${sizeTerm.toLowerCase()} est gérée séparément.</div>
       </div>
     </section>`;
@@ -215,6 +215,14 @@ function renderProductVariant(selected){
   document.querySelectorAll('.thumbs img').forEach((img,i)=>img.addEventListener('click',()=>setMainPhoto(photos[i],i)));
 
   currentProduct=selected;
+  document.getElementById('makeOfferBtn')?.addEventListener('click',async event=>{
+    try{
+      const {openPriceOffer}=await import('/assets/price-offer.js?v=20261204');
+      openPriceOffer(selected,WORKER_URL+'/product-question');
+    }catch{
+      alert('Le formulaire d’offre est indisponible. Réessayez dans un instant.');
+    }
+  });
 
   const variantSelect=document.getElementById('productVariantSize');
   if(variantSelect){
