@@ -1667,6 +1667,7 @@ function add(id,quantity=1){
     return false;
   }
   const row=cart.find(x=>x.id===id);
+  if(row?.offerId){alert('Le prix accepté est valable pour un exemplaire.');return false;}
   if(row)row.quantity=cartQty(row)+quantity;
   else cart.push({id:p.id,nom:p.nom,marque:p.marque,taille:productSizeLabel(p),prixVente:p.prixVente,quantity});
   persistCart();updateCart();render();openCart();return true;
@@ -1676,6 +1677,7 @@ function setCartQty(id,value){
   const row=cart.find(x=>x.id===id),p=products.find(x=>x.id===id);
   if(!row||!p)return;
   const q=Number(value);
+  if(row.offerId&&q!==1){updateCart();return;}
   if(!canAddToCart(p)||!Number.isInteger(q)||q<1||q>stockQty(p)){
     alert('Quantité non disponible. Stock : '+(canAddToCart(p)?stockQty(p):0));updateCart();return;
   }
@@ -1685,10 +1687,10 @@ function cartSubtotalAmount(){return Math.round(cart.reduce((s,x)=>s+Number(x.pr
 function cartShippingAmount(){const netCents=Math.round(cartSubtotalAmount()*100)-Math.round(cartLotAmount()*100);return cart.length&&netCents<5000?4:0;}
 function cartLotRate(){
   if(!lotDiscountReady) return 0;
-  const count=cart.reduce((sum,item)=>sum+cartQty(item),0);
+  const count=cart.reduce((sum,item)=>sum+(item.offerId?0:cartQty(item)),0);
   return count>=5?15:count>=3?10:count===2?5:0;
 }
-function cartLotAmount(){return Math.round(cartSubtotalAmount()*cartLotRate())/100;}
+function cartLotAmount(){const eligible=cart.filter(item=>!item.offerId).reduce((sum,item)=>sum+Math.round(Number(item.prixVente)*100)*cartQty(item),0);return Math.round(eligible*cartLotRate()/100)/100;}
 function cartTotalAmount(){return (Math.round(cartSubtotalAmount()*100)+cartShippingAmount()*100-Math.round(cartLotAmount()*100))/100;}
 function validCartStock(){return cart.every(x=>{const p=products.find(p=>p.id===x.id);return p&&canAddToCart(p)&&cartQty(x)<=stockQty(p)})}
 function updateCart(){
@@ -1769,12 +1771,67 @@ function showAccountAuthTab(tab){
   accountStatus('');
 }
 function showAccountTab(tab){
-  const profile=tab==='profile';
-  document.getElementById('accountProfilePane').style.display=profile?'block':'none';
-  document.getElementById('accountOrdersPane').style.display=profile?'none':'block';
-  document.getElementById('profileTabBtn').classList.toggle('active',profile);
-  document.getElementById('ordersTabBtn').classList.toggle('active',!profile);
-  if(!profile) loadAccountOrders();
+  const orders=document.getElementById('ordersTabBtn');
+  let offers=document.getElementById('offersTabBtn');
+  if(!offers){
+    offers=orders.cloneNode(false);
+    offers.id='offersTabBtn';
+    offers.removeAttribute('onclick');
+    offers.textContent='Mes offres';
+    offers.onclick=()=>showAccountTab('offers');
+    orders.after(offers);
+    const pane=document.createElement('div');
+    pane.id='accountOffersPane';
+    document.getElementById('accountOrdersPane').after(pane);
+  }
+  for(const [name,button,pane] of [['profile','profileTabBtn','accountProfilePane'],['orders','ordersTabBtn','accountOrdersPane'],['offers','offersTabBtn','accountOffersPane']]){
+    document.getElementById(pane).style.display=name===tab?'block':'none';
+    document.getElementById(button).classList.toggle('active',name===tab);
+  }
+  if(tab==='orders') loadAccountOrders();
+  if(tab==='offers') loadAccountOffers();
+}
+
+async function loadAccountOffers(){
+  const pane=document.getElementById('accountOffersPane');
+  pane.textContent='Chargement des offres…';
+  try{
+    const token=location.hash.startsWith('#offre=')?location.hash.slice(7):'';
+    const result=await accountApi('/account/offers',token?{method:'POST',body:JSON.stringify({token})}:{});
+    if(token) history.replaceState(history.state,'',location.pathname+location.search);
+    if(!Array.isArray(result.offers)) throw Error('Liste indisponible.');
+    pane.replaceChildren();
+    if(!result.offers.length) pane.textContent='Aucune offre pour le moment.';
+    for(const offer of result.offers){
+      const row=document.createElement('article');
+      row.style.cssText='padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0';
+      const title=document.createElement('strong');
+      title.textContent=[offer.product_brand,offer.product_name].filter(Boolean).join(' — ');
+      const line=document.createElement('p');
+      line.style.whiteSpace='pre-wrap';
+      const status=offer.paid_at?'Payée':offer.checkout_order?'Paiement en cours':({accepted:'Acceptée',counter:'Contre-offre',refused:'Refusée'}[offer.decision]||'En attente');
+      line.textContent=[status,offer.question,offer.counter_cents?('Contre-offre : '+euro(offer.counter_cents/100)):'',offer.comment?('Upstyle : '+offer.comment):''].filter(Boolean).join('\n');
+      row.append(title,line);
+      const amount=/^Offre de prix Upstyle : (\d+\.\d{2}) EUR/.exec(offer.question||'');
+      if(offer.decision==='accepted'&&!offer.checkout_order&&!offer.paid_at&&amount){
+        const addOffer=document.createElement('button');
+        addOffer.type='button';
+        addOffer.className='account-primary';
+        addOffer.textContent='Ajouter au panier à '+euro(Number(amount[1]));
+        addOffer.onclick=()=>{
+          const p=products.find(item=>item.id===offer.product_id);
+          if(!p||!canAddToCart(p)){alert('Cet article est indisponible.');return;}
+          if(cart.some(item=>item.offerId&&item.offerId!==offer.id)){alert('Une seule offre acceptée par commande.');return;}
+          if(cart.some(item=>item.id===p.id&&cartQty(item)>1)){alert('Retirez les autres exemplaires de cet article avant d’utiliser l’offre.');return;}
+          cart=cart.filter(item=>item.id!==p.id);
+          cart.push({id:p.id,nom:p.nom,marque:p.marque,taille:productSizeLabel(p),prixVente:Number(amount[1]),quantity:1,offerId:offer.id});
+          persistCart();updateCart();render();closeAccount();openCart();
+        };
+        row.append(addOffer);
+      }
+      pane.append(row);
+    }
+  }catch(error){pane.textContent='Impossible de charger les offres. '+error.message;}
 }
 function updateAccountHeader(){
   const label=document.getElementById('accountHeaderLabel');
@@ -1804,7 +1861,7 @@ async function openAccount(){
   const logged=await refreshAccountSession();
   document.getElementById('accountLoggedOut').style.display=logged?'none':'block';
   document.getElementById('accountLoggedIn').style.display=logged?'block':'none';
-  if(logged)showAccountTab('profile');else showAccountAuthTab('login');
+  if(logged)showAccountTab(location.hash.startsWith('#offre=')?'offers':'profile');else showAccountAuthTab('login');
 }
 function closeAccount(){const modal=document.getElementById('accountModal');modal.classList.remove('open');modal.setAttribute('aria-hidden','true')}
 async function accountLogin(event){
@@ -1812,7 +1869,7 @@ async function accountLogin(event){
   try{
     const data=await accountApi('/account/login',{method:'POST',body:JSON.stringify({email:document.getElementById('loginEmail').value,password:document.getElementById('loginPassword').value})});
     localStorage.setItem(ACCOUNT_TOKEN_KEY,data.token);fillAccountProfile(data.user);
-    document.getElementById('accountLoggedOut').style.display='none';document.getElementById('accountLoggedIn').style.display='block';showAccountTab('profile');accountStatus('Connexion réussie.','ok');
+    document.getElementById('accountLoggedOut').style.display='none';document.getElementById('accountLoggedIn').style.display='block';showAccountTab(location.hash.startsWith('#offre=')?'offers':'profile');accountStatus('Connexion réussie.','ok');
   }catch(e){accountStatus(e.message,'error')}
 }
 async function accountRegister(event){
@@ -1820,7 +1877,7 @@ async function accountRegister(event){
   try{
     const data=await accountApi('/account/register',{method:'POST',body:JSON.stringify({firstName:document.getElementById('registerFirstName').value,lastName:document.getElementById('registerLastName').value,email:document.getElementById('registerEmail').value,password:document.getElementById('registerPassword').value})});
     localStorage.setItem(ACCOUNT_TOKEN_KEY,data.token);fillAccountProfile(data.user);
-    document.getElementById('accountLoggedOut').style.display='none';document.getElementById('accountLoggedIn').style.display='block';showAccountTab('profile');accountStatus('Compte créé.','ok');
+    document.getElementById('accountLoggedOut').style.display='none';document.getElementById('accountLoggedIn').style.display='block';showAccountTab(location.hash.startsWith('#offre=')?'offers':'profile');accountStatus('Compte créé.','ok');
   }catch(e){accountStatus(e.message,'error')}
 }
 async function saveAccountProfile(event){
@@ -1905,6 +1962,7 @@ async function loadPayPal(){
         paypalMessage('Création de la commande…','info');
 
         if(cartShippingAmount()>0&&!paypalShippingReady) throw new Error('Pour inclure les frais de livraison, utilisez la commande par e-mail.');
+        if(cart.some(item=>item.offerId)&&!cfg.offerCheckout) throw new Error("Le paiement des offres n’est pas encore disponible.");
         const expectedTotalCents=Math.round(cartTotalAmount()*100);
         const expectedShippingCents=Math.round(cartShippingAmount()*100);
         const response=await fetch(WORKER_URL+'/paypal/create-order',{
@@ -1912,6 +1970,7 @@ async function loadPayPal(){
           headers:accountHeaders({'Content-Type':'application/json'}),
           body:JSON.stringify({
             items:cart.map(x=>x.id),
+            offerId:cart.find(x=>x.offerId)?.offerId,
             mondialRelayPoint:relayPoint
           })
         });
@@ -2034,6 +2093,7 @@ async function paypalDiagnostic(){
 
 function order(){
   if(!cart.length) return;
+  if(cart.some(item=>item.offerId)){alert("Utilisez PayPal pour commander au prix de votre offre acceptée.");return;}
 
   const relayPoint=requireMondialRelayPoint();
   if(!relayPoint) return;
@@ -2292,6 +2352,7 @@ async function subscribeArrivalAlert(event){
 
 load();
 loadPayPal();
+if(location.hash.startsWith('#offre=')) openAccount();
 
 
 
