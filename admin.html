@@ -540,7 +540,7 @@
 .analytics-bar{height:6px;background:#f0eee8;border-radius:999px;overflow:hidden;margin-top:5px}
 .analytics-bar>i{display:block;height:100%;background:#ffd400}
 @media(max-width:850px){.analytics-kpis{grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr}}
-</style><script defer src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script></head><body><div class="wrap"><div class="head"><div><h1>UPSTYLE — Administration</h1><div class="muted">Catalogue produits</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="yellow" id="ordersBtn" type="button" onclick="showOrders()">🧾 Mes commandes</button><button class="yellow" id="analyticsBtn" type="button" onclick="showAnalytics()">📊 Visites</button><button class="yellow" id="questionsBtn" type="button" onclick="showProductQuestions()">✉ Questions produits</button><button class="yellow" id="subscribersBtn" type="button" onclick="showSubscribers()">📣 Alertes arrivages</button><button class="yellow" id="usersBtn" type="button" onclick="showUsers()">👥 Utilisateurs</button><button class="yellow" id="checkProductsBtn" type="button" onclick="showProductCheck()">✓ Check produits</button><button class="yellow" onclick="newProduct()">+ Nouvel article</button></div></div>
+</style><script defer src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script></head><body><div class="wrap"><div class="head"><div><h1>UPSTYLE — Administration</h1><div class="muted">Catalogue produits</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="yellow" id="ordersBtn" type="button" onclick="showOrders()">🧾 Mes commandes</button><button class="yellow" id="analyticsBtn" type="button" onclick="showAnalytics()">📊 Visites</button><button class="yellow" id="offersBtn" type="button" onclick="showOffers()">Offres</button><button class="yellow" id="questionsBtn" type="button" onclick="showProductQuestions()">✉ Questions produits</button><button class="yellow" id="subscribersBtn" type="button" onclick="showSubscribers()">📣 Alertes arrivages</button><button class="yellow" id="usersBtn" type="button" onclick="showUsers()">👥 Utilisateurs</button><button class="yellow" id="checkProductsBtn" type="button" onclick="showProductCheck()">✓ Check produits</button><button class="yellow" onclick="newProduct()">+ Nouvel article</button></div></div>
 <div class="box"><label>Adresse API sécurisée</label>
 <div style="padding:10px 12px;border:1px solid #ddd;border-radius:10px;background:#f7f7f5;font-size:13px;word-break:break-all">
   https://soft-tree-927f.stephane-0f5.workers.dev
@@ -1117,6 +1117,84 @@ function filteredProductQuestions(){
       item.question
     ].join(' ')).includes(q);
   });
+}
+
+async function showOffers(){
+  let dialog=$('offersDialog');
+  if(!dialog){
+    dialog=document.createElement('dialog');
+    dialog.id='offersDialog';
+    dialog.style.cssText='width:min(920px,94vw);max-height:85vh;border:1px solid #ddd;border-radius:14px;padding:20px';
+    dialog.setAttribute('aria-labelledby','offersTitle');
+    dialog.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h2 id="offersTitle">Offres</h2><button type="button" data-close>Fermer</button></div><div id="offersContent"></div>';
+    dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+    document.body.append(dialog);
+  }
+  if(!dialog.open) dialog.showModal();
+  const list=$('offersContent');
+  list.textContent='Chargement des offres…';
+  try{
+    const {offers}=await req('/admin/offers');
+    if(!Array.isArray(offers)) throw Error('Réponse serveur invalide.');
+    list.replaceChildren();
+    if(!offers.length) list.textContent='Aucune offre reçue.';
+    for(const offer of offers){
+      const card=document.createElement('section');
+      card.style.cssText='border-top:1px solid #ddd;padding:14px 0';
+      const title=document.createElement('h3');
+      title.textContent=[offer.product_brand,offer.product_name].filter(Boolean).join(' — ');
+      const customer=document.createElement('p');
+      customer.textContent=offer.customer_name+' · '+offer.customer_email+' · '+new Date(offer.created_at).toLocaleString('fr-FR');
+      const message=document.createElement('p');
+      message.style.whiteSpace='pre-wrap';
+      message.textContent=offer.question;
+      card.append(title,customer,message);
+      const labels={accepted:'Offre acceptée',refused:'Offre refusée',counter:'Contre-offre'};
+      const form=document.createElement('form');
+      form.style.cssText='display:flex;flex-wrap:wrap;gap:10px;align-items:end';
+      form.innerHTML='<label>Décision <select name="decision"><option value="accepted">Accepter</option><option value="refused">Refuser</option><option value="counter">Faire une contre-offre</option></select></label><label data-counter hidden>Contre-offre (€) <input name="counter" type="number" min="0.01" max="1000000" step="0.01"></label><label>Commentaire <textarea name="comment" rows="2" maxlength="1500"></textarea></label><button type="submit" class="yellow">Envoyer par e-mail</button><span role="status"></span>';
+      const decision=form.elements.namedItem('decision');
+      const counter=form.elements.namedItem('counter');
+      const comment=form.elements.namedItem('comment');
+      const status=form.querySelector('[role=status]');
+      const submit=form.querySelector('[type=submit]');
+      function showCounter(){
+        form.querySelector('[data-counter]').hidden=decision.value!=='counter';
+        counter.required=decision.value==='counter';
+      }
+      decision.onchange=showCounter;
+      if(offer.decision){
+        decision.value=offer.decision;
+        counter.value=offer.counter_cents==null?'':(offer.counter_cents/100).toFixed(2);
+        comment.value=offer.comment||'';
+        decision.disabled=counter.readOnly=comment.readOnly=true;
+        status.textContent=offer.sent_at?labels[offer.decision]+' · e-mail envoyé':'Réponse enregistrée · envoi à confirmer';
+        submit.hidden=Boolean(offer.sent_at);
+        if(!offer.sent_at) submit.textContent='Réessayer l’envoi';
+      }
+      showCounter();
+      form.onsubmit=async event=>{
+        event.preventDefault();
+        if(submit.disabled||offer.sent_at) return;
+        submit.disabled=true;
+        status.textContent='Envoi en cours…';
+        try{
+          const answer=await req('/admin/offers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+            id:offer.id,decision:decision.value,counterCents:decision.value==='counter'?Math.round(Number(counter.value)*100):null,comment:comment.value
+          })});
+          if(!answer.ok) throw Error('Envoi non confirmé.');
+          await showOffers();
+        }catch(error){
+          status.textContent=error.message;
+          submit.disabled=false;
+        }
+      };
+      card.append(form);
+      list.append(card);
+    }
+  }catch(error){
+    list.textContent='Impossible de charger les offres. '+error.message;
+  }
 }
 
 function renderProductQuestions(){
