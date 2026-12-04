@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Câble de charge Maxonar VR 5m USB 3.0 vers USB C pour Meta Quest 3/Oculus Quest 2 - Noir",
+    "marque": "Maxonar",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Accessoires",
+    "genre": "",
+    "prixRetail": 35,
+    "prixVente": 15,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Câble de liaison Maxonar avec port de charge 5 m, compatible avec Meta Quest 3/Quest 3S/Oculus Quest 2/Pico 4, accessoires pour casque PC Steam VR, câble USB 3.0 vers USB-C haute vitesse 5 Gbit/s (noir)",
+    "photos": [
+      "photos/maxonar-1796404166707-1.jpg"
+    ],
+    "id": "maxonar-cable-de-charge-maxonar-vr-5m-usb-3-0-vers-usb-c-pour-meta-quest-3-oculus-quest-2-noir-1796404165708--taille-unique",
+    "variantGroupId": "maxonar-cable-de-charge-maxonar-vr-5m-usb-3-0-vers-usb-c-pour-meta-quest-3-oculus-quest-2-noir-1796404165708",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:09:28.839Z",
+    "updatedAt": "2026-12-04T17:09:28.839Z"
+  },
+  {
     "nom": "Supports muraux et plafond Notiela pour Sonos Era 100 noirs et orientables",
     "marque": "Notiela",
     "etatProduit": "Neuf",
