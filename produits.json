@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Supports muraux et plafond Notiela pour Sonos Era 100 noirs et orientables",
+    "marque": "Notiela",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Supports pour enceintes",
+    "genre": "",
+    "prixRetail": 49.99,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Supports Notiela noirs pour enceintes Sonos Era 100, à fixer au mur ou au plafond. L’inclinaison et le pivot réglables permettent d’adapter l’orientation des enceintes à votre installation. Leur design sobre s’intègre discrètement autour des enceintes. Produit neuf.",
+    "photos": [
+      "photos/notiela-1796404046373-1.jpg"
+    ],
+    "id": "notiela-supports-muraux-et-plafond-notiela-pour-sonos-era-100-noirs-et-orientables-1796404044756--taille-unique",
+    "variantGroupId": "notiela-supports-muraux-et-plafond-notiela-pour-sonos-era-100-noirs-et-orientables-1796404044756",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:07:28.688Z",
+    "updatedAt": "2026-12-04T17:07:28.688Z"
+  },
+  {
     "nom": "EZVIZ 3K(5MP) 2 Pack Camera Interieur, Caméra Surveillance C6N G1 3K",
     "marque": "Ezviz",
     "etatProduit": "Neuf avec étiquettes",
