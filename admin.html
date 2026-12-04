@@ -540,7 +540,7 @@
 .analytics-bar{height:6px;background:#f0eee8;border-radius:999px;overflow:hidden;margin-top:5px}
 .analytics-bar>i{display:block;height:100%;background:#ffd400}
 @media(max-width:850px){.analytics-kpis{grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr}}
-</style><script defer src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script></head><body><div class="wrap"><div class="head"><div><h1>UPSTYLE — Administration</h1><div class="muted">Catalogue produits</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="yellow" id="ordersBtn" type="button" onclick="showOrders()">🧾 Mes commandes</button><button class="yellow" id="analyticsBtn" type="button" onclick="showAnalytics()">📊 Visites</button><button class="yellow" id="offersBtn" type="button" onclick="showOffers()">Offres</button><button class="yellow" id="questionsBtn" type="button" onclick="showProductQuestions()">✉ Questions produits</button><button class="yellow" id="subscribersBtn" type="button" onclick="showSubscribers()">📣 Alertes arrivages</button><button class="yellow" id="usersBtn" type="button" onclick="showUsers()">👥 Utilisateurs</button><button class="yellow" id="checkProductsBtn" type="button" onclick="showProductCheck()">✓ Check produits</button><button class="yellow" onclick="newProduct()">+ Nouvel article</button></div></div>
+</style><script defer src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script></head><body><div class="wrap"><div class="head"><div><h1>UPSTYLE — Administration</h1><div class="muted">Catalogue produits</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="yellow" id="ordersBtn" type="button" aria-controls="ordersBox" aria-expanded="false" onclick="showOrders()">🧾 Mes commandes</button><button class="yellow" id="analyticsBtn" type="button" aria-controls="analyticsBox" aria-expanded="false" onclick="showAnalytics()">📊 Visites</button><button class="yellow" id="offersBtn" type="button" aria-controls="offersBox" aria-expanded="false" onclick="showOffers()">Offres</button><button class="yellow" id="questionsBtn" type="button" aria-controls="questionsBox" aria-expanded="false" onclick="showProductQuestions()">✉ Questions produits</button><button class="yellow" id="subscribersBtn" type="button" aria-controls="subscribersBox" aria-expanded="false" onclick="showSubscribers()">📣 Alertes arrivages</button><button class="yellow" id="usersBtn" type="button" aria-controls="usersBox" aria-expanded="false" onclick="showUsers()">👥 Utilisateurs</button><button class="yellow" id="checkProductsBtn" type="button" aria-controls="productCheckBox" aria-expanded="false" onclick="showProductCheck()">✓ Check produits</button><button class="yellow" onclick="newProduct()">+ Nouvel article</button></div></div>
 <div class="box"><label>Adresse API sécurisée</label>
 <div style="padding:10px 12px;border:1px solid #ddd;border-radius:10px;background:#f7f7f5;font-size:13px;word-break:break-all">
   https://soft-tree-927f.stephane-0f5.workers.dev
@@ -924,14 +924,22 @@ function setVisitPeriod(period){
   $('analyticsVisitPeriod')?.focus();
 }
 
+function setAdminPanelOpen(panelId, buttonId, open){
+  $(panelId).classList.toggle('hidden',!open);
+  $(buttonId).setAttribute('aria-expanded',String(open));
+}
+
 function showAnalytics(){
-  const box=$('analyticsBox');
-  if(box) box.classList.remove('hidden');
+  if(!$('analyticsBox').classList.contains('hidden')){
+    hideAnalytics();
+    return;
+  }
+  setAdminPanelOpen('analyticsBox','analyticsBtn',true);
   loadAnalytics();
 }
 
 function hideAnalytics(){
-  $('analyticsBox')?.classList.add('hidden');
+  setAdminPanelOpen('analyticsBox','analyticsBtn',false);
 }
 
 async function loadAnalytics(){
@@ -1074,14 +1082,16 @@ function renderAnalytics(){
 let adminUsers=[];
 
 function showProductQuestions(){
-  const box=$('questionsBox');
-  if(box) box.classList.remove('hidden');
+  if(!$('questionsBox').classList.contains('hidden')){
+    hideProductQuestions();
+    return;
+  }
+  setAdminPanelOpen('questionsBox','questionsBtn',true);
   loadProductQuestions();
 }
 
 function hideProductQuestions(){
-  const box=$('questionsBox');
-  if(box) box.classList.add('hidden');
+  setAdminPanelOpen('questionsBox','questionsBtn',false);
 }
 
 async function loadProductQuestions(){
@@ -1133,12 +1143,16 @@ function filteredProductQuestions(){
 }
 
 function showOffers(){
-  $('offersBox')?.classList.remove('hidden');
+  if(!$('offersBox').classList.contains('hidden')){
+    hideOffers();
+    return;
+  }
+  setAdminPanelOpen('offersBox','offersBtn',true);
   loadOffers();
 }
 
 function hideOffers(){
-  $('offersBox')?.classList.add('hidden');
+  setAdminPanelOpen('offersBox','offersBtn',false);
 }
 
 async function loadOffers(){
@@ -1303,14 +1317,16 @@ function renderProductQuestions(){
 }
 
 function showUsers(){
-  const box=$('usersBox');
-  if(box) box.classList.remove('hidden');
+  if(!$('usersBox').classList.contains('hidden')){
+    hideUsers();
+    return;
+  }
+  setAdminPanelOpen('usersBox','usersBtn',true);
   loadUsers();
 }
 
 function hideUsers(){
-  const box=$('usersBox');
-  if(box) box.classList.add('hidden');
+  setAdminPanelOpen('usersBox','usersBtn',false);
 }
 
 async function loadUsers(){
@@ -1470,14 +1486,16 @@ function exportUsersCsv(){
 
 
 function showSubscribers(){
-  const box=$('subscribersBox');
-  if(box) box.classList.remove('hidden');
+  if(!$('subscribersBox').classList.contains('hidden')){
+    hideSubscribers();
+    return;
+  }
+  setAdminPanelOpen('subscribersBox','subscribersBtn',true);
   loadSubscribers();
 }
 
 function hideSubscribers(){
-  const box=$('subscribersBox');
-  if(box) box.classList.add('hidden');
+  setAdminPanelOpen('subscribersBox','subscribersBtn',false);
 }
 
 async function loadSubscribers(){
@@ -1796,14 +1814,16 @@ function exportSubscribersCsv(){
 
 
 function showOrders(){
-  const box=$('ordersBox');
-  if(box) box.classList.remove('hidden');
+  if(!$('ordersBox').classList.contains('hidden')){
+    hideOrders();
+    return;
+  }
+  setAdminPanelOpen('ordersBox','ordersBtn',true);
   loadOrders();
 }
 
 function hideOrders(){
-  const box=$('ordersBox');
-  if(box) box.classList.add('hidden');
+  setAdminPanelOpen('ordersBox','ordersBtn',false);
 }
 
 async function loadOrders(){
@@ -2287,13 +2307,16 @@ function updateCheckProductsButton(){
 }
 
 function showProductCheck(){
+  if(!$('productCheckBox').classList.contains('hidden')){
+    hideProductCheck();
+    return;
+  }
   if(!Array.isArray(products) || !products.length){
     alert('Chargez d’abord le catalogue.');
     return;
   }
 
   const rows=getIncompleteCheckedProducts();
-  const box=$('productCheckBox');
   const summary=$('productCheckSummary');
   const list=$('productCheckList');
 
@@ -2328,13 +2351,13 @@ function showProductCheck(){
     `).join('');
   }
 
-  box.classList.remove('hidden');
-  box.scrollIntoView({behavior:'smooth',block:'start'});
+  setAdminPanelOpen('productCheckBox','checkProductsBtn',true);
+  $('productCheckBox').scrollIntoView({behavior:'smooth',block:'start'});
   updateCheckProductsButton();
 }
 
 function hideProductCheck(){
-  $('productCheckBox')?.classList.add('hidden');
+  setAdminPanelOpen('productCheckBox','checkProductsBtn',false);
 }
 
 function editFromProductCheck(id){
