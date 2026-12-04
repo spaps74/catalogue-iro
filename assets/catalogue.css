@@ -121,11 +121,11 @@ main{max-width:1200px;margin:auto;padding:10px}.grid{display:grid;grid-template-
 .detail-head h2{margin:0;flex:1}
 .detail-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
 .detail-action{width:42px;height:42px;border:0;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:23px;line-height:1;box-shadow:0 3px 12px #0002}
-.detail-action.favorite-btn{position:static;right:auto;bottom:auto;background:#fff;color:#111}
-.detail-action.favorite-btn.active{background:#111;color:#ffd400}
+.detail-action.favorite-btn{position:static;right:auto;bottom:auto;background:#fff;color:#c91835}
+.detail-action.favorite-btn.active{background:#111;color:#ff526b}
 .detail-cart-btn{background:#ffd400;color:#111}
 .detail-cart-btn:disabled{opacity:.4;cursor:not-allowed}
-.detail-question-btn{background:#f2f2f2;color:#111}
+.detail-action.detail-question-btn{background:#f2f2f2;color:#1565c0;font-size:27px}
 .detail-whatsapp-btn{background:#25D366;color:#fff;font-size:20px}
 .question-modal{position:fixed;inset:0;z-index:12000;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:18px}
 .question-modal.open{display:flex}
