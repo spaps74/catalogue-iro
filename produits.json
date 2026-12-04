@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Aulumu – Poignée anneau magnétique MagSafe noire à rotation omnidirectionnelle",
+    "marque": "Aulumu",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Coques Téléphones",
+    "genre": "",
+    "prixRetail": 49.95,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette poignée anneau magnétique Aulumu noire sert également de support pour téléphone. Sa fixation MagSafe et sa rotation omnidirectionnelle permettent d'ajuster son orientation selon l'utilisation. Son design circulaire ajouré présente des marquages blancs contrastants. Produit neuf.",
+    "photos": [
+      "photos/aulumu-1796404331796-1.jpg"
+    ],
+    "id": "aulumu-aulumu-poignee-anneau-magnetique-magsafe-noire-a-rotation-omnidirectionnelle-1796404326238--taille-unique",
+    "variantGroupId": "aulumu-aulumu-poignee-anneau-magnetique-magsafe-noire-a-rotation-omnidirectionnelle-1796404326238",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:12:19.941Z",
+    "updatedAt": "2026-12-04T17:12:19.941Z"
+  },
+  {
     "nom": "Câble de liaison de 5 m avec port de charge pour Meta Quest 3/Quest 2/Oculus Quest 2 - Blanc",
     "marque": "Maxonar",
     "etatProduit": "Retour Amazon comme neuf",
