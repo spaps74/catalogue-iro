@@ -1494,6 +1494,7 @@ function details(id,fromHistory=false){
     ${sizeSelector}
     <div class="detailphotos">${(selected.photos||[]).map((x,i)=>`<img src="${x}" onclick="openZoomGallery('${selected.id}',${i})" title="Cliquer pour agrandir">`).join('')}</div>
     <p class="detail-description">${escapeHtml(selected.description||'Aucune description renseignée.')}</p>
+    ${available?'<button type="button" class="btn" id="makeOfferBtn" style="border:1px solid #171717;border-radius:8px;padding:8px 12px;font-weight:800">Faire une offre</button>':''}
     <div class="detail-price-row">
       ${discountPercent(selected)>0?`<span class="retail">${euro(selected.prixRetail)}</span>`:''}
       <span class="sale">${euro(selected.prixVente)}</span>
@@ -1502,6 +1503,14 @@ function details(id,fromHistory=false){
   `;
 
   document.getElementById('detail').classList.add('open');
+  document.getElementById('makeOfferBtn')?.addEventListener('click',async event=>{
+    try{
+      const {openPriceOffer}=await import('/assets/price-offer.js?v=20261204');
+      openPriceOffer(selected,WORKER_URL+'/product-question');
+    }catch{
+      alert('Le formulaire d’offre est indisponible. Réessayez dans un instant.');
+    }
+  });
 }
 
 function toggleDetailFavorite(id,event){
