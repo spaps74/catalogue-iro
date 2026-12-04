@@ -1,5 +1,31 @@
 [
   {
+    "nom": "moft Folio Dynamique – Étui support magnétique iPad Pro 11 pouces Noir Jet",
+    "marque": "moft",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Étuis pour tablettes",
+    "genre": "",
+    "prixRetail": 55,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Étui Folio Dynamique moft pour iPad Pro 11 pouces, en coloris Noir Jet. Son design pliable permet de le transformer en support et de varier l’inclinaison de la tablette. Il dispose d’un système magnétique et d’une découpe pour le module photo arrière. Produit neuf.",
+    "photos": [
+      "photos/moft-1796404423794-1.jpg"
+    ],
+    "id": "moft-moft-folio-dynamique-etui-support-magnetique-ipad-pro-11-pouces-noir-jet-1796404422598--taille-unique",
+    "variantGroupId": "moft-moft-folio-dynamique-etui-support-magnetique-ipad-pro-11-pouces-noir-jet-1796404422598",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:13:46.946Z",
+    "updatedAt": "2026-12-04T17:13:46.946Z"
+  },
+  {
     "nom": "Aulumu – Poignée anneau magnétique MagSafe noire à rotation omnidirectionnelle",
     "marque": "Aulumu",
     "etatProduit": "Neuf",
