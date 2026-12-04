@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Notiela – Support plafond blanc réglable pour Sonos Era 100",
+    "marque": "Notiela",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Supports pour enceintes",
+    "genre": "",
+    "prixRetail": 29,
+    "prixVente": 17,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Support de plafond Notiela blanc pour enceinte Sonos Era 100, à l’état neuf. Son articulation permet une inclinaison de +15° à −30° et une rotation de ±90° pour ajuster l’orientation de l’enceinte. Il présente une platine de fixation rectangulaire et une tige verticale pour une installation suspendue.",
+    "photos": [
+      "photos/notiela-1796404898708-1.jpg"
+    ],
+    "id": "notiela-notiela-support-plafond-blanc-reglable-pour-sonos-era-100-1796404896991--taille-unique",
+    "variantGroupId": "notiela-notiela-support-plafond-blanc-reglable-pour-sonos-era-100-1796404896991",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-04T17:21:41.054Z",
+    "updatedAt": "2026-12-04T17:21:41.054Z"
+  },
+  {
     "nom": "MOFT MOVAS Support magnétique iPhone noir compatible MagSafe avec porte-cartes",
     "marque": "MOFT",
     "etatProduit": "Retour Amazon comme neuf",
