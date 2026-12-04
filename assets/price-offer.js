@@ -6,7 +6,7 @@ export function openPriceOffer(product, endpoint){
   dialog.setAttribute('aria-labelledby','priceOfferTitle');
   dialog.innerHTML=`
     <form style="display:grid;gap:12px">
-      <h2 id="priceOfferTitle" style="margin:0">Faire une offre</h2>
+      <h2 id="priceOfferTitle" style="margin:0">Faire une offre (raisonnable 😉)</h2>
       <p data-product style="margin:0"></p>
       <label>Votre offre (€)<input name="amount" type="number" min="0.01" step="0.01" required></label>
       <label>Votre nom<input name="name" autocomplete="name" maxlength="120" required></label>
