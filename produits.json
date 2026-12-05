@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Casquette MC2 Saint Barth Baseball Teddy – Beige",
+    "marque": "St Barth",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Accessoires",
+    "genre": "Mixte",
+    "prixRetail": 109,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour cette superbe casquette MC2 Saint Barth, modèle Baseball Teddy, au style tendance et à la texture effet mouton bouclé ultra-douce !\n\n✨ Caractéristiques :\n\nMarque : MC2 Saint Barth\n\nModèle : Baseball Teddy\n\nRéférence : BASB0021\n\nCouleur : Beige / écru\n\nTaille : Unique (One Size)\n\nMatière : Effet teddy / sherpa bouclé\n\nLogo : St. Barth brodé sur le devant\n\nÉtat : Neuve avec étiquette d'origine\n\n🤍 Une casquette originale, douce et élégante, parfaite pour compléter une tenue casual ou streetwear. Idéale pour la saison automne-hiver !\n\n🎁 Une belle idée cadeau pour les amateurs de mode et de la marque MC2 Saint Barth.",
+    "photos": [
+      "photos/st-barth-1796492704570-1.jpg"
+    ],
+    "id": "st-barth-casquette-mc2-saint-barth-baseball-teddy-beige-1796492703615--taille-unique",
+    "variantGroupId": "st-barth-casquette-mc2-saint-barth-baseball-teddy-beige-1796492703615",
+    "variantSize": "Unique",
+    "tailles": [
+      "Unique"
+    ],
+    "taille": "Unique",
+    "createdAt": "2026-12-05T17:45:07.230Z",
+    "updatedAt": "2026-12-05T17:45:07.230Z"
+  },
+  {
     "nom": "Sweat à capuche FILA Bourges Hoody Femme – Rose – Taille S",
     "marque": "Fila",
     "etatProduit": "Neuf avec étiquettes",
