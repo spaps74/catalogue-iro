@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Robe The Kooples fleurie",
+    "marque": "The Kooples",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Robes",
+    "genre": "Femmes",
+    "prixRetail": 245,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Très belle robe The Kooples à imprimé floral multicolore sur fond noir.\n\nSa coupe courte et féminine est marquée à la taille, avec une jupe fluide légèrement évasée. Les motifs dans les tons rose poudré, orange, jaune et vert lui donnent un style à la fois chic, bohème et élégant.\n- Marque : The Kooples\n- Taille : 1\n- Coloris : noir à imprimé floral multicolore\n- Manches courtes\n- Encolure ronde\n- Taille marquée\n- Jupe fluide et évasée\n- Doublure intérieure noire\n- Matière principale : 100 % viscose\n- État : neuve avec étiquette\n- Prix boutique indiqué : 245 €\nUne robe élégante et originale, parfaite avec des sandales, des escarpins ou des bottines.",
+    "photos": [
+      "photos/the-kooples-1796465653278-1.jpg",
+      "photos/the-kooples-1796465655240-2.jpg",
+      "photos/the-kooples-1796465657378-3.jpg"
+    ],
+    "id": "the-kooples-robe-the-kooples-fleurie-1796465652055--taille-unique",
+    "variantGroupId": "the-kooples-robe-the-kooples-fleurie-1796465652055",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T10:14:19.987Z",
+    "updatedAt": "2026-12-05T10:14:19.987Z"
+  },
+  {
     "nom": "Veste matelassée Adidas Terrex PrimaLoft femme",
     "marque": "Terrex",
     "etatProduit": "Neuf avec étiquettes",
