@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Petsafe porte pour animaux XL en aluminium avec rabat flexible",
+    "marque": "Petsafe",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Pour nos amis les bêtes",
+    "genre": "",
+    "prixRetail": 142.99,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette porte pour animaux Petsafe en taille XL est neuve et conçue pour les foyers accueillant plusieurs animaux. Son cadre rectangulaire en aluminium est prévu pour une utilisation intensive. Le rabat flexible translucide possède un rebord magnétique qui le maintient fermé. Un joint résistant aux intempéries complète l'ensemble, dont l'installation est annoncée comme facile.",
+    "photos": [
+      "photos/petsafe-1796454529076-1.jpg",
+      "photos/petsafe-1796454530631-2.jpg",
+      "photos/petsafe-1796454532524-3.jpg",
+      "photos/petsafe-1796454534277-4.jpg"
+    ],
+    "id": "petsafe-petsafe-porte-pour-animaux-xl-en-aluminium-avec-rabat-flexible-1796454527553--taille-unique",
+    "variantGroupId": "petsafe-petsafe-porte-pour-animaux-xl-en-aluminium-avec-rabat-flexible-1796454527553",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T07:08:56.002Z",
+    "updatedAt": "2026-12-05T07:08:56.002Z"
+  },
+  {
     "nom": "BOOX Note Max Tab X C Étui Coque Protection Magnétique Rabat Polyvalente Support Fonction Réveil/Veille Automatique (Noir)",
     "marque": "boox",
     "etatProduit": "Retour Amazon comme neuf",
