@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Selle de vélo Velmia Trekking noire, ergonomique et étanche",
+    "marque": "Velmia",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Accessoires vélo",
+    "genre": "",
+    "prixRetail": 34.99,
+    "prixVente": 20,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette selle de vélo Velmia Trekking associe un design ergonomique à un concept en 3 zones pour le confort d’assise. Elle présente une forme élargie à l’arrière, un canal central ajouré et des motifs texturés. Son revêtement noir est étanche et porte la mention « memory foam by VELMIA ». État : Retour Amazon comme neuf.",
+    "photos": [
+      "photos/velmia-1796452073840-1.jpg",
+      "photos/velmia-1796452075410-2.jpg",
+      "photos/velmia-1796452077169-3.jpg",
+      "photos/velmia-1796452078772-4.jpg"
+    ],
+    "id": "velmia-selle-de-velo-velmia-trekking-noire-ergonomique-et-etanche-1796452072724--taille-unique",
+    "variantGroupId": "velmia-selle-de-velo-velmia-trekking-noire-ergonomique-et-etanche-1796452072724",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T06:28:00.341Z",
+    "updatedAt": "2026-12-05T06:28:00.341Z"
+  },
+  {
     "nom": "SPGOOD Selle de vélo gel noire ergonomique avec housse et outils",
     "marque": "SPGOOD",
     "etatProduit": "Retour Amazon comme neuf",
