@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Adidas Originals SST TP – Pantalon de survêtement bleu – Taille XS",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Joggings",
+    "genre": "Mixte",
+    "prixRetail": 70,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "💙 Découvrez ce superbe pantalon de survêtement Adidas Originals SST TP, au style sportif et tendance !\n\n✨ Neuf avec étiquettes – Jamais porté\n\n✅ Marque : Adidas Originals\n✅ Modèle : SST TP\n✅ Référence : IM4542\n✅ Taille : XS\n✅ Couleur : Bleu royal / Blanc\n✅ Prix boutique : 70 €\n\n🔥 Détails :\n- Logo Adidas Trèfle brodé\n- Trois bandes blanches emblématiques sur les côtés\n- Deux poches zippées\n- Taille élastique confortable\n- Bas des jambes resserrés\n- Matière agréable à porter\n- Style sportswear, streetwear et décontracté",
+    "photos": [
+      "photos/adidas-1796492418141-1.jpg",
+      "photos/adidas-1796492420180-2.jpg"
+    ],
+    "id": "adidas-adidas-originals-sst-tp-pantalon-de-survetement-bleu-taille-xs-1796492417432--taille-unique",
+    "variantGroupId": "adidas-adidas-originals-sst-tp-pantalon-de-survetement-bleu-taille-xs-1796492417432",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T17:40:22.075Z",
+    "updatedAt": "2026-12-05T17:40:22.075Z"
+  },
+  {
     "nom": "didas Originals LA Trainer OG – Argent / Corail / Bleu marine",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
