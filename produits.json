@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Bottines HUNTER Play Short Camo Sole",
+    "marque": "Hunter",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottines",
+    "genre": "",
+    "prixRetail": 139,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ces superbes bottines de pluie HUNTER Play Short Camo Sole, au look moderne et original ! ✨\n\nLeur coloris blanc ivoire associé à une semelle camouflage jaune, beige, marron et noir apporte une touche tendance et unique.\n\n✅ Marque : HUNTER\n✅ Modèle : Play Short Camo Sole\n✅ Pointure : 37\n✅ État : Neuves, jamais portées\n✅ Couleur : Blanc ivoire / semelle camouflage\n✅ Matière : Caoutchouc imperméable\n✅ Semelle : Crantée et antidérapante\n✅ Détails : Logo HUNTER et languette arrière pour faciliter l'enfilage\n\n🌧️ 100 % imperméables, parfaites pour les journées pluvieuses, les balades ou un look urbain tendance.\n\n💖 Confortables, pratiques et faciles à assortir avec un jean, un legging ou une tenue décontractée.",
+    "photos": [
+      "photos/hunter-1796494854178-1.jpg",
+      "photos/hunter-1796494856103-2.jpg",
+      "photos/hunter-1796494857543-3.jpg",
+      "photos/hunter-1796494859080-4.jpg"
+    ],
+    "id": "hunter-bottines-hunter-play-short-camo-sole-1796494853313--taille-37",
+    "variantGroupId": "hunter-bottines-hunter-play-short-camo-sole-1796494853313",
+    "variantSize": "37",
+    "tailles": [
+      "37"
+    ],
+    "taille": "37",
+    "createdAt": "2026-12-05T18:21:00.650Z",
+    "updatedAt": "2026-12-05T18:21:00.650Z"
+  },
+  {
     "nom": "Bottes cavalières HUNTER",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
