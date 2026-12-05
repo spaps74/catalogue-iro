@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Adidas Originals – Sneakers futuristes lilas",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Mixte",
+    "prixRetail": 159,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🆕 État : Neuves, jamais portées\n👟 Marque : Adidas Originals\n📏 Pointure : 36 EU\n🎨 Coloris : Lilas / Lavande / Gris métallisé\n✨ Style : Sneakers rétro-futuristes\nDescription\n💜 Un look futuriste qui ne passe pas inaperçu !\n\nDécouvrez ces superbes baskets Adidas Originals au coloris lilas, associant une silhouette sportive audacieuse à des finitions métallisées.\n\nLeur design original se distingue par une semelle sculpturale à éléments tubulaires, une tige en mesh respirant et les trois bandes emblématiques Adidas.\n\nLes points forts :\n- Coloris lavande tendance\n- Semelle extérieure au design futuriste\n- Empiècements gris métallisé\n- Tige en mesh ajouré\n- Lacets assortis\n- Silhouette originale et affirmée",
+    "photos": [
+      "photos/adidas-1796491236272-1.jpg",
+      "photos/adidas-1796491238218-2.jpg",
+      "photos/adidas-1796491240046-3.jpg"
+    ],
+    "id": "adidas-adidas-originals-sneakers-futuristes-lilas-1796491234949--taille-unique",
+    "variantGroupId": "adidas-adidas-originals-sneakers-futuristes-lilas-1796491234949",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T17:20:43.519Z",
+    "updatedAt": "2026-12-05T17:20:43.519Z"
+  },
+  {
     "nom": "Adidas Response CL W – Beige / Écru",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
