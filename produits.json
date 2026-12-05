@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Hikenture Matelas de camping gonflable 210 × 64 × 10 cm – Pompe à pied, R 7,3",
+    "marque": "Hikenture",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Camping",
+    "genre": "",
+    "prixRetail": 89.99,
+    "prixVente": 45,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Ce matelas de camping Hikenture neuf présente un coloris gris et une surface de couchage alvéolée. Il mesure 210 × 64 cm pour une épaisseur de 10 cm. Sa pompe à pied intégrée permet de le gonfler sans pompe séparée. Sa valeur R annoncée de 7,3 et son isolation 4 saisons conviennent aux sorties en camping, randonnée et bivouac. Un sac de rangement est présenté pour le transport.",
+    "photos": [
+      "photos/hikenture-1796456139290-1.jpg",
+      "photos/hikenture-1796456140983-2.jpg",
+      "photos/hikenture-1796456142771-3.jpg",
+      "photos/hikenture-1796456144558-4.jpg",
+      "photos/hikenture-1796456146310-5.jpg"
+    ],
+    "id": "hikenture-hikenture-matelas-de-camping-gonflable-210-64-10-cm-pompe-a-pied-r-7-3-1796456137931--taille-unique",
+    "variantGroupId": "hikenture-hikenture-matelas-de-camping-gonflable-210-64-10-cm-pompe-a-pied-r-7-3-1796456137931",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T07:35:48.384Z",
+    "updatedAt": "2026-12-05T07:35:48.384Z"
+  },
+  {
     "nom": "Casque vélo adulte mixte kinglead gris avec éclairage, clignotants et télécommande",
     "marque": "kinglead",
     "etatProduit": "Neuf",
