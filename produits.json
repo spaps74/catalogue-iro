@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Hikenture Matelas de camping autogonflant gris 10 cm avec pompe électrique intégrée",
+    "marque": "Hikenture",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Camping",
+    "genre": "",
+    "prixRetail": 145.99,
+    "prixVente": 69,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Ce matelas de camping Hikenture gris associe une mousse de 10 cm d’épaisseur à une surface à reliefs. Sa pompe électrique intégrée permet un gonflage rapide sans effort manuel. Sa valeur R annoncée de 9,5 offre une haute isolation thermique. Sa forme rectangulaire aux angles arrondis convient au couchage en camping. État : Retour Amazon comme neuf.",
+    "photos": [
+      "photos/hikenture-1796456370195-1.jpg",
+      "photos/hikenture-1796456371473-2.jpg",
+      "photos/hikenture-1796456373089-3.jpg",
+      "photos/hikenture-1796456374949-4.jpg",
+      "photos/hikenture-1796456376623-5.jpg"
+    ],
+    "id": "hikenture-hikenture-matelas-de-camping-autogonflant-gris-10-cm-avec-pompe-electrique-integree-1796456367800--taille-unique",
+    "variantGroupId": "hikenture-hikenture-matelas-de-camping-autogonflant-gris-10-cm-avec-pompe-electrique-integree-1796456367800",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T07:39:38.294Z",
+    "updatedAt": "2026-12-05T07:39:38.294Z"
+  },
+  {
     "nom": "Hikenture Matelas de camping gonflable 210 × 64 × 10 cm – Pompe à pied, R 7,3",
     "marque": "Hikenture",
     "etatProduit": "Neuf",
