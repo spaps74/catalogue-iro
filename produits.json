@@ -1,5 +1,37 @@
 [
   {
+    "nom": "👟 LACOSTE AG-LT Lite AC – Chaussures de tennis",
+    "marque": "Lacoste",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Mixte",
+    "prixRetail": 149,
+    "prixVente": 65,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbes chaussures de tennis LACOSTE AG-LT Lite AC, au design sportif et moderne, dans un magnifique coloris vert foncé et blanc.\n\nConçues pour offrir confort, légèreté et stabilité sur le court, elles conviennent aussi parfaitement aux amateurs de sneakers sportives.\n\n✅ Marque : LACOSTE 🐊\n✅ Modèle : AG-LT Lite AC\n✅ Pointure : 37,5 EU\n✅ État : Neuf\n✅ Coloris : Vert foncé / Blanc\n✅ Genre : Mixte\n✅ Utilisation : Tennis – Toutes surfaces\n✅ Technologie : Semelle intermédiaire LSRFOAM pour un amorti confortable\n✅ Semelle extérieure : Motifs à chevrons pour une bonne adhérence\n✅ Fermeture : Lacets\n\n💚 Un modèle premium qui associe performance sportive et élégance Lacoste, avec son célèbre crocodile sur le côté.",
+    "photos": [
+      "photos/lacoste-1796493087312-1.jpg",
+      "photos/lacoste-1796493089173-2.jpg",
+      "photos/lacoste-1796493091083-3.jpg",
+      "photos/lacoste-1796493092860-4.jpg",
+      "photos/lacoste-1796493094669-5.jpg"
+    ],
+    "id": "lacoste-lacoste-ag-lt-lite-ac-chaussures-de-tennis-1796493084079--taille-37-5",
+    "variantGroupId": "lacoste-lacoste-ag-lt-lite-ac-chaussures-de-tennis-1796493084079",
+    "variantSize": "37.5",
+    "tailles": [
+      "37.5"
+    ],
+    "taille": "37.5",
+    "createdAt": "2026-12-05T17:51:36.420Z",
+    "updatedAt": "2026-12-05T17:51:36.420Z"
+  },
+  {
     "nom": "Adidas Originals Torsion TRDC EH1551 – Gris anthracite / Noir",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
