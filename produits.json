@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Doudoune sans manches JOTT femme – Vert kaki – À capuche",
+    "marque": "Jott",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Doudounes sans manches",
+    "genre": "Femmes",
+    "prixRetail": 159,
+    "prixVente": 45,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour cette superbe doudoune sans manches JOTT, dans un joli coloris vert kaki / olive.\n\nSon design matelassé et sa coupe sans manches permettent de la porter facilement sur un pull, un sweat ou un haut à manches longues. Parfaite pour la mi-saison et les journées fraîches !\n\n✨ Les détails qui font la différence :\n\nMarque : JOTT (Just Over The Top)\n\nModèle : Doudoune sans manches femme\n\nCouleur : Vert kaki / olive\n\nCapuche enveloppante\n\nFermeture zippée sur toute la longueur\n\nDeux poches latérales zippées\n\nCol montant avec deux boucles décoratives\n\nLogo JOTT sur la poitrine\n\nStyle : Casual chic / Urbain / Outdoor\n\n💚 À associer avec un jean, un legging ou un pantalon beige pour une tenue moderne et confortable",
+    "photos": [
+      "photos/jott-1796491055221-1.jpg"
+    ],
+    "id": "jott-doudoune-sans-manches-jott-femme-vert-kaki-a-capuche-1796491052789--taille-xs",
+    "variantGroupId": "jott-doudoune-sans-manches-jott-femme-vert-kaki-a-capuche-1796491052789",
+    "variantSize": "XS",
+    "tailles": [
+      "XS"
+    ],
+    "taille": "XS",
+    "createdAt": "2026-12-05T17:17:43.089Z",
+    "updatedAt": "2026-12-05T17:17:43.089Z"
+  },
+  {
     "nom": "Pantalon femme camouflage – Coupe ajustée – Kaki, gris et noir",
     "marque": "G-Star",
     "etatProduit": "Neuf avec étiquettes",
