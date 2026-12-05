@@ -32,7 +32,7 @@
     "nom": "Pantalon jogging HANRO femme – Beige crème",
     "marque": "Hanro",
     "etatProduit": "Seconde main",
-    "miseEnPremierePage": false,
+    "miseEnPremierePage": true,
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Pantalons larges",
     "genre": "Femmes",
@@ -55,7 +55,7 @@
     ],
     "taille": "S",
     "createdAt": "2026-12-05T14:06:43.565Z",
-    "updatedAt": "2026-12-05T14:06:43.565Z"
+    "updatedAt": "2026-12-05T14:11:38.099Z"
   },
   {
     "nom": "Pantalon large en velours côtelé ONE STEP – Écru",
