@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Veste matelassée Adidas Terrex PrimaLoft femme",
+    "marque": "Terrex",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Vestes de sport",
+    "genre": "Femmes",
+    "prixRetail": 229,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Magnifique veste technique Adidas Terrex pour femme, dans un superbe coloris rose lilas.\n\nModèle léger et chaud avec isolation PrimaLoft, idéal pour la randonnée, les activités outdoor ou le quotidien. Sa coupe sportive, sa capuche et ses nombreuses zones matelassées offrent confort et protection sans alourdir la silhouette.\n- Marque : Adidas Terrex\n- Référence : HH9302\n- Modèle : W TXMS Prima HDJ\n- Taille : M\n- Coloris : rose lilas\n- Isolation légère PrimaLoft\n- Confection intégrant du Parley Ocean Plastic\n- Capuche\n- Fermeture zippée intégrale\n- Deux poches latérales zippées\n- Bas ajustable\n- Trois bandes noires au dos\n- Logo Adidas Terrex sur la poitrine\n- Coupe légèrement plus longue au dos\n- État : neuve avec toutes ses étiquettes\nUne veste technique originale, légère et très agréable à porter, parfaite pour la mi-saison, la randonnée ou les journées fraîches.",
+    "photos": [
+      "photos/terrex-1796464914966-1.jpg",
+      "photos/terrex-1796464916595-2.jpg",
+      "photos/terrex-1796464918475-3.jpg"
+    ],
+    "id": "terrex-veste-matelassee-adidas-terrex-primaloft-femme-1796464913043--taille-m",
+    "variantGroupId": "terrex-veste-matelassee-adidas-terrex-primaloft-femme-1796464913043",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-12-05T10:02:00.162Z",
+    "updatedAt": "2026-12-05T10:02:00.162Z"
+  },
+  {
     "nom": "Bottes Hunter Original Tall noires pour femme à trois boucles – 36 à 39",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
