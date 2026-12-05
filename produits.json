@@ -29,35 +29,6 @@
     "updatedAt": "2026-12-05T17:57:46.518Z"
   },
   {
-    "nom": "Bottes cavalières HUNTER",
-    "marque": "Hunter",
-    "etatProduit": "Neuf avec étiquettes",
-    "miseEnPremierePage": false,
-    "categorie": "Chaussures / Baskets",
-    "sousCategorie": "Bottes",
-    "genre": "Femmes",
-    "prixRetail": 189,
-    "prixVente": 75,
-    "statut": "Disponible",
-    "sku": "",
-    "gtin": "",
-    "stock": 1,
-    "description": "✨ Magnifiques bottes hautes HUNTER, entièrement neuves !\n\nModèle élégant et intemporel, avec une superbe finition bicolore noir et marron chocolat.\n\n🌧️ Caractéristiques :\n- Marque : HUNTER\n- État : Neuves, jamais portées\n- Pointure : 40/41\n- Coloris : Noir et marron\n- Style : Bottes cavalières hautes\n- Matière imperméable, idéale pour les journées pluvieuses\n- Semelle extérieure crantée pour une bonne adhérence\n- Logo HUNTER sur le haut de la botte\n💎 Des bottes à la fois chic, pratiques et confortables, parfaites pour la ville, les balades ou la campagne.",
-    "photos": [
-      "photos/hunter-1796493458914-1.jpg",
-      "photos/hunter-1796493460961-2.jpg"
-    ],
-    "id": "hunter-bottes-cavalieres-hunter-1796493457448--taille-40",
-    "variantGroupId": "hunter-bottes-cavalieres-hunter-1796493457448",
-    "variantSize": "40",
-    "tailles": [
-      "40"
-    ],
-    "taille": "40",
-    "createdAt": "2026-12-05T17:57:42.620Z",
-    "updatedAt": "2026-12-05T17:57:42.620Z"
-  },
-  {
     "nom": "Bottines HUNTER Chelsea Commando noires",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
