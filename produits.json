@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Cycliste AMBUSH Monogram violet – Taille M",
+    "marque": "Ambush",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Shorts",
+    "genre": "",
+    "prixRetail": 250,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbe cycliste AMBUSH à imprimé monogramme intégral, dans un coloris violet très tendance.\n\nSa coupe ajustée, sa matière stretch et sa large taille élastiquée noire lui donnent un look moderne, sportif et streetwear. Une pièce forte, facile à porter avec un T-shirt oversize, un sweat ou une veste.\n- Marque : AMBUSH\n- Modèle : Monogram Short Leggings\n- Référence : BWCB007S22JER0013536\n- Taille : M\n- Coloris : Violet / lilas\n- Imprimé monogramme AMBUSH\n- Coupe cycliste ajustée\n- Taille haute élastiquée noire\n- Logo AMBUSH ton sur ton à la taille\n- Matière extensible et confortable\n- État : neuf avec étiquette\n- Prix boutique indiqué : 250 €\nUne pièce de créateur originale, parfaite pour un look mode, urbain ou sportswear premium.",
+    "photos": [
+      "photos/ambush-1796465815185-1.jpg",
+      "photos/ambush-1796465816733-2.jpg",
+      "photos/ambush-1796465818722-3.jpg",
+      "photos/ambush-1796465820254-4.jpg"
+    ],
+    "id": "ambush-cycliste-ambush-monogram-violet-taille-m-1796465811575--taille-m",
+    "variantGroupId": "ambush-cycliste-ambush-monogram-violet-taille-m-1796465811575",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-12-05T10:17:01.666Z",
+    "updatedAt": "2026-12-05T10:17:01.666Z"
+  },
+  {
     "nom": "Robe The Kooples fleurie",
     "marque": "The Kooples",
     "etatProduit": "Neuf avec étiquettes",
