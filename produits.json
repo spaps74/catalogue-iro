@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Adidas Originals Torsion TRDC EH1551 – Gris anthracite / Noir",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Enfants",
+    "prixRetail": 169,
+    "prixVente": 65,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🔥 Baskets Adidas Originals Torsion TRDC, modèle EH1551, au look rétro running des années 90, revisité dans un style moderne et tendance.\n\n✨ État : Neuves, jamais portées, sans boîte ni étiquette.\n\n👟 Caractéristiques :\n- Marque : Adidas Originals\n- Modèle : Torsion TRDC\n- Référence : EH1551\n- Pointure : 36 2/3 EU\n- Coloris : Gris anthracite / Noir\n- Design rétro running avec semelle épaisse\n- Tige associant textile respirant et empiècements synthétiques\n- Système Torsion pour une meilleure stabilité\n- Fermeture à lacets\n- Semelle extérieure crantée\n💎 Un modèle original et recherché, parfait pour les amateurs de sneakers Adidas et de looks streetwear.",
+    "photos": [
+      "photos/adidas-1796492873564-1.jpg",
+      "photos/adidas-1796492876865-2.jpg",
+      "photos/adidas-1796492880964-3.jpg"
+    ],
+    "id": "adidas-adidas-originals-torsion-trdc-eh1551-gris-anthracite-noir-1796492870559--taille-36-5",
+    "variantGroupId": "adidas-adidas-originals-torsion-trdc-eh1551-gris-anthracite-noir-1796492870559",
+    "variantSize": "36.5",
+    "tailles": [
+      "36.5"
+    ],
+    "taille": "36.5",
+    "createdAt": "2026-12-05T17:48:02.878Z",
+    "updatedAt": "2026-12-05T17:48:02.878Z"
+  },
+  {
     "nom": "T-shirt Calvin Klein Jeans Femme – Rouge – Taille XS",
     "marque": "Calvin Klein",
     "etatProduit": "Neuf avec étiquettes",
