@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Bottines HUNTER Chelsea Commando noires",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottines",
+    "genre": "Femmes",
+    "prixRetail": 159,
+    "prixVente": 65,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbes bottines de pluie HUNTER, modèle Chelsea Commando, coloris noir mat.\n\n✨ État : neuves, jamais portées\n\n👢 Pointure : 36\n- Modèle Chelsea tendance et intemporel\n- Caoutchouc imperméable, idéal pour la pluie\n- Empiècements élastiques sur les côtés\n- Languettes arrière pour faciliter l'enfilage\n- Semelle épaisse crantée et antidérapante\n- Logo HUNTER emblématique\nParfaites pour la ville, les promenades et les journées pluvieuses, tout en gardant un look chic et moderne.",
+    "photos": [
+      "photos/hunter-1796493376068-1.jpg",
+      "photos/hunter-1796493377846-2.jpg",
+      "photos/hunter-1796493379624-3.jpg"
+    ],
+    "id": "hunter-bottines-hunter-chelsea-commando-noires-1796493374832--taille-36",
+    "variantGroupId": "hunter-bottines-hunter-chelsea-commando-noires-1796493374832",
+    "variantSize": "36",
+    "tailles": [
+      "36"
+    ],
+    "taille": "36",
+    "createdAt": "2026-12-05T17:56:21.121Z",
+    "updatedAt": "2026-12-05T17:56:21.121Z"
+  },
+  {
     "nom": "Sweat à capuche DIESEL femme blanc",
     "marque": "Diesel",
     "etatProduit": "Neuf avec étiquettes",
