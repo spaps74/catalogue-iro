@@ -1,5 +1,33 @@
 [
   {
+    "nom": "SPGOOD Selle de vélo gel noire ergonomique avec housse et outils",
+    "marque": "SPGOOD",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Accessoires vélo",
+    "genre": "",
+    "prixRetail": 19.99,
+    "prixVente": 10,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Cette selle de vélo SPGOOD en gel est conçue pour le confort et l’absorption des chocs lors des sorties VTT ou sur route. Son design noir associe une assise élargie à l’arrière et une ouverture centrale allongée. Imperméable, elle est fournie avec une housse de selle, un système de fixation et deux clés de montage. État : Retour Amazon comme neuf.",
+    "photos": [
+      "photos/spgood-1796451968097-1.jpg",
+      "photos/spgood-1796451969704-2.jpg",
+      "photos/spgood-1796451971434-3.jpg"
+    ],
+    "id": "spgood-spgood-selle-de-velo-gel-noire-ergonomique-avec-housse-et-outils-1796451966306--taille-unique",
+    "variantGroupId": "spgood-spgood-selle-de-velo-gel-noire-ergonomique-avec-housse-et-outils-1796451966306",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T06:26:13.162Z",
+    "updatedAt": "2026-12-05T06:26:13.162Z"
+  },
+  {
     "nom": "BRDRC – Support téléphone en métal pour DJI Osmo Pocket 3, vis 1/4\" et sabot froid",
     "marque": "BRDRC",
     "etatProduit": "Neuf",
