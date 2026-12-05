@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Sweat à capuche FILA Bourges Hoody Femme – Rose – Taille S",
+    "marque": "Fila",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Sweats",
+    "genre": "Femmes",
+    "prixRetail": 69,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🌸 Craquez pour ce superbe sweat à capuche FILA, modèle Bourges Hoody, dans son joli coloris Chateau Rose !\n\n✨ Produit neuf avec étiquette d'origine, jamais porté.\n\nCaractéristiques :\n- Marque : FILA\n- Modèle : Bourges Hoody\n- Référence : FAW0104\n- Taille : S\n- Couleur : Chateau Rose (rose)\n- Coupe : Femme\n- Capuche avec cordons de serrage\n- Grande poche kangourou à l'avant\n- Bandes grises FILA le long des manches\n- Logo FILA sur la poitrine\n- Poignets et bas côtelés\n- Matière douce et confortable\n💕 Un sweat tendance et confortable, idéal pour un look sportswear, décontracté ou streetwear. Parfait avec un jean, un jogging ou un legging !",
+    "photos": [
+      "photos/fila-1796492587106-1.jpg"
+    ],
+    "id": "fila-sweat-a-capuche-fila-bourges-hoody-femme-rose-taille-s-1796492586348--taille-s",
+    "variantGroupId": "fila-sweat-a-capuche-fila-bourges-hoody-femme-rose-taille-s-1796492586348",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-12-05T17:43:09.474Z",
+    "updatedAt": "2026-12-05T17:43:09.474Z"
+  },
+  {
     "nom": "Adidas Originals Classic TP – Pantalon de survêtement vert – XXS",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
