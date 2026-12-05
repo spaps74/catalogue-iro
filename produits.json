@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Pantalon large OYSHO beige – Taille XS",
+    "marque": "Oysho",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pantalons larges",
+    "genre": "Femmes",
+    "prixRetail": 39,
+    "prixVente": 15,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Craquez pour ce superbe pantalon OYSHO, à la coupe large, fluide et décontractée, parfait pour un look chic, sportif et confortable !\n\n🏷️ État : NEUF avec étiquette\n\nDétails :\n- 🏷️ Marque : OYSHO\n- 📏 Taille : XS\n- 🎨 Couleur : beige clair / écru\n- 👖 Coupe large (wide leg)\n- ✨ Taille élastique avec cordon de serrage\n- 🤍 Bandes contrastantes sur les côtés\n- 💧 Tissu déperlant (résistant à l'eau)\n- 👌 Poches latérales\n- 🌸 Style casual, sportswear et tendance\n💖 Idéal pour vos tenues quotidiennes, vos voyages ou vos moments de détente. À associer avec des baskets, un sweat ou un petit haut ajusté !",
+    "photos": [
+      "photos/oysho-1796480272264-1.jpg"
+    ],
+    "id": "oysho-pantalon-large-oysho-beige-taille-xs-1796480271543--taille-unique",
+    "variantGroupId": "oysho-pantalon-large-oysho-beige-taille-xs-1796480271543",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T14:17:53.883Z",
+    "updatedAt": "2026-12-05T14:17:53.883Z"
+  },
+  {
     "nom": "Pantalon Chino SERGE BLANCO – Vert Kaki",
     "marque": "Serge Blanco",
     "etatProduit": "Neuf avec étiquettes",
