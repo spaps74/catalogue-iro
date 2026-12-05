@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Adidas Originals Stan Smith IH5352",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Mixte",
+    "prixRetail": 109,
+    "prixVente": 45,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Marque : Adidas Originals\nModèle : Stan Smith Junior\nRéférence : IH5352\nPointure : 35 ½ EU\nColoris : Blanc / Noir / Semelle gomme caramel\nCatégorie : Sneakers / Baskets lifestyle\nDescription\nCraquez pour les incontournables Adidas Stan Smith, dans une version rétro chic qui associe le blanc intemporel, un élégant renfort noir au talon et une semelle gomme couleur caramel.\n\nCe modèle revisite une silhouette iconique avec sa languette originale, ses trois bandes perforées et ses finitions soignées.\n\nLes atouts du modèle :\n- Design Adidas Originals intemporel\n- Tige blanche à effet cuir lisse\n- Renfort noir contrastant au talon\n- Semelle gomme au style vintage\n- Trois bandes latérales perforées\n- Semelle intérieure OrthoLite\n- Faciles à assortir avec toutes les tenues",
+    "photos": [
+      "photos/adidas-1796491354525-1.jpg"
+    ],
+    "id": "adidas-adidas-originals-stan-smith-ih5352-1796491353667--taille-35-5",
+    "variantGroupId": "adidas-adidas-originals-stan-smith-ih5352-1796491353667",
+    "variantSize": "35.5",
+    "tailles": [
+      "35.5"
+    ],
+    "taille": "35.5",
+    "createdAt": "2026-12-05T17:22:36.551Z",
+    "updatedAt": "2026-12-05T17:22:36.551Z"
+  },
+  {
     "nom": "Adidas Originals – Sneakers futuristes lilas",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
