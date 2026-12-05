@@ -3,7 +3,7 @@
     "nom": "Pantalon BA&SH en velours côtelé beige",
     "marque": "BA&SH",
     "etatProduit": "Seconde main",
-    "miseEnPremierePage": false,
+    "miseEnPremierePage": true,
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Pantalons larges",
     "genre": "Femmes",
@@ -26,7 +26,7 @@
     ],
     "taille": "38",
     "createdAt": "2026-12-05T14:09:59.588Z",
-    "updatedAt": "2026-12-05T14:09:59.588Z"
+    "updatedAt": "2026-12-05T14:11:27.513Z"
   },
   {
     "nom": "Pantalon jogging HANRO femme – Beige crème",
