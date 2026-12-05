@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Pantalon cargo Superdry Low Rise Para Cargo – W30 / EU 40",
+    "marque": "Superdry",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pantalons",
+    "genre": "Femmes",
+    "prixRetail": 89,
+    "prixVente": 29,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🔥 Superbe pantalon cargo SUPERDRY & Co, modèle Low Rise Para Cargo Pants, neuf avec étiquettes d'origine !\n\n✨ Caractéristiques :\n- Marque : Superdry\n- Modèle : Low Rise Para Cargo Pants\n- Taille : W30 – EU 40\n- Couleur : rose poudré / mauve clair\n- État : 100 % neuf avec étiquettes\n- Coupe taille basse (Low Rise)\n- Grandes poches cargo à rabat sur les côtés\n- Taille ajustable avec cordon\n- Bas des jambes resserrés\n- Tissu léger et confortable\n- Style casual, streetwear et tendance\n💖 Un pantalon original et facile à associer avec des baskets, un sweat ou un crop top.",
+    "photos": [
+      "photos/superdry-1796490492968-1.jpg"
+    ],
+    "id": "superdry-pantalon-cargo-superdry-low-rise-para-cargo-w30-eu-40-1796490491745--taille-40",
+    "variantGroupId": "superdry-pantalon-cargo-superdry-low-rise-para-cargo-w30-eu-40-1796490491745",
+    "variantSize": "40",
+    "tailles": [
+      "40"
+    ],
+    "taille": "40",
+    "createdAt": "2026-12-05T17:08:15.159Z",
+    "updatedAt": "2026-12-05T17:08:15.159Z"
+  },
+  {
     "nom": "Pull col roulé LAUREN RALPH LAUREN – Vert émeraude – Maille côtelée",
     "marque": "Ralph Lauren",
     "etatProduit": "Seconde main",
