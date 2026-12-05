@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Pantalon jogging HANRO femme – Beige crème",
+    "marque": "Hanro",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pantalons larges",
+    "genre": "Femmes",
+    "prixRetail": 125,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Très joli pantalon de jogging HANRO, marque suisse haut de gamme, dans une élégante couleur beige crème.\n\nUne pièce à la fois confortable, douce et chic, parfaite pour un look casual, cocooning ou sportswear.\n\n🤍 Détails :\n- Marque : HANRO\n- Taille : S\n- Couleur : beige clair / écru\n- Matière douce avec intérieur molletonné\n- Taille élastiquée avec cordon de serrage\n- Deux poches latérales\n- Bas de jambes resserrés avec finitions côtelées\n- Coupe décontractée et confortable\n✨ État : très bon état,",
+    "photos": [
+      "photos/hanro-1796479599822-1.jpg",
+      "photos/hanro-1796479601599-2.jpg"
+    ],
+    "id": "hanro-pantalon-jogging-hanro-femme-beige-creme-1796479598585--taille-s",
+    "variantGroupId": "hanro-pantalon-jogging-hanro-femme-beige-creme-1796479598585",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-12-05T14:06:43.565Z",
+    "updatedAt": "2026-12-05T14:06:43.565Z"
+  },
+  {
     "nom": "Pantalon large en velours côtelé ONE STEP – Écru",
     "marque": "One Step",
     "etatProduit": "Seconde main",
