@@ -9631,26 +9631,6 @@
     ]
   },
   {
-    "id": "adidas-adidas-samba-lt-38",
-    "nom": "Adidas Samba Lt",
-    "marque": "Adidas",
-    "etatProduit": "Neuf avec étiquettes",
-    "miseEnPremierePage": false,
-    "categorie": "Chaussures / Baskets",
-    "sousCategorie": "Baskets",
-    "genre": "Enfants",
-    "taille": "38",
-    "prixRetail": 129,
-    "prixVente": 46,
-    "statut": "Disponible",
-    "sku": "",
-    "stock": 1,
-    "description": "",
-    "photos": [
-      "photos/505.png"
-    ]
-  },
-  {
     "id": "adidas-adidas-superstar-cuir-38",
     "nom": "Adidas Superstar Cuir",
     "marque": "Adidas",
