@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Pantalon large en velours côtelé ONE STEP – Écru",
+    "marque": "One Step",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pantalons larges",
+    "genre": "",
+    "prixRetail": 119,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Très joli pantalon femme de la marque One Step, coloris écru / blanc cassé, en velours côtelé tout doux.\n\n✨ Les détails :\n- Marque : ONE STEP\n- Taille : 38\n- Couleur : écru / crème\n- Matière : velours côtelé\n- Coupe large et droite, très tendance\n- Taille avec passants et fermeture boutonnée\n- Poches latérales\n- Style chic, décontracté et intemporel\n🤍 Parfait avec un joli pull, un chemisier ou des baskets pour un look moderne et élégant.\n\nÉtat : très bel état, conforme aux photos.",
+    "photos": [
+      "photos/one-step-1796479415006-1.jpg"
+    ],
+    "id": "one-step-pantalon-large-en-velours-cotele-one-step-ecru-1796479414013--taille-unique",
+    "variantGroupId": "one-step-pantalon-large-en-velours-cotele-one-step-ecru-1796479414013",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T14:03:37.016Z",
+    "updatedAt": "2026-12-05T14:03:37.016Z"
+  },
+  {
     "nom": "Cycliste AMBUSH Monogram violet – Taille M",
     "marque": "Ambush",
     "etatProduit": "Neuf avec étiquettes",
