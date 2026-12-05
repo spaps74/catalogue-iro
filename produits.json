@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Casque vélo adulte mixte kinglead gris avec éclairage, clignotants et télécommande",
+    "marque": "kinglead",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Casques vélo et trottinette",
+    "genre": "Mixte",
+    "prixRetail": 79.99,
+    "prixVente": 45,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Ce casque vélo kinglead neuf, gris avec une visière noire, est destiné aux adultes et convient à un usage mixte. Il dispose d’un éclairage avant et arrière ainsi que de clignotants commandés par une télécommande sans fil. Rechargeable par USB, il offre un ajustement réglable et présente des ouvertures de ventilation. Il est certifié CE et NTA 8776.",
+    "photos": [
+      "photos/kinglead-1796455220835-1.jpg",
+      "photos/kinglead-1796455222367-2.jpg",
+      "photos/kinglead-1796455224439-3.jpg",
+      "photos/kinglead-1796455226188-4.jpg",
+      "photos/kinglead-1796455227997-5.jpg"
+    ],
+    "id": "kinglead-casque-velo-adulte-mixte-kinglead-gris-avec-eclairage-clignotants-et-telecommande-1796455219604--taille-unique",
+    "variantGroupId": "kinglead-casque-velo-adulte-mixte-kinglead-gris-avec-eclairage-clignotants-et-telecommande-1796455219604",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T07:20:29.554Z",
+    "updatedAt": "2026-12-05T07:20:29.554Z"
+  },
+  {
     "nom": "Petsafe porte pour animaux XL en aluminium avec rabat flexible",
     "marque": "Petsafe",
     "etatProduit": "Neuf",
