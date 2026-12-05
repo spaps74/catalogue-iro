@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Pull col roulé LAUREN RALPH LAUREN – Vert émeraude – Maille côtelée",
+    "marque": "Ralph Lauren",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pulls",
+    "genre": "Femmes",
+    "prixRetail": 129,
+    "prixVente": 29,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "💚 Superbe pull Lauren Ralph Lauren en maille côtelée, d'un magnifique vert émeraude.\n\nUne pièce élégante et intemporelle, parfaite pour un look chic et décontracté.\n\n✨ Caractéristiques :\n\nMarque : Lauren Ralph Lauren\n\nCouleur : Vert émeraude / vert canard\n\nModèle : Pull col roulé\n\nMatière : Maille côtelée\n\nManches : Longues\n\nDétails : Petit logo Lauren Ralph Lauren brodé sur le col\n\nCoupe : Ajustée, extensible\n\n💚 Idéal avec un jean, un pantalon habillé ou une jupe. Une belle pièce de marque pour l'automne et l'hiver.",
+    "photos": [
+      "photos/ralph-lauren-1796480474241-1.jpg",
+      "photos/ralph-lauren-1796480476019-2.jpg",
+      "photos/ralph-lauren-1796480477549-3.jpg"
+    ],
+    "id": "ralph-lauren-pull-col-roule-lauren-ralph-lauren-vert-emeraude-maille-cotelee-1796480471637--taille-s",
+    "variantGroupId": "ralph-lauren-pull-col-roule-lauren-ralph-lauren-vert-emeraude-maille-cotelee-1796480471637",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-12-05T14:21:19.126Z",
+    "updatedAt": "2026-12-05T14:21:19.126Z"
+  },
+  {
     "nom": "Sweat Adidas violet lilas – 3 bandes",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
