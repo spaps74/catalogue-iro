@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Veste G-Star RAW en jean bleu – Taille M",
+    "marque": "G-Star",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "vestes",
+    "genre": "",
+    "prixRetail": 289,
+    "prixVente": 69,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🔥 Superbe veste G-Star RAW pour homme, neuve et jamais portée !\n\nAffirmez votre style avec cette veste en denim bleu G-Star RAW, au look vintage et streetwear. Une pièce originale qui se distingue par son grand imprimé G-STAR RAW dans le dos.\n\n✨ Caractéristiques :\n\nMarque : G-Star RAW\n\nTaille : M – Attention, taille grand !\n\nÉtat : Neuf, jamais porté\n\nCouleur : Bleu denim\n\nMatière : Jean\n\nCoupe : Ample et décontractée\n\nFermeture : Boutonnée sur le devant\n\nCol : Classique\n\nManches : Longues avec poignets élastiqués\n\nDétails : Inscription G.S.R. sur la poitrine, grand imprimé G-STAR RAW blanc et rouge au dos, écusson décoratif sur le devant.\n\n💙 Une veste originale et tendance !\n\nIdéale pour la mi-saison, elle se porte facilement avec un jean noir, un chino ou un pantalon cargo.\n\n⚠️ Taille M, mais coupe généreuse : convient aux personnes recherchant un style oversize.",
+    "photos": [
+      "photos/g-star-1796490725763-1.jpg"
+    ],
+    "id": "g-star-veste-g-star-raw-en-jean-bleu-taille-m-1796490724751--taille-m",
+    "variantGroupId": "g-star-veste-g-star-raw-en-jean-bleu-taille-m-1796490724751",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-12-05T17:12:07.612Z",
+    "updatedAt": "2026-12-05T17:12:07.612Z"
+  },
+  {
     "nom": "Pantalon cargo Superdry Low Rise Para Cargo – W30 / EU 40",
     "marque": "Superdry",
     "etatProduit": "Neuf avec étiquettes",
