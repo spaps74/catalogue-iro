@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Adidas Response CL W – Beige / Écru",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Mixte",
+    "prixRetail": 149,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Le style running rétro des années 2000 !\n\nCraquez pour ces superbes Adidas Response CL W, des sneakers au look rétro et aux teintes beige, écru et blanc cassé, faciles à associer avec toutes vos tenues.\n\nLeur silhouette chunky, leurs empiècements texturés et leur semelle épaisse apportent une touche tendance et sportive à votre dressing.\n\n👟 Caractéristiques :\n- Marque : Adidas\n- Modèle : Response CL W\n- Référence : ID3148\n- Pointure : 36 2/3 EU\n- Coloris : Beige / Écru / Blanc cassé\n- Style : Running rétro / Y2K / Streetwear\n- Semelle : Épaisse, avec détails gomme\n- Fermeture : Lacets\n💛 Un modèle idéal avec un jean, un pantalon cargo ou un ensemble décontracté.",
+    "photos": [
+      "photos/adidas-1796491154836-1.jpg",
+      "photos/adidas-1796491158690-2.jpg",
+      "photos/adidas-1796491160973-3.jpg"
+    ],
+    "id": "adidas-adidas-response-cl-w-beige-ecru-1796491153607--taille-36-5",
+    "variantGroupId": "adidas-adidas-response-cl-w-beige-ecru-1796491153607",
+    "variantSize": "36.5",
+    "tailles": [
+      "36.5"
+    ],
+    "taille": "36.5",
+    "createdAt": "2026-12-05T17:19:24.471Z",
+    "updatedAt": "2026-12-05T17:19:24.471Z"
+  },
+  {
     "nom": "Doudoune sans manches JOTT femme – Vert kaki – À capuche",
     "marque": "Jott",
     "etatProduit": "Neuf avec étiquettes",
