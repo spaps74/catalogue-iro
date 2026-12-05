@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Pantalon femme camouflage – Coupe ajustée – Kaki, gris et noir",
+    "marque": "G-Star",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Jeans",
+    "genre": "Femmes",
+    "prixRetail": 109,
+    "prixVente": 29,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🌿 Adoptez un look tendance avec ce pantalon camouflage pour femme, idéal pour un style casual, urbain ou militaire chic !\n\n✨ Caractéristiques :\n\nMotif camouflage kaki, gris et noir\n\nCoupe ajustée, jambes fuselées\n\nFermeture à bouton et zip\n\nPoches avant et arrière\n\nPassants pour ceinture\n\nFacile à associer avec un pull noir, un t-shirt ou des bottines\n\n👖 Une pièce originale et polyvalente pour compléter votre garde-robe.",
+    "photos": [
+      "photos/g-star-1796490831110-1.jpg"
+    ],
+    "id": "g-star-pantalon-femme-camouflage-coupe-ajustee-kaki-gris-et-noir-1796490829977--taille-unique",
+    "variantGroupId": "g-star-pantalon-femme-camouflage-coupe-ajustee-kaki-gris-et-noir-1796490829977",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T17:13:53.164Z",
+    "updatedAt": "2026-12-05T17:13:53.164Z"
+  },
+  {
     "nom": "Veste G-Star RAW en jean bleu – Taille M",
     "marque": "G-Star",
     "etatProduit": "Neuf avec étiquettes",
