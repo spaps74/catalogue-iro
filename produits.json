@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Sweat DIESEL Femme Noir",
+    "marque": "Diesel",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Sweats",
+    "genre": "Femmes",
+    "prixRetail": 149,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbe sweat court DIESEL pour femme, au style moderne et tendance.\n\n✨ Neuf, jamais porté\n🏷️ Prix boutique : 149 €\n📏 Taille : S\n🎨 Couleur : noir\n\nDétails :\n- Logo DIESEL brodé en blanc sur la poitrine\n- Coupe courte (crop), très tendance\n- Manches longues\n- Col rond\n- Finitions côtelées aux poignets et à la taille\n- Style chic, casual et sportswear\nUn sweat de marque idéal avec un jean taille haute, un pantalon ou une jupe.",
+    "photos": [
+      "photos/diesel-1796493183417-1.jpg",
+      "photos/diesel-1796493185035-2.jpg",
+      "photos/diesel-1796493186998-3.jpg",
+      "photos/diesel-1796493188663-4.jpg"
+    ],
+    "id": "diesel-sweat-diesel-femme-noir-1796493181714--taille-s",
+    "variantGroupId": "diesel-sweat-diesel-femme-noir-1796493181714",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-12-05T17:53:11.998Z",
+    "updatedAt": "2026-12-05T17:53:11.998Z"
+  },
+  {
     "nom": "👟 LACOSTE AG-LT Lite AC – Chaussures de tennis",
     "marque": "Lacoste",
     "etatProduit": "Neuf avec étiquettes",
