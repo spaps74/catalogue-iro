@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Sweat à capuche DIESEL femme blanc",
+    "marque": "Diesel",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Sweats",
+    "genre": "Femmes",
+    "prixRetail": 149,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbe sweat à capuche DIESEL pour femme, blanc avec grand logo Diesel noir sur la poitrine et inscription For Successful Living.\n\nUn modèle tendance, idéal pour un look casual, streetwear ou sportswear.\n\n✅ Marque : DIESEL\n✅ Taille : XS\n✅ État : Neuf\n✅ Couleur : Blanc\n✅ Coupe : Décontractée, légèrement courte\n✅ Détails : Capuche avec cordons, manches longues et finitions côtelées\n\n🤍 Facile à associer avec un jean, un legging ou un pantalon cargo.",
+    "photos": [
+      "photos/diesel-1796493271256-1.jpg",
+      "photos/diesel-1796493272943-2.jpg",
+      "photos/diesel-1796493274293-3.jpg"
+    ],
+    "id": "diesel-sweat-a-capuche-diesel-femme-blanc-1796493270389--taille-xs",
+    "variantGroupId": "diesel-sweat-a-capuche-diesel-femme-blanc-1796493270389",
+    "variantSize": "XS",
+    "tailles": [
+      "XS"
+    ],
+    "taille": "XS",
+    "createdAt": "2026-12-05T17:54:35.586Z",
+    "updatedAt": "2026-12-05T17:54:35.586Z"
+  },
+  {
     "nom": "Sweat DIESEL Femme Noir",
     "marque": "Diesel",
     "etatProduit": "Neuf avec étiquettes",
