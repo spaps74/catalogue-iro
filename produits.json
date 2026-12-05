@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Pantalon BA&SH en velours côtelé beige",
+    "marque": "BA&SH",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pantalons larges",
+    "genre": "Femmes",
+    "prixRetail": 129,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ce superbe pantalon BA&SH en velours côtelé beige sable, à la fois chic, tendance et confortable !\n\n✨ Détails :\n- Marque : BA&SH\n- Taille : 38\n- Couleur : beige sable / taupe clair\n- Matière : velours côtelé doux et texturé\n- Coupe large, jambes droites et amples\n- Ceinture cordon tressé assortie avec embouts métalliques\n- Poches pratiques\n- Fermeture zippée et agrafes\n- État : parfait état\n🤎 Une pièce élégante et intemporelle, idéale avec un pull en maille, une chemise ou un blazer. À porter avec des baskets, des bottines ou des talons pour un look casual chic.",
+    "photos": [
+      "photos/ba-sh-1796479795782-1.jpg",
+      "photos/ba-sh-1796479797520-2.jpg"
+    ],
+    "id": "ba-sh-pantalon-ba-sh-en-velours-cotele-beige-1796479794518--taille-38",
+    "variantGroupId": "ba-sh-pantalon-ba-sh-en-velours-cotele-beige-1796479794518",
+    "variantSize": "38",
+    "tailles": [
+      "38"
+    ],
+    "taille": "38",
+    "createdAt": "2026-12-05T14:09:59.588Z",
+    "updatedAt": "2026-12-05T14:09:59.588Z"
+  },
+  {
     "nom": "Pantalon jogging HANRO femme – Beige crème",
     "marque": "Hanro",
     "etatProduit": "Seconde main",
