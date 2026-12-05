@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Pull Polo en Maille Noire Effet Duveteux",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pulls",
+    "genre": "Mixte",
+    "prixRetail": 119,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🖤 Superbe pull Adidas Originals neuf avec étiquette !\n\nModèle original et tendance, associant une maille noire à des bandes texturées effet duveteux pour un style à la fois sportif, chic et vintage.\n\n✨ Caractéristiques :\n\nMarque : Adidas Originals\n\nRéférence : JX3835\n\nTaille : XS\n\nCouleur : Noir avec bandes blanches\n\nCoupe : Pull à manches longues\n\nCol : Polo avec patte de boutonnage\n\nMatière : Maille alternant textures lisses et duveteuses\n\nDétails : Bandes Adidas le long des manches, logo Trèfle brodé, poignets et bas côtelés\n\nÉtat : Neuf avec étiquette d'origine, jamais porté\n\n🔥 Un modèle Adidas Originals qui sort de l'ordinaire !\n\nSon mélange de textures et ses bandes contrastantes lui donnent un look rétro sportswear très tendance.\n\nParfait avec un jean, un pantalon cargo ou un pantalon habillé pour un style streetwear chic.",
+    "photos": [
+      "photos/adidas-1796480074745-1.jpg",
+      "photos/adidas-1796480076472-2.jpg",
+      "photos/adidas-1796480078002-3.jpg",
+      "photos/adidas-1796480079425-4.jpg"
+    ],
+    "id": "adidas-pull-polo-en-maille-noire-effet-duveteux-1796480073412--taille-xs",
+    "variantGroupId": "adidas-pull-polo-en-maille-noire-effet-duveteux-1796480073412",
+    "variantSize": "XS",
+    "tailles": [
+      "XS"
+    ],
+    "taille": "XS",
+    "createdAt": "2026-12-05T14:14:41.251Z",
+    "updatedAt": "2026-12-05T14:14:41.251Z"
+  },
+  {
     "nom": "Pantalon BA&SH en velours côtelé beige",
     "marque": "BA&SH",
     "etatProduit": "Seconde main",
