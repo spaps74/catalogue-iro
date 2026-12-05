@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Adidas Originals Classic TP – Pantalon de survêtement vert – XXS",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Joggings",
+    "genre": "Mixte",
+    "prixRetail": 70,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Découvrez ce pantalon de survêtement Adidas Originals Classic TP, au style rétro et sportif, dans un superbe coloris vert foncé avec les trois bandes emblématiques sur les côtés.\n\n✨ Caractéristiques :\n- Marque : Adidas Originals\n- Modèle : Classic TP\n- Taille : XXS\n- Couleur : vert foncé avec bandes vert clair\n- Taille élastiquée pour un maintien confortable\n- Deux poches latérales zippées\n- Logo Adidas Trèfle sur la cuisse\n- Coupe droite, style vintage / streetwear\n- État : neuf avec étiquette d'origine, jamais porté\n💚 Un pantalon tendance et confortable, idéal pour un look casual, sportswear ou streetwear.",
+    "photos": [
+      "photos/adidas-1796492508960-1.jpg",
+      "photos/adidas-1796492510871-2.jpg"
+    ],
+    "id": "adidas-adidas-originals-classic-tp-pantalon-de-survetement-vert-xxs-1796492508037--taille-xxs",
+    "variantGroupId": "adidas-adidas-originals-classic-tp-pantalon-de-survetement-vert-xxs-1796492508037",
+    "variantSize": "XXS",
+    "tailles": [
+      "XXS"
+    ],
+    "taille": "XXS",
+    "createdAt": "2026-12-05T17:41:52.989Z",
+    "updatedAt": "2026-12-05T17:41:52.989Z"
+  },
+  {
     "nom": "Adidas Originals SST TP – Pantalon de survêtement bleu – Taille XS",
     "marque": "Adidas",
     "etatProduit": "Neuf avec étiquettes",
