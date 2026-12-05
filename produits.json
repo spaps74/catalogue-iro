@@ -1,5 +1,31 @@
 [
   {
+    "nom": "Sweat Adidas violet lilas – 3 bandes",
+    "marque": "Adidas",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Sweats",
+    "genre": "Femmes",
+    "prixRetail": 79,
+    "prixVente": 29,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Superbe sweat Adidas violet lilas, 100 % neuf avec étiquette, jamais porté !\n\nUn modèle sportswear tendance, idéal pour un look décontracté et confortable.\n\n💜 Caractéristiques :\n- Marque : Adidas\n- État : Neuf avec étiquette\n- Taille : XS (32-34)\n- Couleur : Violet lilas / mauve\n- Manches : Longues\n- Col : Rond\n- Détails : Bandes blanches emblématiques Adidas sur les manches\n- Logo : Adidas blanc sur la poitrine\n- Finitions : Poignets et taille côtelés\n🌟 Parfait avec un jean, un legging ou un pantalon de jogging pour un style sportif et moderne.",
+    "photos": [
+      "photos/adidas-1796480353977-1.jpg"
+    ],
+    "id": "adidas-sweat-adidas-violet-lilas-3-bandes-1796480353075--taille-unique",
+    "variantGroupId": "adidas-sweat-adidas-violet-lilas-3-bandes-1796480353075",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-05T14:19:15.671Z",
+    "updatedAt": "2026-12-05T14:19:15.671Z"
+  },
+  {
     "nom": "Pantalon large OYSHO beige – Taille XS",
     "marque": "Oysho",
     "etatProduit": "Neuf avec étiquettes",
