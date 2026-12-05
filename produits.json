@@ -1,5 +1,33 @@
 [
   {
+    "nom": "T-shirt Calvin Klein Jeans Femme – Rouge – Taille XS",
+    "marque": "Calvin Klein",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "T-shirts",
+    "genre": "",
+    "prixRetail": 69,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ce superbe t-shirt Calvin Klein Jeans, au coloris rouge vif, parfait pour apporter une touche de couleur à vos tenues !\n\n✨ Caractéristiques :\n- Marque : Calvin Klein Jeans\n- Taille : XS\n- Couleur : Rouge (Fiery Red)\n- Coupe : Féminine, légèrement ajustée\n- Col : V\n- Manches : Courtes\n- Logo : CK brodé sur la poitrine\n- État : Neuf avec étiquettes d'origine\n- Référence : J20J223692 X47\n❤️ Un incontournable du dressing féminin, facile à associer avec un jean, un short ou une jupe pour un look chic et décontracté.",
+    "photos": [
+      "photos/calvin-klein-1796492767216-1.jpg"
+    ],
+    "id": "calvin-klein-t-shirt-calvin-klein-jeans-femme-rouge-taille-xs-1796492766378--taille-xs",
+    "variantGroupId": "calvin-klein-t-shirt-calvin-klein-jeans-femme-rouge-taille-xs-1796492766378",
+    "variantSize": "XS",
+    "tailles": [
+      "XS"
+    ],
+    "taille": "XS",
+    "createdAt": "2026-12-05T17:46:09.206Z",
+    "updatedAt": "2026-12-05T17:46:09.206Z"
+  },
+  {
     "nom": "Casquette MC2 Saint Barth Baseball Teddy – Beige",
     "marque": "St Barth",
     "etatProduit": "Neuf avec étiquettes",
