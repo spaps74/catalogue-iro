@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Nike Jordan Max Aura 7 – Blanc / Bleu",
+    "marque": "Nike",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Baskets",
+    "genre": "Hommes",
+    "prixRetail": 119.9,
+    "prixVente": 65,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🔥 Superbes baskets Jordan Max Aura 7, au design moderne et sportif, dans un magnifique coloris blanc, bleu marine et bleu turquoise.\n\n✨ Caractéristiques :\n- Marque : Nike Jordan\n- Modèle : Jordan Max Aura 7\n- Pointure : 47 EU / 12.5 US\n- Coloris : White / Pure Platinum / Blue Chill\n- Référence : HQ2091-101\n- État : Très bel état visuel, semelles peu marquées\n- Boîte d'origine incluse 📦\n💎 Les points forts :\n\n✔️ Design Jordan emblématique et tendance\n✔️ Superbe association de couleurs\n✔️ Semelle épaisse pour un bon amorti\n✔️ Idéales pour un look streetwear, sportswear ou décontracté\n✔️ Modèle confortable et polyvalent",
+    "photos": [
+      "photos/nike-1796545587011-1.jpg",
+      "photos/nike-1796545588852-2.jpg",
+      "photos/nike-1796545590750-3.jpg"
+    ],
+    "id": "nike-nike-jordan-max-aura-7-blanc-bleu-1796545585637--taille-47",
+    "variantGroupId": "nike-nike-jordan-max-aura-7-blanc-bleu-1796545585637",
+    "variantSize": "47",
+    "tailles": [
+      "47"
+    ],
+    "taille": "47",
+    "createdAt": "2026-12-06T08:26:32.080Z",
+    "updatedAt": "2026-12-06T08:26:32.080Z"
+  },
+  {
     "nom": "Doudoune sans manches Boxy Puffer Vest",
     "marque": "Rains",
     "etatProduit": "Neuf avec étiquettes",
