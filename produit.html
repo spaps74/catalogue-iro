@@ -266,9 +266,10 @@ async function loadProduct(){
 
     const selected=await productRes.json().catch(()=>({}));
     if(!productRes.ok) throw new Error(selected.error||`HTTP ${productRes.status}`);
+    if(selected.masqueDuCatalogue===true) throw new Error('Ce produit est indisponible.');
 
     const catalog=await catalogRes.json().catch(()=>[]);
-    currentVariants=variantsForProduct(selected,Array.isArray(catalog)?catalog:[]);
+    currentVariants=variantsForProduct(selected,Array.isArray(catalog)?catalog.filter(p=>p.masqueDuCatalogue!==true):[]);
 
     if(!currentVariants.length) currentVariants=[selected];
 

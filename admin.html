@@ -686,6 +686,13 @@
   <option value="Retour Amazon bon état">Retour Amazon bon état</option>
 </select></div>
 <div class="featured-field">
+  <label class="featured-toggle">
+    <input id="masqueDuCatalogue" type="checkbox">
+    <span>Masquer l’annonce sur la boutique</span>
+  </label>
+  <div class="muted">L’annonce reste disponible ici. Décochez cette option et enregistrez pour la réafficher.</div>
+</div>
+<div class="featured-field">
   <label for="miseEnPremierePage">Mise en première page</label>
   <label class="featured-toggle">
     <input id="miseEnPremierePage" type="checkbox">
@@ -2188,7 +2195,7 @@ function renderList(){
   const list=products.filter(p=>{
     if(!q) return true;
     const hay=[
-      p.nom,p.marque,p.categorie,productSizes(p).join(' '),p.sku,p.gtin,p.ean,p.upc,p.statut,p.description,p.prixVente,p.prixRetail
+      p.nom,p.marque,p.categorie,productSizes(p).join(' '),p.sku,p.gtin,p.ean,p.upc,p.statut,p.masqueDuCatalogue===true?'Masquée':'',p.description,p.prixVente,p.prixRetail
     ].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
     return hay.includes(q);
   });
@@ -2206,7 +2213,7 @@ function renderList(){
             <div class="item-text">
               <b>${escapeHtmlValue(p.marque||'')} — ${escapeHtmlValue(p.nom||'')}</b>
               <div class="muted">
-                ${p.miseEnPremierePage?'⭐ Première page · ':''}
+                ${p.masqueDuCatalogue===true?'Masquée sur la boutique · ':p.miseEnPremierePage?'⭐ Première page · ':''}
                 ${escapeHtmlValue(p.categorie||'')}
                 ${(p.sousCategorie||p.sous_categorie)?' · Sous-catégorie : '+escapeHtmlValue(p.sousCategorie||p.sous_categorie):''}
                 ${p.genre?' · '+escapeHtmlValue(p.genre):''}
@@ -2845,6 +2852,7 @@ function edit(id){
   refreshSizeSuggestions(p.tailles||p.taille||'');
 
   if($('etatProduit')) $('etatProduit').value=p.etatProduit||p.etat||'';
+  $('masqueDuCatalogue').checked=p.masqueDuCatalogue===true;
   if($('miseEnPremierePage')) $('miseEnPremierePage').checked=!!p.miseEnPremierePage;
   $('achat').value=purchasePricesReady ? (purchasePrices[p.id]??'') : '';
   $('retail').value=p.prixRetail||'';
@@ -2863,6 +2871,7 @@ function clear(){
   refreshCategories('');
   $('statut').value='Disponible';
   if($('etatProduit')) $('etatProduit').value='';
+  $('masqueDuCatalogue').checked=false;
   if($('miseEnPremierePage')) $('miseEnPremierePage').checked=false;
   $('stock').value=1;
   $('photos').value='';
@@ -4111,6 +4120,7 @@ async function publish(options={}){
       marque:$('marque').value.trim(),
       etatProduit:$('etatProduit').value,
       miseEnPremierePage:!!$('miseEnPremierePage')?.checked,
+      masqueDuCatalogue:$('masqueDuCatalogue').checked,
       categorie:getCurrentCategory(),
       sousCategorie:getCurrentSousCategorie(),
       genre:$('genre')?.value||'',
@@ -4240,6 +4250,9 @@ async function publish(options={}){
 
     const firstSaved=savedVariants[0];
     if(!firstSaved) throw new Error("Aucune variante n'a été enregistrée.");
+    if(savedVariants.some(saved=>!products.some(p=>p.id===saved.id && (p.masqueDuCatalogue===true)===common.masqueDuCatalogue))){
+      throw new Error("La visibilité de l’annonce n’a pas été confirmée par le catalogue.");
+    }
 
 
 

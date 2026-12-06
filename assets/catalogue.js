@@ -236,6 +236,7 @@ async function load(){
     products=await r.json();
   }
 
+  products=products.filter(p=>p.masqueDuCatalogue!==true);
   build();
   setupCategoryDropdowns();
   if(location.pathname.startsWith('/categories/'))restoreCategoryPath();

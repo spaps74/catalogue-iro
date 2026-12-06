@@ -13,7 +13,7 @@ function generate(products,home,product,paths,dates){
  const condition=p=>/^neuf\b/i.test(p.etatProduit||"")?"new":/^(retour amazon|seconde main)/i.test(p.etatProduit||"")?"used":"";
  const imageList=p=>(Array.isArray(p.photos)?p.photos:[]).filter(x=>typeof x==="string"&&x.trim()).map(x=>x.trim()).filter(x=>/^https:\/\//i.test(x)||paths.has(x.replace(/^\/+/,""))).map(x=>/^https:\/\//i.test(x)?x:base+"/"+x.replace(/^\/+/,"").split("/").map(encodeURIComponent).join("/"));
  const gtin=p=>{let v=clean(p.gtin).trim();if(!/^(?:\d{8}|\d{12}|\d{13}|\d{14})$/.test(v)||/^0+$/.test(v))return "";let sum=0;for(let i=v.length-2,j=0;i>=0;i--,j++)sum+=Number(v[i])*(j%2?1:3);return (10-sum%10)%10===Number(v.at(-1))?v:""};
- const data=products.filter(p=>typeof p.id==="string"&&p.id&&p.nom);if(new Set(data.map(p=>p.id)).size!==data.length)throw Error("Duplicate product IDs");
+ const data=products.filter(p=>p.masqueDuCatalogue!==true&&typeof p.id==="string"&&p.id&&p.nom);if(new Set(data.map(p=>p.id)).size!==data.length)throw Error("Duplicate product IDs");
  const files={},urls=new Map(),groups=new Map(),items=[],excluded={sold:0,lost:0,missing:0};const addURL=(path,date)=>urls.set(base+path,date||"");
  const realDate=v=>/^\d{4}-\d{2}-\d{2}/.test(v||"")&&Number.isFinite(Date.parse(v))?v.slice(0,10):"";
  const latest=(...vs)=>vs.map(realDate).filter(Boolean).sort().at(-1)||"";
