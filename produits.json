@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Doudoune sans manches Boxy Puffer Vest",
+    "marque": "Rains",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Doudounes sans manches",
+    "genre": "",
+    "prixRetail": 275,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Découvrez cette superbe doudoune sans manches RAINS, marque danoise reconnue pour son design minimaliste et ses vêtements techniques haut de gamme.\n\n🖤 Modèle : Boxy Puffer Vest Pre\n📏 Taille : M\n🎨 Coloris : Black / Fossil (noir et blanc cassé)\n🏷️ Référence : 15080\n✨ État : Neuve avec étiquettes d'origine\n\n❄️ Caractéristiques :\n- Coupe boxy moderne et tendance\n- Design matelassé bicolore noir et blanc cassé\n- Matière imperméable avec colonne d'eau de 4 000 mm\n- Protection coupe-vent\n- Tissu respirant (2 000 g/m²/24 h)\n- Isolation thermique Thermore® Ecodown® Fibers\n- Fermeture zippée\n- Style urbain premium, idéal pour l'automne et l'hiver\n🇩🇰 RAINS – Design scandinave\n\nUne pièce originale et élégante, parfaite à porter sur un sweat, un pull ou un hoodie.",
+    "photos": [
+      "photos/rains-1796545492538-1.jpg",
+      "photos/rains-1796545494463-2.jpg",
+      "photos/rains-1796545496285-3.jpg",
+      "photos/rains-1796545497957-4.jpg"
+    ],
+    "id": "rains-doudoune-sans-manches-boxy-puffer-vest-1796545489151--taille-m",
+    "variantGroupId": "rains-doudoune-sans-manches-boxy-puffer-vest-1796545489151",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-12-06T08:24:59.807Z",
+    "updatedAt": "2026-12-06T08:24:59.807Z"
+  },
+  {
     "nom": "DOUDOUNE GEOX RESPIRA SPHERICA – ROUGE",
     "marque": "Geox",
     "etatProduit": "Neuf avec étiquettes",
