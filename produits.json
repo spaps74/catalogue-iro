@@ -1,5 +1,38 @@
 [
   {
+    "nom": "Blazer Michael Kors Homme – Beige chiné",
+    "marque": "Mickael Kors",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "vestes",
+    "genre": "Hommes",
+    "prixRetail": 345,
+    "prixVente": 65,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ MAGNIFIQUE BLAZER MICHAEL KORS – NEUF AVEC ÉTIQUETTES ✨\n\nDécouvrez cette superbe veste de costume Michael Kors, au style chic, moderne et intemporel.\n\nSa magnifique teinte beige chiné, légèrement texturée, apporte une touche d'élégance et de raffinement à toutes vos tenues.\n\n🧥 Caractéristiques :\n- Marque : Michael Kors\n- État : Neuf avec étiquettes\n- Couleur : Beige chiné / taupe clair\n- Coupe : Blazer élégant à deux boutons\n- Col : Revers crantés\n- Poches : Deux poches plaquées et une poche poitrine\n- Manches : Quatre boutons aux poignets\n- Doublure : Superbe finition monogrammée MK marron\n- Détails : Boutons effet nacré et finitions soignées\n💎 Les atouts de cette pièce :\n\n✔️ Veste de marque premium Michael Kors\n✔️ Neuve, avec ses étiquettes d'origine\n✔️ Doublure intérieure monogrammée MK\n✔️ Coloris élégant, facile à assortir\n✔️ Idéale pour une cérémonie, le bureau, un mariage ou une tenue chic décontractée\n\n👔 À porter avec une chemise et un pantalon habillé pour un look raffiné, ou avec un jean pour un style chic et moderne.",
+    "photos": [
+      "photos/mickael-kors-1796550421670-1.jpg",
+      "photos/mickael-kors-1796550424739-2.jpg",
+      "photos/mickael-kors-1796550426608-3.jpg",
+      "photos/mickael-kors-1796550428689-4.jpg",
+      "photos/mickael-kors-1796550430805-5.jpg"
+    ],
+    "id": "mickael-kors-blazer-michael-kors-homme-beige-chine-1796550420500--taille-50",
+    "variantGroupId": "mickael-kors-blazer-michael-kors-homme-beige-chine-1796550420500",
+    "variantSize": "50",
+    "tailles": [
+      "50"
+    ],
+    "taille": "50",
+    "createdAt": "2026-12-06T09:47:13.100Z",
+    "updatedAt": "2026-12-06T09:47:13.100Z"
+  },
+  {
     "nom": "Nike Jordan Max Aura 7 – Blanc / Bleu",
     "marque": "Nike",
     "etatProduit": "Neuf avec étiquettes",
