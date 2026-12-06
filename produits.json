@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Bottes HUNTER Play Short – Blanches",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottines",
+    "genre": "Femmes",
+    "prixRetail": 159,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Craquez pour ces superbes bottines de pluie HUNTER Play Short, au design moderne et tendance !\n\n🌧️ 100 % imperméables, idéales pour affronter la pluie tout en restant stylée.\n\n✅ Marque : HUNTER\n✅ Modèle : Play Short\n✅ Pointure : 36\n✅ État : Neuves, jamais portées\n✅ Couleur : Blanc ivoire et noir\n✅ Semelles : Épaisses, crantées et antidérapantes\n✅ Style : Urbain, moderne et confortable\n\n💖 Faciles à enfiler, elles se portent aussi bien avec un jean, un legging ou une tenue décontractée.",
+    "photos": [
+      "photos/hunter-1796543568854-1.jpg",
+      "photos/hunter-1796543571118-2.jpg"
+    ],
+    "id": "hunter-bottes-hunter-play-short-blanches-1796543567632--taille-36",
+    "variantGroupId": "hunter-bottes-hunter-play-short-blanches-1796543567632",
+    "variantSize": "36",
+    "tailles": [
+      "36"
+    ],
+    "taille": "36",
+    "createdAt": "2026-12-06T07:52:53.532Z",
+    "updatedAt": "2026-12-06T07:52:53.532Z"
+  },
+  {
     "nom": "Bottines HUNTER Play Short Camo Sole",
     "marque": "Hunter",
     "etatProduit": "Neuf",
