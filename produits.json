@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Jean LOIS MONIC Femme – Coupe Droite – Noir Délavé – Taille 38 FR",
+    "marque": "Loïs",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Jeans",
+    "genre": "Femmes",
+    "prixRetail": 109,
+    "prixVente": 39,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Craquez pour ce superbe jean LOIS, modèle MONIC, au style intemporel et tendance !\n\nSa coupe droite et son coloris noir délavé (Grey Wash) offrent un look moderne, facile à associer avec des baskets, des bottines ou des talons.\n\n🖤 Caractéristiques :\n\nMarque : LOIS Jeans & Jackets\n\nModèle : MONIC\n\nTaille : 38 FR (étiquette fabricant 30)\n\nÉtat : Neuf avec étiquettes\n\nCouleur : Noir / gris anthracite délavé\n\nCoupe : Droite (Straight Fit)\n\nTaille : Basse\n\nFermeture : Bouton et braguette zippée\n\nPoches : 5 poches classiques\n\nDétails : Écusson LOIS sur la poche arrière\n\n💖 Les atouts :\n✔️ Jean de marque LOIS\n✔️ Coupe droite élégante et confortable\n✔️ Délavage noir tendance\n✔️ Facile à porter au quotidien\n✔️ Article 100 % neuf avec ses étiquettes d'origine",
+    "photos": [
+      "photos/lois-1796544143349-1.jpg",
+      "photos/lois-1796544145065-2.jpg",
+      "photos/lois-1796544146704-3.jpg"
+    ],
+    "id": "lois-jean-lois-monic-femme-coupe-droite-noir-delave-taille-38-fr-1796544142273--taille-38-40",
+    "variantGroupId": "lois-jean-lois-monic-femme-coupe-droite-noir-delave-taille-38-fr-1796544142273",
+    "variantSize": "38-40",
+    "tailles": [
+      "38-40"
+    ],
+    "taille": "38-40",
+    "createdAt": "2026-12-06T08:02:29.232Z",
+    "updatedAt": "2026-12-06T08:02:29.232Z"
+  },
+  {
     "nom": "Legging PALM ANGELS Femme – Taille Haute – Beige Écru",
     "marque": "Palm Angels",
     "etatProduit": "Neuf avec étiquettes",
