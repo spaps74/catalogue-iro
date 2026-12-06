@@ -1,5 +1,36 @@
 [
   {
+    "nom": "DOUDOUNE GEOX RESPIRA SPHERICA – ROUGE",
+    "marque": "Geox",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "vestes",
+    "genre": "Femmes",
+    "prixRetail": 299,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Magnifique doudoune GEOX RESPIRA SPHERICA, alliant élégance, confort et technologie respirante.\n\nModèle Spherica Mid Parka, dans un superbe rouge vif, avec finitions noires contrastantes. Idéale pour affronter le froid avec style !\n\n🌟 Caractéristiques :\n\n🔹 Marque : GEOX\n\n🔹 Collection : RESPIRA SPHERICA\n\n🔹 Modèle : Spherica Mid Parka\n\n🔹 Référence : W3628V / T2961 / F7230\n\n🔹 Taille : 42\n\n🔹 Couleur : rouge vif avec détails noirs\n\n🔹 Coupe Regular\n\n🔹 Capuche enveloppante\n\n🔹 Fermeture zippée à double curseur\n\n🔹 Deux poches avant zippées\n\n🔹 Poignets et bas en maille côtelée\n\n🔹 Matelassage chaud et confortable\n\n💨 Technologies GEOX :\n\n✅ Breathing System : technologie respirante favorisant l'évacuation de l'humidité.\n\n✅ Air Insulation Index : conception pensée pour le confort thermique.\n\n✅ Microballs : rembourrage recyclé indiqué sur l'étiquette.\n\n✅ Water Repellent : traitement déperlant.",
+    "photos": [
+      "photos/geox-1796545315075-1.jpg",
+      "photos/geox-1796545316877-2.jpg",
+      "photos/geox-1796545318794-3.jpg",
+      "photos/geox-1796545320237-4.jpg"
+    ],
+    "id": "geox-doudoune-geox-respira-spherica-rouge-1796545313899--taille-l",
+    "variantGroupId": "geox-doudoune-geox-respira-spherica-rouge-1796545313899",
+    "variantSize": "L",
+    "tailles": [
+      "L"
+    ],
+    "taille": "L",
+    "createdAt": "2026-12-06T08:22:01.753Z",
+    "updatedAt": "2026-12-06T08:22:01.753Z"
+  },
+  {
     "nom": "BOTTES HUNTER HAUTES BLANCHES – BOUCLE LATÉRALE",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
