@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Sac HUNTER Intrepid Tote Frame – Blanc écru",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Accessoires",
+    "genre": "Femmes",
+    "prixRetail": 89,
+    "prixVente": 29,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ce superbe sac HUNTER Intrepid Tote Frame, au design matelassé moderne et élégant.\n\nSon coloris blanc écru et sa silhouette originale en font un accessoire tendance, idéal pour compléter une tenue décontractée ou chic.\n\n✨ Caractéristiques :\n\nMarque : HUNTER\n\nModèle : Intrepid Tote Frame\n\nColoris : Blanc écru / ivoire\n\nMatière extérieure matelassée\n\nGrandes anses rembourrées\n\nFermeture zippée\n\nLogo HUNTER sur le devant\n\nStyle moderne, léger et original",
+    "photos": [
+      "photos/hunter-1796544723730-1.jpg",
+      "photos/hunter-1796544725561-2.jpg",
+      "photos/hunter-1796544727034-3.jpg",
+      "photos/hunter-1796544728339-4.jpg"
+    ],
+    "id": "hunter-sac-hunter-intrepid-tote-frame-blanc-ecru-1796544722852--taille-unique",
+    "variantGroupId": "hunter-sac-hunter-intrepid-tote-frame-blanc-ecru-1796544722852",
+    "variantSize": "Unique",
+    "tailles": [
+      "Unique"
+    ],
+    "taille": "Unique",
+    "createdAt": "2026-12-06T08:12:09.889Z",
+    "updatedAt": "2026-12-06T08:12:09.889Z"
+  },
+  {
     "nom": "BOTTES HUNTER ORIGINAL PLAY TALL",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
