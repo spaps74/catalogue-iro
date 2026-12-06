@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Cardigan à motifs géométriques beige et jaune",
+    "marque": "Lacoste",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Pulls",
+    "genre": "Hommes",
+    "prixRetail": 295,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Superbe cardigan Lacoste, au design original et élégant, avec ses motifs géométriques et damiers dans des tons beige, écru et jaune.\n\nUne pièce tendance au style rétro chic, idéale pour apporter une touche de caractère à votre tenue.\n\n✅ Caractéristiques :\n- Marque : Lacoste 🐊\n- Taille : XL\n- État : Neuf\n- Couleurs : beige, écru et jaune\n- Coupe : décontractée\n- Col : V\n- Fermeture : boutonnée sur le devant\n- Motifs : géométriques et damiers\n- Détails : crocodile Lacoste brodé sur la poitrine\n- Finitions : bords-côtes aux poignets et à la taille\n💎 Les atouts :\n\n✔️ Design original et raffiné\n\n✔️ Maille douce et confortable\n\n✔️ Facile à porter avec un jean ou un pantalon habillé\n\n✔️ Style unisexe, parfait pour un look casual chic",
+    "photos": [
+      "photos/lacoste-1796544954904-1.jpg",
+      "photos/lacoste-1796544956729-2.jpg",
+      "photos/lacoste-1796544958644-3.jpg",
+      "photos/lacoste-1796544959873-4.jpg"
+    ],
+    "id": "lacoste-cardigan-a-motifs-geometriques-beige-et-jaune-1796544953823--taille-xl",
+    "variantGroupId": "lacoste-cardigan-a-motifs-geometriques-beige-et-jaune-1796544953823",
+    "variantSize": "XL",
+    "tailles": [
+      "XL"
+    ],
+    "taille": "XL",
+    "createdAt": "2026-12-06T08:16:01.679Z",
+    "updatedAt": "2026-12-06T08:16:01.679Z"
+  },
+  {
     "nom": "Bottes de pluie HUNTER marron et noir",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
