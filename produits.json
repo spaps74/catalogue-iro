@@ -1,5 +1,36 @@
 [
   {
+    "nom": "BOTTES HUNTER HAUTES BLANCHES – BOUCLE LATÉRALE",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottes",
+    "genre": "Femmes",
+    "prixRetail": 179,
+    "prixVente": 69,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 2,
+    "description": "Craquez pour ces superbes bottes de pluie HUNTER, au style chic et intemporel !\n\nLeur coloris blanc apporte une touche élégante et moderne à toutes vos tenues, même les jours de pluie. ☔\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- Type : bottes de pluie hautes\n- Couleur : blanc\n- Matière : caoutchouc\n- Hauteur : tige haute, sous le genou\n- Détails : bride latérale avec boucle métallique gravée HUNTER\n- Semelle : extérieure crantée pour une meilleure adhérence\n- Style : élégant, moderne et intemporel\n🌧️ Les atouts :\n\n✅ Protection contre la pluie et l'humidité\n\n✅ Design iconique HUNTER\n\n✅ Faciles à assortir avec un jean, un legging ou une robe\n\n✅ Idéales pour les promenades, les festivals et les journées pluvieuses",
+    "photos": [
+      "photos/hunter-1796545097316-1.jpg",
+      "photos/hunter-1796545098972-2.jpg",
+      "photos/hunter-1796545100612-3.jpg",
+      "photos/hunter-1796545101877-4.jpg"
+    ],
+    "id": "hunter-bottes-hunter-hautes-blanches-boucle-laterale-1796545095624--taille-39",
+    "variantGroupId": "hunter-bottes-hunter-hautes-blanches-boucle-laterale-1796545095624",
+    "variantSize": "39",
+    "tailles": [
+      "39"
+    ],
+    "taille": "39",
+    "createdAt": "2026-12-06T08:18:23.446Z",
+    "updatedAt": "2026-12-06T08:18:23.446Z"
+  },
+  {
     "nom": "Cardigan à motifs géométriques beige et jaune",
     "marque": "Lacoste",
     "etatProduit": "Neuf avec étiquettes",
