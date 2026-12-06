@@ -1,5 +1,37 @@
 [
   {
+    "nom": "BOTTES HUNTER ORIGINAL PLAY TALL",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottes",
+    "genre": "Femmes",
+    "prixRetail": 159,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ces superbes bottes de pluie HUNTER Original Play Tall, alliant style, confort et qualité !\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- Modèle : Original Play Tall\n- Pointure : 39\n- Couleur : Noir\n- État : Neuves, jamais portées\n- Genre : Femme\n- Semelles : Motif camouflage noir, blanc et turquoise\n- Détail : Bride décorative avec boucle métallique\n☔ Les points forts :\n✔️ Imperméables, idéales pour les journées pluvieuses\n✔️ Semelles crantées pour une bonne adhérence\n✔️ Design élégant et intemporel\n✔️ Finitions soignées et qualité HUNTER\n✔️ Faciles à assortir avec vos tenues du quotidien",
+    "photos": [
+      "photos/hunter-1796544616243-1.jpg",
+      "photos/hunter-1796544618163-2.jpg",
+      "photos/hunter-1796544619839-3.jpg",
+      "photos/hunter-1796544621562-4.jpg",
+      "photos/hunter-1796544623129-5.jpg"
+    ],
+    "id": "hunter-bottes-hunter-original-play-tall-1796544615372--taille-39",
+    "variantGroupId": "hunter-bottes-hunter-original-play-tall-1796544615372",
+    "variantSize": "39",
+    "tailles": [
+      "39"
+    ],
+    "taille": "39",
+    "createdAt": "2026-12-06T08:10:24.763Z",
+    "updatedAt": "2026-12-06T08:10:24.763Z"
+  },
+  {
     "nom": "Bottes Hunter",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
