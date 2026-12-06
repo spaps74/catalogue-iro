@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Top court PALM ANGELS – Noir",
+    "marque": "Palm Angels",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Tops",
+    "genre": "Femmes",
+    "prixRetail": 399,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ce superbe crop top Palm Angels, au style streetwear chic et sportif !\n\nAvec sa coupe courte ajustée, ses coutures multicolores et son logo Palm Angels blanc sur la manche, cette pièce originale apporte une touche tendance à toutes vos tenues.\n\n✨ Caractéristiques :\n\nMarque : Palm Angels\n\nTaille : M\n\nÉtat : Neuf\n\nCouleur : Noir avec coutures multicolores\n\nCoupe : Courte et ajustée (crop top)\n\nManches : Longues\n\nCol : Montant\n\nFermeture : Zip intégral sur le devant\n\nDétails : Logo Palm Angels sur la manche, surpiqûres contrastantes\n\n💎 Parfait avec un jean taille haute, un pantalon cargo ou un jogging pour un look streetwear moderne.",
+    "photos": [
+      "photos/palm-angels-1796543865999-1.jpg",
+      "photos/palm-angels-1796543867659-2.jpg",
+      "photos/palm-angels-1796543869315-3.jpg",
+      "photos/palm-angels-1796543870852-4.jpg"
+    ],
+    "id": "palm-angels-top-court-palm-angels-noir-1796543861231--taille-m",
+    "variantGroupId": "palm-angels-top-court-palm-angels-noir-1796543861231",
+    "variantSize": "M",
+    "tailles": [
+      "M"
+    ],
+    "taille": "M",
+    "createdAt": "2026-12-06T07:57:52.473Z",
+    "updatedAt": "2026-12-06T07:57:52.473Z"
+  },
+  {
     "nom": "Sabots HUNTER Play Sherpa – Noir & Écru",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
