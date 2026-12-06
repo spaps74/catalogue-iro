@@ -1,5 +1,34 @@
 [
   {
+    "nom": "Sabots HUNTER Femme Fourrés – Blanc Crème",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Sabots",
+    "genre": "Femmes",
+    "prixRetail": 89,
+    "prixVente": 39,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🤍 Découvrez ces magnifiques sabots HUNTER, alliant confort, chaleur et style !\n\nAvec leur coloris blanc crème élégant et leur intérieur douillet effet fourrure, ils sont parfaits pour garder les pieds au chaud tout en restant tendance.\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- Pointure : 37 EU\n- État : Neufs, jamais portés\n- Couleur : Blanc crème / écru\n- Doublure : Douce et chaude, effet fourrure\n- Extérieur : Matière résistante à l'eau\n- Semelle : Épaisse et crantée pour une bonne adhérence\n- Style : Sabots à enfiler, confortables et pratiques\n- Logo HUNTER à l'arrière\n💖 Les petits plus :\n✔️ Faciles à enfiler et à retirer\n✔️ Confortables et douillets\n✔️ Look moderne et tendance\n✔️ Idéals pour la maison, les sorties ou les journées fraîches",
+    "photos": [
+      "photos/hunter-1796544236137-1.jpg",
+      "photos/hunter-1796544237785-2.jpg"
+    ],
+    "id": "hunter-sabots-hunter-femme-fourres-blanc-creme-1796544235234--taille-37",
+    "variantGroupId": "hunter-sabots-hunter-femme-fourres-blanc-creme-1796544235234",
+    "variantSize": "37",
+    "tailles": [
+      "37"
+    ],
+    "taille": "37",
+    "createdAt": "2026-12-06T08:03:59.461Z",
+    "updatedAt": "2026-12-06T08:03:59.461Z"
+  },
+  {
     "nom": "Jean LOIS MONIC Femme – Coupe Droite – Noir Délavé – Taille 38 FR",
     "marque": "Loïs",
     "etatProduit": "Neuf avec étiquettes",
