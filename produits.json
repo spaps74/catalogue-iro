@@ -1875,7 +1875,7 @@
     "genre": "",
     "prixRetail": 65,
     "prixVente": 35,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -1893,7 +1893,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-04T12:43:55.002Z",
-    "updatedAt": "2026-12-04T12:43:55.002Z"
+    "updatedAt": "2026-12-06T04:13:25.109Z"
   },
   {
     "nom": "EasySMX Manette PC Sans Fil avec RGB/Hall Joystick Déclencheur, X20 Manette Switch Bluetooth Rechargeable Batterie 1000mAh, Manette Téléphone Portable pour PC/Switch/Mobile Android/iOS/Steam",
