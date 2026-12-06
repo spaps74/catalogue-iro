@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Casquette PALM ANGELS « I ❤️ PARIS » – Noire & Écrue",
+    "marque": "Palm Angels",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Accessoires",
+    "genre": "Mixte",
+    "prixRetail": 149,
+    "prixVente": 49,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour cette superbe casquette Palm Angels, au style streetwear tendance et original !\n\nSon design bicolore noir et écru, accompagné du célèbre motif « I 💋 PARIS », apporte une touche unique à toutes vos tenues.\n\n✨ Caractéristiques :\n- Marque : Palm Angels\n- Modèle : DOS PARIS CAP\n- Couleur : Noir et écru, motif lèvres bordeaux\n- Taille : Unique (O/S)\n- Matière : 100 % coton\n- État : Neuve avec étiquettes\n- Visière : Courbée\n- Style : Streetwear / Unisexe\n- Référence : PMLB10FT24FAB0011028\n✅ Étiquettes Palm Angels présentes\n✅ Étiquette QR code et dispositif Certilogo\n✅ Emballage Palm Angels inclus\n✅ Photos détaillées du produit et de ses étiquettes",
+    "photos": [
+      "photos/palm-angels-1796543957617-1.jpg",
+      "photos/palm-angels-1796543959093-2.jpg",
+      "photos/palm-angels-1796543960779-3.jpg"
+    ],
+    "id": "palm-angels-casquette-palm-angels-i-paris-noire-ecrue-1796543956602--taille-unique",
+    "variantGroupId": "palm-angels-casquette-palm-angels-i-paris-noire-ecrue-1796543956602",
+    "variantSize": "Unique",
+    "tailles": [
+      "Unique"
+    ],
+    "taille": "Unique",
+    "createdAt": "2026-12-06T07:59:22.265Z",
+    "updatedAt": "2026-12-06T07:59:22.265Z"
+  },
+  {
     "nom": "Top court PALM ANGELS – Noir",
     "marque": "Palm Angels",
     "etatProduit": "Neuf avec étiquettes",
