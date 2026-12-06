@@ -1,5 +1,35 @@
 [
   {
+    "nom": "Bottines HUNTER Femme – Beige avec chaussons noirs",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottines",
+    "genre": "Femmes",
+    "prixRetail": 149,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "✨ Bottines HUNTER neuves – Élégance et confort !\n\nDécouvrez ces superbes bottines de pluie HUNTER, coloris beige crème, accompagnées de chaussons noirs en maille côtelée pour un look tendance et original.\n\n🌟 Caractéristiques :\n- Marque : HUNTER\n- État : Neuves, jamais portées\n- Pointures disponibles : 36, 37, 38 et 39\n- Couleur : Beige crème / noir\n- Bottines imperméables, idéales pour les journées pluvieuses\n- Chaussons noirs en maille côtelée\n- Semelle extérieure crantée pour une bonne adhérence\n- Tirette arrière facilitant l'enfilage\n- Logo HUNTER sur le devant",
+    "photos": [
+      "photos/hunter-1796544347553-1.jpg",
+      "photos/hunter-1796544349297-2.jpg",
+      "photos/hunter-1796544350868-3.jpg"
+    ],
+    "id": "hunter-bottines-hunter-femme-beige-avec-chaussons-noirs-1796544346299--taille-36",
+    "variantGroupId": "hunter-bottines-hunter-femme-beige-avec-chaussons-noirs-1796544346299",
+    "variantSize": "36",
+    "tailles": [
+      "36"
+    ],
+    "taille": "36",
+    "createdAt": "2026-12-06T08:05:52.386Z",
+    "updatedAt": "2026-12-06T08:05:52.386Z"
+  },
+  {
     "nom": "Sabots HUNTER Femme Fourrés – Blanc Crème",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
