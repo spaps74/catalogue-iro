@@ -1,5 +1,33 @@
 [
   {
+    "nom": "Legging PALM ANGELS Femme – Taille Haute – Beige Écru",
+    "marque": "Palm Angels",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Legging",
+    "genre": "Femmes",
+    "prixRetail": 119,
+    "prixVente": 39,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ce superbe legging PALM ANGELS, alliant style sportswear chic et confort au quotidien ! 🤍\n\nSa coupe ajustée, sa taille haute et ses bandes latérales contrastantes lui donnent un look moderne et tendance.\n\n🌟 Caractéristiques :\n- Marque : Palm Angels\n- Taille : M\n- État : Neuf, jamais porté\n- Couleur : Beige nude / écru\n- Coupe : Slim, près du corps\n- Taille : Haute avec large ceinture\n- Longueur : 7/8, au-dessus des chevilles\n- Détails : Logo Palm Angels blanc sur la cuisse\n- Finitions : Bandes latérales écrues avec liseré noir\n💖 Les atouts :\n✔️ Style sportswear chic et tendance\n✔️ Taille haute pour une silhouette élégante\n✔️ Matière extensible pour une grande liberté de mouvement\n✔️ Coloris neutre facile à assortir\n✔️ Idéal avec des baskets, un sweat oversize ou un crop top",
+    "photos": [
+      "photos/palm-angels-1796544052199-1.jpg",
+      "photos/palm-angels-1796544054302-2.jpg",
+      "photos/palm-angels-1796544055893-3.jpg"
+    ],
+    "id": "palm-angels-legging-palm-angels-femme-taille-haute-beige-ecru-1796544050954--taille-unique",
+    "variantGroupId": "palm-angels-legging-palm-angels-femme-taille-haute-beige-ecru-1796544050954",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-06T08:00:57.482Z",
+    "updatedAt": "2026-12-06T08:00:57.482Z"
+  },
+  {
     "nom": "Casquette PALM ANGELS « I ❤️ PARIS » – Noire & Écrue",
     "marque": "Palm Angels",
     "etatProduit": "Neuf avec étiquettes",
