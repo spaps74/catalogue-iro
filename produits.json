@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Manteau Zara à carreaux – Fille 13/14 ans – 164 cm – Beige et marron",
+    "marque": "Zara",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Manteau",
+    "genre": "",
+    "prixRetail": 89,
+    "prixVente": 25,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "🧥 Superbe manteau ZARA à carreaux – Taille 13/14 ans\n\nCraquez pour ce joli manteau Zara au motif à petits carreaux, élégant et intemporel !\n\n✨ Caractéristiques :\n\nMarque : Zara\n\nTaille : 13/14 ans – 164 cm\n\nCouleur : Beige, marron et noir\n\nMotif : Petits carreaux classiques\n\nCoupe : Droite, style blazer long\n\nFermeture : Double boutonnage avec boutons noirs\n\nCol : Col à revers\n\nPoches : Deux poches à rabat\n\nIntérieur : Doublure marron\n\n🤎 Un manteau chic et tendance, parfait pour l'automne et l'hiver. Facile à associer avec un jean, une robe ou une tenue habillée.",
+    "photos": [
+      "photos/zara-1796550614481-1.jpg",
+      "photos/zara-1796550616055-2.jpg",
+      "photos/zara-1796550617802-3.jpg"
+    ],
+    "id": "zara-manteau-zara-a-carreaux-fille-13-14-ans-164-cm-beige-et-marron-1796550613518--taille-s",
+    "variantGroupId": "zara-manteau-zara-a-carreaux-fille-13-14-ans-164-cm-beige-et-marron-1796550613518",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
+    "createdAt": "2026-12-06T09:50:19.533Z",
+    "updatedAt": "2026-12-06T09:50:19.533Z"
+  },
+  {
     "nom": "Sweat LA CASA DE PAPEL – BELLA CIAO – Édition El Profesor",
     "marque": "Autres",
     "etatProduit": "Seconde main",
