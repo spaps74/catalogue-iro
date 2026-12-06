@@ -1,5 +1,37 @@
 [
   {
+    "nom": "Sweat LA CASA DE PAPEL – BELLA CIAO – Édition El Profesor",
+    "marque": "Autres",
+    "etatProduit": "Seconde main",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Sweats",
+    "genre": "Mixte",
+    "prixRetail": 65,
+    "prixVente": 19,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbe sweat à capuche noir inspiré de la célèbre série Netflix La Casa de Papel !\n\nUn modèle original avec un grand visuel de Salvador Dalí et l'inscription BELLA CIAO en rouge sur le devant.\n\n🖤 Caractéristiques :\n\nCollection : La Casa de Papel\n\nTaille : L (indiquée sur l'étiquette)\n\nCouleur : Noir\n\nCapuche : Avec cordons de serrage personnalisés La Casa de Papel\n\nManches : Longues avec poignets côtelés\n\nIntérieur : Molletonné, doux et confortable\n\nDevant : Grand imprimé Bella Ciao rouge, blanc et noir\n\nDos : Liste de villes emblématiques et inscription « & EL PROFESOR » en rouge\n\n✨ Les petits détails qui font la différence :\n\nCordons de capuche personnalisés\n\nGrand imprimé graphique\n\nMotif original au dos\n\nStyle streetwear et décontracté\n\n🎬 Idéal pour les fans de La Casa de Papel, les amateurs de séries et de vêtements originaux.",
+    "photos": [
+      "photos/autres-1796550510186-1.jpg",
+      "photos/autres-1796550512092-2.jpg",
+      "photos/autres-1796550513468-3.jpg",
+      "photos/autres-1796550515430-4.jpg"
+    ],
+    "id": "autres-sweat-la-casa-de-papel-bella-ciao-edition-el-profesor-1796550509273--taille-l",
+    "variantGroupId": "autres-sweat-la-casa-de-papel-bella-ciao-edition-el-profesor-1796550509273",
+    "variantSize": "L",
+    "tailles": [
+      "L"
+    ],
+    "taille": "L",
+    "createdAt": "2026-12-06T09:48:37.392Z",
+    "updatedAt": "2026-12-06T09:48:37.392Z"
+  },
+  {
     "nom": "Blazer Michael Kors Homme – Beige chiné",
     "marque": "Mickael Kors",
     "etatProduit": "Neuf avec étiquettes",
