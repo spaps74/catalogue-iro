@@ -18,6 +18,35 @@
       "photos/hunter-1796544852881-1.jpg",
       "photos/hunter-1796544855118-2.jpg"
     ],
+    "id": "hunter-bottes-de-pluie-hunter-marron-et-noir-1796544851937--taille-41",
+    "variantGroupId": "hunter-bottes-de-pluie-hunter-marron-et-noir-1796544851937",
+    "variantSize": "41",
+    "tailles": [
+      "41"
+    ],
+    "taille": "41",
+    "createdAt": "2026-12-06T08:14:21.167Z",
+    "updatedAt": "2026-12-06T08:14:21.167Z"
+  },
+  {
+    "nom": "Bottes de pluie HUNTER marron et noir",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottes",
+    "genre": "Femmes",
+    "prixRetail": 189,
+    "prixVente": 79,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbes bottes hautes HUNTER, neuves, jamais portées, en coloris marron chocolat avec partie supérieure noire.\n\nUn modèle élégant et intemporel, idéal pour les journées pluvieuses, les balades à la campagne ou les sorties en extérieur.\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- État : Neuf\n- Pointure : 40/41\n- Couleur : Marron chocolat et noir\n- Modèle haut, jusqu'au mollet\n- Semelle crantée\n- Petit médaillon métallique décoratif sur le côté",
+    "photos": [
+      "photos/hunter-1796544852881-1.jpg",
+      "photos/hunter-1796544855118-2.jpg"
+    ],
     "id": "hunter-bottes-de-pluie-hunter-marron-et-noir-1796544851937--taille-40",
     "variantGroupId": "hunter-bottes-de-pluie-hunter-marron-et-noir-1796544851937",
     "variantSize": "40",
