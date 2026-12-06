@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Bottes Hunter",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Bottines",
+    "genre": "Femmes",
+    "prixRetail": 139,
+    "prixVente": 59,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ces superbes bottes de pluie HUNTER, au design original avec leur élégant motif tartan vert et bleu.\n\nUn modèle tendance qui associe le style emblématique HUNTER à une touche de fantaisie !\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- État : Neuves, jamais portées\n- Pointure : 38\n- Couleur : Bleu marine foncé, vert et touches de bleu turquoise\n- Motif : Tartan à carreaux\n- Hauteur : Mi-mollet\n- Fermeture : Bride décorative avec boucle métallique HUNTER\n- Semelle : Crantée et antidérapante\n☔ Les points forts :\n\n✔️ Imperméables, idéales pour les journées pluvieuses\n✔️ Motif tartan original et élégant\n✔️ Confortables pour les promenades et les sorties\n✔️ Semelle offrant une bonne adhérence\n✔️ Qualité et finitions HUNTER",
+    "photos": [
+      "photos/hunter-1796544460508-1.jpg",
+      "photos/hunter-1796544462461-2.jpg",
+      "photos/hunter-1796544464007-3.jpg",
+      "photos/hunter-1796544465355-4.jpg"
+    ],
+    "id": "hunter-bottes-hunter-1796544459519--taille-38",
+    "variantGroupId": "hunter-bottes-hunter-1796544459519",
+    "variantSize": "38",
+    "tailles": [
+      "38"
+    ],
+    "taille": "38",
+    "createdAt": "2026-12-06T08:07:46.788Z",
+    "updatedAt": "2026-12-06T08:07:46.788Z"
+  },
+  {
     "nom": "Bottines HUNTER Femme – Beige avec chaussons noirs",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
