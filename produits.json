@@ -1,5 +1,37 @@
 [
   {
+    "nom": "Sabots HUNTER Play Sherpa – Noir & Écru",
+    "marque": "Hunter",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "categorie": "Chaussures / Baskets",
+    "sousCategorie": "Sabots",
+    "genre": "Femmes",
+    "prixRetail": 89,
+    "prixVente": 39,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Craquez pour ces magnifiques sabots HUNTER Play Sherpa, alliant confort, chaleur et style !\n\nAvec leur finition noire et leur bordure en fausse fourrure écrue ultra-douce, ils sont parfaits pour un look cosy et tendance, à la maison comme à l'extérieur.\n\n✨ Caractéristiques :\n- Marque : HUNTER\n- Modèle : Play Sherpa\n- Pointure : 37 EU\n- État : Neufs, jamais portés\n- Couleurs : Noir et écru\n- Style : Sabots / mules fourrés\n- Bordure : Sherpa douce et confortable\n- Semelle : Épaisse, crantée et adhérente\n- Détails : Logo HUNTER à l'arrière\n🤍 Faciles à enfiler, ces sabots offrent un style décontracté et moderne. Parfaits avec un jean, un legging ou une tenue cocooning.",
+    "photos": [
+      "photos/hunter-1796543708859-1.jpg",
+      "photos/hunter-1796543711259-2.jpg",
+      "photos/hunter-1796543712737-3.jpg",
+      "photos/hunter-1796543714078-4.jpg",
+      "photos/hunter-1796543715555-5.jpg"
+    ],
+    "id": "hunter-sabots-hunter-play-sherpa-noir-ecru-1796543707762--taille-36",
+    "variantGroupId": "hunter-sabots-hunter-play-sherpa-noir-ecru-1796543707762",
+    "variantSize": "36",
+    "tailles": [
+      "36"
+    ],
+    "taille": "36",
+    "createdAt": "2026-12-06T07:55:17.033Z",
+    "updatedAt": "2026-12-06T07:55:17.033Z"
+  },
+  {
     "nom": "Bottes HUNTER Play Short – Blanches",
     "marque": "Hunter",
     "etatProduit": "Neuf avec étiquettes",
