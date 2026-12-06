@@ -2961,10 +2961,10 @@
     "genre": "",
     "prixRetail": 19,
     "prixVente": 10,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
-    "stock": 1,
+    "stock": 0,
     "description": "Coque support multi-angle JETech pour iPad (A16), compatible avec les modèles 11e et 10e génération.\n- Type de produit : Coque / Housse\n- Marque : JETech\n- Couleur : Marine\n- Compatibilité : iPad A16 (11e/10e génération)\n- Fonctionnalités : Support multi-angle intégré",
     "photos": [
       "photos/jtech-1795768125525-1.jpg",
@@ -2977,7 +2977,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-27T08:28:51.093Z",
-    "updatedAt": "2026-11-27T08:28:51.093Z"
+    "updatedAt": "2026-12-06T20:55:10.742Z"
   },
   {
     "nom": "MOFT Dynamic Folio Coque pour iPad Pro 11\" (4e/3e/2e gén., 2022/2021/2020)",
