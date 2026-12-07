@@ -31,6 +31,8 @@ jobs:
           touch _site/.nojekyll
       - name: Generate SEO and Merchant XML
         run: node scripts/generate-seo.mjs _site
+      - name: Validate automatic page views
+        run: node scripts/check-audience.mjs _site
       - name: Validate XML and links
         run: |
           python - <<'PY'
