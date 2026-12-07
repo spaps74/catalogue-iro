@@ -547,6 +547,10 @@
 </div>
 <input id="api" type="hidden" value="https://soft-tree-927f.stephane-0f5.workers.dev"><label style="margin-top:9px">Clé admin</label><input id="key" type="password" placeholder="Votre mot de passe admin"><div class="status">Ces deux valeurs sont enregistrées uniquement dans ce navigateur. La clé GitHub n'est jamais stockée dans cette page.</div><button class="primary" id="connectBtn" style="margin-top:10px" onclick="connect()">Charger le catalogue</button>
 <div id="connectionStatus" class="publish-status hidden" style="margin-top:10px"></div></div>
+<div class="box" id="orderAlert" role="status" hidden>
+  <strong id="orderAlertText"></strong>
+  <button type="button" class="yellow" onclick="setAdminPanelOpen('ordersBox','ordersBtn',true);loadOrders();$('ordersBox').scrollIntoView()">Voir les commandes</button>
+</div>
 <div class="box hidden" id="ordersBox">
   <div class="check-head">
     <div>
@@ -1847,108 +1851,104 @@ function hideOrders(){
   setAdminPanelOpen('ordersBox','ordersBtn',false);
 }
 
-async function loadOrders(){
-  const api=String($('api')?.value||'').replace(/\/+$/,'');
-  const key=String($('key')?.value||'');
-  const list=$('ordersList');
+const orderProgressKey='upstyle_admin_order_progress_v1';
 
-  if(!api || !key){
-    if(list) list.innerHTML='<div class="publish-status error">Connectez d’abord l’API avec votre clé admin.</div>';
+function orderProgress(){
+  try{return JSON.parse(localStorage.getItem(orderProgressKey)||'{}')||{};}
+  catch{return {};}
+}
+
+function orderReference(order){
+  return String(order.paypalOrderId||order.paypal_order_id||order.id||'');
+}
+
+function orderItems(order){
+  return Array.isArray(order.items)?order.items:[];
+}
+
+function updateOrderAlert(){
+  const progress=orderProgress();
+  const pending=adminOrders.filter(order=>{
+    const state=progress[orderReference(order)];
+    return !state?.processed||!state?.shipped;
+  }).length;
+  $('orderAlert').hidden=!pending;
+  $('orderAlertText').textContent=pending===1?'1 commande à traiter ou à expédier':pending+' commandes à traiter ou à expédier';
+}
+
+function saveOrderProgress(reference,field,input){
+  const progress=orderProgress();
+  progress[reference]={...progress[reference],[field]:input.checked};
+  try{localStorage.setItem(orderProgressKey,JSON.stringify(progress));}
+  catch{
+    input.checked=!input.checked;
+    alert('Impossible d’enregistrer le suivi dans ce navigateur.');
     return;
   }
+  updateOrderAlert();
+}
 
-  if(list) list.innerHTML='<div class="muted">Chargement des commandes…</div>';
-
+async function loadOrders(){
+  const list=$('ordersList');
+  list.innerHTML='<div class="muted">Chargement des commandes…</div>';
   try{
-    const r=await fetch(`${api}/admin/orders`,{
-      headers:{'X-Admin-Key':key}
-    });
-    const data=await r.json().catch(()=>({}));
-    if(!r.ok) throw new Error(data.error || `HTTP ${r.status}`);
-
-    adminOrders=Array.isArray(data.orders)?data.orders:[];
+    const data=await req('/admin/orders',{cache:'no-store'});
+    if(!Array.isArray(data.orders)) throw new Error('Réponse commandes invalide.');
+    adminOrders=data.orders;
+    updateOrderAlert();
     renderOrders();
   }catch(e){
-    if(list) list.innerHTML=`<div class="publish-status error">Erreur commandes : ${escapeHtml(String(e.message||e))}</div>`;
+    list.innerHTML=`<div class="publish-status error">Erreur commandes : ${escapeHtmlValue(String(e.message||e))}</div>`;
+    $('orderAlert').hidden=false;
+    $('orderAlertText').textContent='Impossible de vérifier les commandes. Ouvre « Mes commandes » pour réessayer.';
   }
 }
 
 function renderOrders(){
   const list=$('ordersList');
-  const summary=$('ordersSummary');
-  if(!list) return;
-
   const q=normalizeBrandText($('ordersSearch')?.value||'');
-  const rows=adminOrders.filter(o=>{
-    if(!q) return true;
-    const items=(o.items||[]).map(i=>`${i.nom||i.name||''} ${i.marque||''} ${i.sku||''}`).join(' ');
-    return normalizeBrandText([
-      o.paypalOrderId,o.buyerName,o.buyerEmail,o.status,items
-    ].join(' ')).includes(q);
+  const h=escapeHtmlValue;
+  const money=(n,c='EUR')=>Number(n||0).toLocaleString('fr-FR',{style:'currency',currency:/^[A-Z]{3}$/.test(c)?c:'EUR'});
+  const progress=orderProgress();
+  const rows=adminOrders.filter(o=>normalizeBrandText([
+    orderReference(o),o.buyerName,o.buyerEmail,o.status,...orderItems(o).map(i=>[i.nom,i.name,i.marque,i.sku].join(' '))
+  ].join(' ')).includes(q));
+  $('ordersSummary').innerHTML=`<div class="orders-kpi">${rows.length} commande${rows.length>1?'s':''}</div>`;
+
+  list.innerHTML=rows.map(o=>{
+    const reference=orderReference(o);
+    const state=progress[reference]||{};
+    const date=new Date(o.createdAt||o.created_at);
+    const dateLabel=Number.isNaN(date.getTime())?'':date.toLocaleString('fr-FR');
+    const address=o.shippingAddress||o.shipping_address||o.shipping?.address;
+    const relay=o.relayPoint||o.mondialRelayPoint||o.delivery?.relayPoint||o.shipping?.relayPoint;
+    const addressText=value=>typeof value==='string'?value:value&&typeof value==='object'
+      ? [value.name,value.address1||value.address_line_1||value.address,value.address2||value.address_line_2,value.postalCode||value.postal_code||value.zip,value.city||value.admin_area_2,value.country||value.country_code].filter(v=>typeof v==='string'&&v).join(', ')
+      : '';
+    const fields=[
+      ['Client',o.buyerName],['E-mail',o.buyerEmail],['Téléphone',o.buyerPhone||o.phone||o.shipping?.phone],
+      ['Statut du paiement',o.status],['Référence PayPal',o.paypalOrderId||o.paypal_order_id],
+      ['Mode de livraison',o.shippingMethod||o.deliveryMethod||o.shipping?.method],
+      ['Adresse de livraison',addressText(address)],['Point relais',addressText(relay)],
+      ['Frais de livraison',typeof o.shipping==='number'?money(o.shipping,o.currency):o.shippingCost!=null?money(o.shippingCost,o.currency):''],
+      ['Remise',o.discount!=null&&typeof o.discount!=='object'?money(o.discount,o.currency):''],
+      ['Total',money(o.total,o.currency)]
+    ];
+    return `<details class="orders-table-wrap" style="padding:12px;margin-bottom:10px">
+      <summary style="cursor:pointer;font-weight:800">${h(o.buyerName||'Client')} · ${h(money(o.total,o.currency))} · ${h(dateLabel)} · ${h(reference)}</summary>
+      <dl>${fields.filter(([,value])=>['string','number'].includes(typeof value)&&value!=='').map(([label,value])=>`<dt><b>${label}</b></dt><dd>${h(value)}</dd>`).join('')}</dl>
+      <h3>Articles</h3>
+      <ul class="order-items">${orderItems(o).map(i=>`<li>${h(i.quantity??i.qty??1)} × ${h([i.nom||i.name||'Article',i.marque,i.taille,i.sku].filter(Boolean).join(' · '))}${(i.prixVente??i.unitPrice??i.price)!=null?' · '+h(money(i.prixVente??i.unitPrice??i.price,o.currency)):''}</li>`).join('')||'<li>Aucun article renseigné par le serveur.</li>'}</ul>
+      ${reference?`<div class="orders-toolbar" data-order-reference="${h(reference)}">
+        <label><input type="checkbox" data-progress="processed" ${state.processed?'checked':''}> Traitée</label>
+        <label><input type="checkbox" data-progress="shipped" ${state.shipped?'checked':''}> Expédiée</label>
+      </div>`:''}
+    </details>`;
+  }).join('')||'<div class="muted" style="padding:12px">Aucune commande trouvée.</div>';
+  list.querySelectorAll('input[data-progress]').forEach(input=>{
+    input.onchange=()=>saveOrderProgress(input.closest('[data-order-reference]').dataset.orderReference,input.dataset.progress,input);
   });
-
-  const total=rows.reduce((s,o)=>s+Number(o.total||0),0);
-  if(summary){
-    summary.innerHTML=`
-      <div class="orders-kpi">${rows.length} commande${rows.length>1?'s':''}</div>
-      <div class="orders-kpi">${total.toLocaleString('fr-FR',{style:'currency',currency:'EUR'})}</div>
-    `;
-  }
-
-  if(!rows.length){
-    list.innerHTML='<div class="muted" style="padding:12px">Aucune commande trouvée.</div>';
-    return;
-  }
-
-  const dateFmt=v=>{
-    const d=new Date(v);
-    return Number.isNaN(d.getTime()) ? String(v||'') : d.toLocaleString('fr-FR');
-  };
-  const money=(n,c='EUR')=>Number(n||0).toLocaleString('fr-FR',{style:'currency',currency:c||'EUR'});
-
-  list.innerHTML=`
-    <div class="orders-table-wrap">
-      <table class="orders-table">
-        <thead>
-          <tr>
-            <th>Date</th>
-            <th>Client</th>
-            <th>Articles</th>
-            <th>Montant</th>
-            <th>Statut</th>
-            <th>ID PayPal</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${rows.map(o=>`
-            <tr>
-              <td>${escapeHtml(dateFmt(o.createdAt))}</td>
-              <td>
-                <b>${escapeHtml(o.buyerName||'Invité')}</b><br>
-                <span class="muted">${escapeHtml(o.buyerEmail||'')}</span>
-              </td>
-              <td>
-                <ul class="order-items">
-                  ${(o.items||[]).map(i=>`
-                    <li>${escapeHtml(i.nom||i.name||'Article')}
-                    ${i.marque?` — ${escapeHtml(i.marque)}`:''}
-                    ${i.taille?` (${escapeHtml(i.taille)})`:''}</li>
-                  `).join('') || '<li>—</li>'}
-                </ul>
-              </td>
-              <td><b>${escapeHtml(money(o.total,o.currency))}</b></td>
-              <td><span class="order-status">${escapeHtml(o.status||'')}</span></td>
-              <td class="order-id">${escapeHtml(o.paypalOrderId||'')}</td>
-            </tr>
-          `).join('')}
-        </tbody>
-      </table>
-    </div>
-  `;
 }
-
-
-
 
 let brands=[];
 let brandActiveIndex=-1;
@@ -2195,6 +2195,7 @@ async function connect(){
     refreshSizeSuggestions();
     updateCheckProductsButton();
     setConnectionStatus(`✅ Connexion réussie — ${products.length} article(s) · ${brands.length} marque(s).`,'ok');
+    void loadOrders();
   }catch(e){
     console.error(e);
     setConnectionStatus('❌ '+e.message,'error');
