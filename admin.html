@@ -1956,9 +1956,15 @@ function renderOrders(){
           ${['Colissimo','Mondial Relais','Chronopost'].map(carrier=>`<option ${o.carrier===carrier?'selected':''}>${carrier}</option>`).join('')}
         </select></label>
         <label>Numéro de suivi <input name="tracking" type="text" required minlength="3" maxlength="80" value="${h(o.tracking||'')}"></label>
+        <div data-relay-postal hidden><label>Code postal du point relais <input name="postalCode" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" value="${h(o.trackingPostalCode||'')}"></label></div>
         <button type="submit" value="save">Enregistrer le suivi</button>
         ${o.buyerEmail?`<label>Étiquette d’envoi (PDF) <input name="label" type="file" accept=".pdf,application/pdf"></label>
-        <button type="submit" value="send" class="yellow">Envoyer au client</button>`:''}
+        <button type="submit" value="preview">Aperçu de l’e-mail</button>
+        <button type="submit" value="send" class="yellow">Envoyer au client</button>` : ''}
+        <section data-shipment-preview hidden style="flex-basis:100%">
+          <h3 data-preview-subject></h3>
+          <iframe title="Aperçu de l’e-mail d’expédition" sandbox referrerpolicy="no-referrer" style="width:100%;height:520px;border:1px solid #ddd;border-radius:10px"></iframe>
+        </section>
         <span role="status"></span>
       </form>`:''}
     </details>`;
@@ -1967,15 +1973,30 @@ function renderOrders(){
     input.onchange=()=>saveOrderProgress(input.closest('[data-order-reference]').dataset.orderReference,input.dataset.progress,input);
   });
   list.querySelectorAll('form[data-shipment-order]').forEach(form=>{
+    const carrier=form.elements.namedItem('carrier');
+    const postal=form.elements.namedItem('postalCode');
+    const preview=form.querySelector('[data-shipment-preview]');
+    function updatePostalField(){
+      const isRelay=carrier.value==='Mondial Relais';
+      postal.required=isRelay;
+      postal.disabled=!isRelay;
+      form.querySelector('[data-relay-postal]').hidden=!isRelay;
+    }
+    updatePostalField();
+    form.addEventListener('input',()=>{
+      updatePostalField();
+      preview.hidden=true;
+    });
     form.onsubmit=async event=>{
       event.preventDefault();
       const buttons=[...form.querySelectorAll('button[type="submit"]')];
       const status=form.querySelector('[role="status"]');
       if(buttons.some(button=>button.disabled)) return;
-      const send=event.submitter?.value==='send';
+      const action=event.submitter?.value||'save';
+      const send=action==='send';
       const body=new FormData(form);
       body.set('orderId',form.dataset.shipmentOrder);
-      body.set('action',send?'send':'save');
+      body.set('action',action);
       if(send){
         const label=body.get('label');
         if(!label?.size || label.size>5*1024*1024){
@@ -1986,14 +2007,23 @@ function renderOrders(){
         body.delete('label');
       }
       buttons.forEach(button=>button.disabled=true);
-      status.textContent=send?'Envoi en cours…':'Enregistrement…';
+      status.textContent=send?'Envoi en cours…':action==='preview'?'Chargement de l’aperçu…':'Enregistrement…';
       try{
         const result=await req('/admin/orders',{method:'POST',body});
         if(!result.ok) throw new Error('Opération non confirmée.');
+        if(action==='preview'){
+          if(typeof result.html!=='string') throw new Error('Aperçu indisponible.');
+          preview.querySelector('[data-preview-subject]').textContent=result.subject;
+          preview.querySelector('iframe').srcdoc=result.html;
+          preview.hidden=false;
+          status.textContent='Aperçu prêt.';
+          return;
+        }
         const order=adminOrders.find(item=>String(item.id)===form.dataset.shipmentOrder);
         if(order){
           order.carrier=body.get('carrier');
           order.tracking=body.get('tracking').trim();
+          order.trackingPostalCode=body.get('postalCode')||'';
         }
         if(send) form.elements.namedItem('label').value='';
         status.textContent=send?'Suivi enregistré et e-mail envoyé au client.':'Suivi enregistré.';
