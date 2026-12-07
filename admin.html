@@ -563,10 +563,6 @@
     <input id="ordersSearch" type="search" placeholder="Rechercher client, email, ID PayPal, produit..." oninput="renderOrders()">
     <button type="button" onclick="loadOrders()">↻ Actualiser</button>
   </div>
-  <div class="orders-toolbar">
-    <button id="orderTestEmailBtn" type="button" onclick="sendOrderTestEmail()">Envoyer un e-mail test à stephane@spaps.fr</button>
-    <span id="orderTestEmailStatus" role="status"></span>
-  </div>
   <div class="orders-summary" id="ordersSummary"></div>
   <div id="ordersList">Cliquez sur « Mes commandes » pour charger l'historique.</div>
 </div>
@@ -1899,23 +1895,6 @@ function saveOrderProgress(reference,field,input){
   updateOrderAlert();
 }
 
-async function sendOrderTestEmail(){
-  const button=$('orderTestEmailBtn');
-  const status=$('orderTestEmailStatus');
-  if(button.disabled) return;
-  button.disabled=true;
-  status.textContent='Envoi du test…';
-  try{
-    const result=await req('/admin/orders?action=test-shipping',{method:'POST'});
-    if(!result.ok) throw new Error('Envoi non confirmé.');
-    status.textContent='E-mail test envoyé à stephane@spaps.fr.';
-  }catch(error){
-    status.textContent=error.message;
-  }finally{
-    button.disabled=false;
-  }
-}
-
 async function loadOrders(){
   const list=$('ordersList');
   list.innerHTML='<div class="muted">Chargement des commandes…</div>';
@@ -1981,6 +1960,7 @@ function renderOrders(){
         <button type="submit" value="save">Enregistrer le suivi</button>
         ${o.buyerEmail?`<label>Étiquette d’envoi (PDF) <input name="label" type="file" accept=".pdf,application/pdf"></label>
         <button type="submit" value="preview">Aperçu de l’e-mail</button>
+        <button type="submit" value="test">M’envoyer un test à stephane@spaps.fr</button>
         <button type="submit" value="send" class="yellow">Envoyer au client</button>` : ''}
         <section data-shipment-preview hidden style="flex-basis:100%">
           <h3 data-preview-subject></h3>
@@ -2015,10 +1995,11 @@ function renderOrders(){
       if(buttons.some(button=>button.disabled)) return;
       const action=event.submitter?.value||'save';
       const send=action==='send';
+      const test=action==='test';
       const body=new FormData(form);
       body.set('orderId',form.dataset.shipmentOrder);
       body.set('action',action);
-      if(send){
+      if(send||test){
         const label=body.get('label');
         if(!label?.size || label.size>5*1024*1024){
           status.textContent='Ajoute une étiquette PDF de 5 Mo maximum.';
@@ -2028,7 +2009,7 @@ function renderOrders(){
         body.delete('label');
       }
       buttons.forEach(button=>button.disabled=true);
-      status.textContent=send?'Envoi en cours…':action==='preview'?'Chargement de l’aperçu…':'Enregistrement…';
+      status.textContent=send||test?'Envoi en cours…':action==='preview'?'Chargement de l’aperçu…':'Enregistrement…';
       try{
         const result=await req('/admin/orders',{method:'POST',body});
         if(!result.ok) throw new Error('Opération non confirmée.');
@@ -2038,6 +2019,10 @@ function renderOrders(){
           preview.querySelector('iframe').srcdoc=result.html;
           preview.hidden=false;
           status.textContent='Aperçu prêt.';
+          return;
+        }
+        if(test){
+          status.textContent='Test envoyé à stephane@spaps.fr. Tu peux maintenant vérifier le message avant de l’envoyer au client.';
           return;
         }
         const order=adminOrders.find(item=>String(item.id)===form.dataset.shipmentOrder);
