@@ -1054,6 +1054,11 @@ function renderAnalytics(){
         ${[['Aujourd’hui',automatic.today],['7 derniers jours',automatic.last7Days],['30 derniers jours',automatic.last30Days],['Depuis l’activation',automatic.total]].map(([label,count])=>`
           <div class="analytics-kpi"><b>${fmt(count)}</b><span>${label}</span></div>`).join('')}
       </div>
+      ${automatic.uniqueVisitors?`<h4>Visiteurs uniques estimés</h4>
+        <div class="analytics-kpis">
+          ${[['Aujourd’hui',automatic.uniqueVisitors.today],['7 jours calendaires',automatic.uniqueVisitors.last7Days],['30 jours calendaires',automatic.uniqueVisitors.last30Days]].map(([label,count])=>`
+            <div class="analytics-kpi"><b>${count==null?'—':fmt(count)}</b><span>${label}</span></div>`).join('')}
+        </div><p class="muted">Estimation disponible à partir de l’activation du compteur de visiteurs uniques.</p>`:''}
       <h4>Pages les plus consultées</h4>
       ${(automatic.pages||[]).map(row=>`<div class="analytics-row"><span>${escapeHtmlValue(row.path)}</span><b>${fmt(row.views)}</b></div>`).join('') || '<p class="muted">Aucune page vue enregistrée.</p>'}
     </div>`:`<div class="publish-status error">Le Worker ne renvoie pas les compteurs automatiques.</div>`;
