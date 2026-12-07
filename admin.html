@@ -1946,10 +1946,42 @@ function renderOrders(){
         <label><input type="checkbox" data-progress="processed" ${state.processed?'checked':''}> Traitée</label>
         <label><input type="checkbox" data-progress="shipped" ${state.shipped?'checked':''}> Expédiée</label>
       </div>`:''}
+      ${o.id&&o.buyerEmail?`<form class="orders-toolbar" data-shipment-order="${h(o.id)}">
+        <label>Numéro de suivi <input name="tracking" type="text" required minlength="3" maxlength="80"></label>
+        <label>Étiquette d’envoi (PDF) <input name="label" type="file" accept=".pdf,application/pdf" required></label>
+        <button type="submit" class="yellow">Envoyer au client</button>
+        <span role="status"></span>
+      </form>`:''}
     </details>`;
   }).join('')||'<div class="muted" style="padding:12px">Aucune commande trouvée.</div>';
   list.querySelectorAll('input[data-progress]').forEach(input=>{
     input.onchange=()=>saveOrderProgress(input.closest('[data-order-reference]').dataset.orderReference,input.dataset.progress,input);
+  });
+  list.querySelectorAll('form[data-shipment-order]').forEach(form=>{
+    form.onsubmit=async event=>{
+      event.preventDefault();
+      const button=form.querySelector('button[type="submit"]');
+      const status=form.querySelector('[role="status"]');
+      if(button.disabled) return;
+      const body=new FormData(form);
+      body.set('orderId',form.dataset.shipmentOrder);
+      if(body.get('label').size>5*1024*1024){
+        status.textContent='Étiquette trop volumineuse (5 Mo maximum).';
+        return;
+      }
+      button.disabled=true;
+      status.textContent='Envoi en cours…';
+      try{
+        const result=await req('/admin/orders',{method:'POST',body});
+        if(!result.ok) throw new Error('Envoi non confirmé.');
+        status.textContent='E-mail envoyé au client.';
+        form.reset();
+      }catch(error){
+        status.textContent=error.message;
+      }finally{
+        button.disabled=false;
+      }
+    };
   });
 }
 
