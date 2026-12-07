@@ -39,10 +39,13 @@ const render=admin.match(/^function renderAnalytics\(\)\{[\s\S]*?^\}/m)?.[0];
 assert.ok(render);
 const output={innerHTML:''};
 runInNewContext(render+'\nrenderAnalytics();',{
-  adminAnalytics:{automaticPageViews:{today:17,total:32,pages:[{path:'/categories/high-tech/',views:17}]}},
+  adminAnalytics:{cities:[{city:'Annecy',country:'FR',visits:2}],automaticPageViews:{today:17,total:32,pages:[{path:'/categories/high-tech/',views:17}]}},
+  analyticsCountryName:code=>code,
   $:id=>id==='analyticsContent'?output:null,
   visitsInPeriod:()=>[],visitPeriods:[],visitPeriod:'today',escapeHtmlValue:String
 });
 assert.match(output.innerHTML,/Pages vues automatiques[\s\S]*?<b>17<\/b>/);
-assert.match(output.innerHTML,/<details id="analyticsHistory"/);
+assert.match(output.innerHTML,/<section id="analyticsHistory"/);
+assert.match(output.innerHTML,/Villes principales[\s\S]*?Annecy/);
+assert.match(output.innerHTML,/Dernières visites/);
 assert.match(output.innerHTML,/\/categories\/high-tech\//);

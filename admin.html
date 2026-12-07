@@ -993,7 +993,6 @@ function renderAnalytics(){
   if(!target || !adminAnalytics) return;
 
   const a=adminAnalytics;
-  const historyOpen=$('analyticsHistory')?.open===true;
   const fmt=n=>Number(n||0).toLocaleString('fr-FR');
   const dateFmt=v=>{
     const d=new Date(v);
@@ -1065,8 +1064,8 @@ function renderAnalytics(){
 
   target.innerHTML=`
     ${automaticPanel}
-    <details id="analyticsHistory" ${historyOpen?'open':''}>
-    <summary>Historique des visites avec accord</summary>
+    <section id="analyticsHistory" aria-labelledby="analyticsHistoryTitle">
+    <h3 id="analyticsHistoryTitle">Historique des visites avec localisation</h3>
     <div class="analytics-kpis">
       ${kpi('today','Aujourd’hui',a.today)}
       ${kpi('168','7 derniers jours',a.last7Days)}
@@ -1077,7 +1076,7 @@ function renderAnalytics(){
     <div class="analytics-grid">
       <div class="analytics-panel">
         <h3>📍 Villes principales</h3>
-        <div class="analytics-list">${cityRows||'<div class="muted">Pas encore de données.</div>'}</div>
+        <div class="analytics-list">${cityRows||'<div class="muted">Aucune donnée de localisation disponible.</div>'}</div>
       </div>
       <div class="analytics-panel">
         <h3>🌍 Pays</h3>
@@ -1090,7 +1089,7 @@ function renderAnalytics(){
       <div class="analytics-panel">
         <h3>ℹ️ Fonctionnement</h3>
         <div class="muted" style="line-height:1.6">
-          La localisation est estimée par Cloudflare à partir de la connexion du visiteur. Elle peut être approximative, notamment avec un VPN ou un réseau mobile. L'adresse IP brute n'est pas enregistrée.
+          La localisation concerne les visites enregistrées avec accord. Cloudflare l’estime à partir de la connexion du visiteur. Elle peut être approximative, notamment avec un VPN ou un réseau mobile. L'adresse IP brute n'est pas enregistrée.
         </div>
       </div>
     </div>
@@ -1109,7 +1108,7 @@ function renderAnalytics(){
         </table>
       </div>
     </div>
-    </details>`;
+    </section>`;
 }
 
 let adminUsers=[];
