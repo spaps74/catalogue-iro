@@ -1041,7 +1041,21 @@ function renderAnalytics(){
     </tr>`
   ).join('');
 
+  const automatic = a.automaticPageViews;
+  const automaticPanel = automatic ? `
+    <div class="analytics-panel">
+      <h3>Pages vues automatiques</h3>
+      <div class="analytics-kpis">
+        ${[['Aujourd’hui',automatic.today],['7 derniers jours',automatic.last7Days],['30 derniers jours',automatic.last30Days],['Depuis l’activation',automatic.total]].map(([label,count])=>`
+          <div class="analytics-kpi"><b>${fmt(count)}</b><span>${label}</span></div>`).join('')}
+      </div>
+      <h4>Pages les plus consultées</h4>
+      ${(automatic.pages||[]).map(row=>`<div class="analytics-row"><span>${escapeHtmlValue(row.path)}</span><b>${fmt(row.views)}</b></div>`).join('') || '<p class="muted">Aucune page vue enregistrée.</p>'}
+    </div>
+    <h3>Historique des visites avec accord</h3>`:'';
+
   target.innerHTML=`
+    ${automaticPanel}
     <div class="analytics-kpis">
       ${kpi('today','Aujourd’hui',a.today)}
       ${kpi('168','7 derniers jours',a.last7Days)}
