@@ -563,6 +563,10 @@
     <input id="ordersSearch" type="search" placeholder="Rechercher client, email, ID PayPal, produit..." oninput="renderOrders()">
     <button type="button" onclick="loadOrders()">↻ Actualiser</button>
   </div>
+  <div class="orders-toolbar">
+    <button id="orderTestEmailBtn" type="button" onclick="sendOrderTestEmail()">Envoyer un e-mail test à stephane@spaps.fr</button>
+    <span id="orderTestEmailStatus" role="status"></span>
+  </div>
   <div class="orders-summary" id="ordersSummary"></div>
   <div id="ordersList">Cliquez sur « Mes commandes » pour charger l'historique.</div>
 </div>
@@ -1893,6 +1897,23 @@ function saveOrderProgress(reference,field,input){
     return;
   }
   updateOrderAlert();
+}
+
+async function sendOrderTestEmail(){
+  const button=$('orderTestEmailBtn');
+  const status=$('orderTestEmailStatus');
+  if(button.disabled) return;
+  button.disabled=true;
+  status.textContent='Envoi du test…';
+  try{
+    const result=await req('/admin/orders?action=test-shipping',{method:'POST'});
+    if(!result.ok) throw new Error('Envoi non confirmé.');
+    status.textContent='E-mail test envoyé à stephane@spaps.fr.';
+  }catch(error){
+    status.textContent=error.message;
+  }finally{
+    button.disabled=false;
+  }
 }
 
 async function loadOrders(){
