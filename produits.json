@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Parfum Black Suit",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Paarfums",
+    "genre": "Hommes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "EAU DE TOILETTE BLACK SUIT 75ML. POUR HOMME PAR LE PARFUM DE FRANCE. Black Suit est un parfum boisé-épicé sophistiqué qui incarne l'essence même du gentleman moderne : raffiné, sûr de lui et naturellement charismatique. Il s'ouvre sur une explosion vibrante et vivifiante, où le zeste éclatant d'orange se mêle à la fraîcheur aromatique de la lavande, ponctuée par la pointe piquante du poivre. Cette introduction dynamique donne le ton, à la fois audacieux et élégant, et exhale une élégance intemporelle dès les premières notes.",
+    "photos": [
+      "photos/leparfumdefrance-1796704968377-1.jpg"
+    ],
+    "id": "leparfumdefrance-parfum-black-suit-1796704967445--taille-unique",
+    "variantGroupId": "leparfumdefrance-parfum-black-suit-1796704967445",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:42:50.220Z",
+    "updatedAt": "2026-12-08T04:42:50.220Z"
+  },
+  {
     "nom": "Manteau Zara à carreaux – Fille 13/14 ans – 164 cm – Beige et marron",
     "marque": "Zara",
     "etatProduit": "Seconde main",
