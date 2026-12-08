@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Woman Love - 75ml",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Parfums",
+    "genre": "Femmes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Woman Love, un parfum pour les femmes gourmandes et pleines de vie. Son sillage s'ouvre sur une orange vibrante, dont les notes d'agrumes se mêlent aux notes florales de son cœur, dominé par la violette. À cet univers enchanteur s'ajoutent les senteurs douces et gourmandes du caramel, de la vanille et d'un musc précieux.\n\nSon univers :\nLondres, un jardin au bord de la Tamise, une tasse de thé sucré sous le soleil matinal. Les oiseaux chantent, l'air est doux. Une jeune femme partage cet instant avec son bien-aimé. Doux et floral, son parfum évoque la gourmandise et le plaisir délicat des pâtisseries de notre enfance, savourées sous les arbres en fleurs d'un jardin champêtre. Woman Love concentre en son essence les souvenirs qui nous sont si chers, l'amour de la vie qui enveloppe la femme fatale.\n\nSa pyramide olfactive :\nNote générale : Gourmand / Fruité / Musqué | Note de tête : Orange | Note de cœur : Violette, Notes florales | Note de fond : Caramel, Muscs, Vanille",
+    "photos": [
+      "photos/leparfumdefrance-1796705932304-1.jpg"
+    ],
+    "id": "leparfumdefrance-woman-love-75ml-1796705931404--taille-unique",
+    "variantGroupId": "leparfumdefrance-woman-love-75ml-1796705931404",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:58:53.589Z",
+    "updatedAt": "2026-12-08T04:58:53.589Z"
+  },
+  {
     "nom": "Secret Love - 75ml",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
