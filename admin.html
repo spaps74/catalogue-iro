@@ -1001,8 +1001,8 @@ function renderAnalytics(){
 
   const kpi=(period,label,obj)=>`
     <button type="button" class="analytics-kpi" aria-pressed="${visitPeriod===period}" aria-controls="analyticsRecentVisits" onclick="setVisitPeriod('${period}')">
-      <b>${fmt(obj?.visits)}</b>
-      <span>${escapeHtmlValue(label)} · ${fmt(obj?.uniqueVisitors)} visiteur${Number(obj?.uniqueVisitors||0)>1?'s':''} unique${Number(obj?.uniqueVisitors||0)>1?'s':''}</span>
+      <b>${fmt(obj?.visits)}${a.automaticPageViews?' <small style="font-size:.53em">pages vues</small>':''}</b>
+      <span>${escapeHtmlValue(label)}${obj?.uniqueVisitors==null?'':` · ${fmt(obj.uniqueVisitors)} ${Number(obj.uniqueVisitors)>1?'visiteurs uniques':'visiteur unique'}${a.automaticPageViews?' (estimation)':''}`}</span>
     </button>`;
 
   const topVisits=Math.max(1,...(a.cities||[]).map(x=>Number(x.visits||0)));
@@ -1045,34 +1045,22 @@ function renderAnalytics(){
     </tr>`
   ).join('');
 
-  const automatic = a.automaticPageViews;
-  const automaticPanel = automatic ? `
-    <div class="analytics-panel">
-      <h3>Pages vues automatiques</h3>
-      <div class="analytics-kpis">
-        ${[['Aujourd’hui',automatic.today],['7 derniers jours',automatic.last7Days],['30 derniers jours',automatic.last30Days],['Depuis l’activation',automatic.total]].map(([label,count])=>`
-          <div class="analytics-kpi"><b>${fmt(count)}</b><span>${label}</span></div>`).join('')}
-      </div>
-      ${automatic.uniqueVisitors?`<h4>Visiteurs uniques estimés</h4>
-        <div class="analytics-kpis">
-          ${[['Aujourd’hui',automatic.uniqueVisitors.today],['7 jours calendaires',automatic.uniqueVisitors.last7Days],['30 jours calendaires',automatic.uniqueVisitors.last30Days]].map(([label,count])=>`
-            <div class="analytics-kpi"><b>${count==null?'—':fmt(count)}</b><span>${label}</span></div>`).join('')}
-        </div><p class="muted">Estimation disponible à partir de l’activation du compteur de visiteurs uniques.</p>`:''}
-      <h4>Pages les plus consultées</h4>
-      ${(automatic.pages||[]).map(row=>`<div class="analytics-row"><span>${escapeHtmlValue(row.path)}</span><b>${fmt(row.views)}</b></div>`).join('') || '<p class="muted">Aucune page vue enregistrée.</p>'}
-    </div>`:`<div class="publish-status error">Le Worker ne renvoie pas les compteurs automatiques.</div>`;
+  const automatic=a.automaticPageViews;
+  const counts=(period,legacy)=>automatic?{
+    visits:automatic[period==='all'?'total':period],
+    uniqueVisitors:automatic.uniqueVisitors?.[period]
+  }:legacy;
 
   target.innerHTML=`
-    ${automaticPanel}
-    <section id="analyticsHistory" aria-labelledby="analyticsHistoryTitle">
-    <h3 id="analyticsHistoryTitle">Historique des visites avec localisation</h3>
+    ${automatic?'':'<div class="publish-status error">Le Worker ne renvoie pas les compteurs automatiques.</div>'}
     <div class="analytics-kpis">
-      ${kpi('today','Aujourd’hui',a.today)}
-      ${kpi('168','7 derniers jours',a.last7Days)}
-      ${kpi('720','30 derniers jours',a.last30Days)}
-      ${kpi('all','Depuis le début',a.totals)}
+      ${kpi('today','Aujourd’hui',counts('today',a.today))}
+      ${kpi('168','7 derniers jours',counts('last7Days',a.last7Days))}
+      ${kpi('720','30 derniers jours',counts('last30Days',a.last30Days))}
+      ${kpi('all','Depuis le début',counts('all',a.totals))}
     </div>
 
+    <section id="analyticsHistory" aria-label="Historique des visites avec localisation">
     <div class="analytics-grid">
       <div class="analytics-panel">
         <h3>📍 Villes principales</h3>
