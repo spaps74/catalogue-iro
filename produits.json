@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Illicit Love 75ml",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Parfums",
+    "genre": "Femmes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Famille olfactive : florale ambrée",
+    "photos": [
+      "photos/leparfumdefrance-1796705442584-1.jpg"
+    ],
+    "id": "leparfumdefrance-illicit-love-75ml-1796705442080--taille-unique",
+    "variantGroupId": "leparfumdefrance-illicit-love-75ml-1796705442080",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:50:44.240Z",
+    "updatedAt": "2026-12-08T04:50:44.240Z"
+  },
+  {
     "nom": "Parfum Blue Céleste",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
