@@ -2567,7 +2567,14 @@ function loadSubcategoryRegistry(){
   try{
     const raw=localStorage.getItem(SUBCATEGORY_REGISTRY_KEY);
     const data=raw?JSON.parse(raw):{};
-    return data && typeof data==='object' ? data : {};
+    if(!data || typeof data!=='object' || Array.isArray(data)) return {};
+    for(const [category,values] of Object.entries(data)){
+      if(!Array.isArray(values)) continue;
+      const cleaned=values.filter(value=>String(value).trim().toLowerCase()!=='paarfums');
+      if(cleaned.length!==values.length) data[category]=cleaned;
+    }
+    if(raw && JSON.stringify(data)!==raw) saveSubcategoryRegistry(data);
+    return data;
   }catch(_){
     return {};
   }
