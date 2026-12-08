@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Parfum Blue Céleste",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Paarfums",
+    "genre": "Femmes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Blue Celeste, tendresse estivale sous les arbres fruitiers…\n\nLe parfum parfait pour une femme légère et sensuelle dans la douceur de l'été. La fraîcheur des agrumes, avec ses notes de bergamote et de mandarine, associe avec tendresse aux senteurs poétiques du jasmin et de la rose. Cette poésie s'étend sur de délicates notes boisées d'ambre et de musc voluptueux. Un parfum qui sublime la volupté naturelle d'une femme romantique et admirée.\n\nSa Pyramide Olfactive:\n\nNote générale: Oriental / Vanille | Note de tête: Bergamote, Mandarine | Note de cœur: Jasmin, Rose | Note de fond: Ambre, Musc",
+    "photos": [
+      "photos/leparfumdefrance-1796705174534-1.jpg"
+    ],
+    "id": "leparfumdefrance-parfum-blue-celeste-1796705173617--taille-unique",
+    "variantGroupId": "leparfumdefrance-parfum-blue-celeste-1796705173617",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:46:16.946Z",
+    "updatedAt": "2026-12-08T04:46:16.946Z"
+  },
+  {
     "nom": "Parfum Black Suit",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
