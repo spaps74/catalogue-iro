@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Black Legend  - 75ml",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Parfums",
+    "genre": "Hommes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Famille olfactive : boisée, ambrée et épicée.\n\n\n\nNotes de tête : citron, bergamote.\n\nNotes de cœur : badiane, cèdre.\n\nNotes de fond : ambre, fève tonka.",
+    "photos": [
+      "photos/leparfumdefrance-1796705586475-1.jpg"
+    ],
+    "id": "leparfumdefrance-black-legend-75ml-1796705585358--taille-unique",
+    "variantGroupId": "leparfumdefrance-black-legend-75ml-1796705585358",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:53:07.777Z",
+    "updatedAt": "2026-12-08T04:53:07.777Z"
+  },
+  {
     "nom": "Illicit Love 75ml",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
