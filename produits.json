@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Secret Love - 75ml",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Parfums",
+    "genre": "Femmes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Secrete Love : Extatique, incandescent et rayonnant. Ce parfum féminin est l'essence même de la femme mystérieuse à la sensualité incomparable. Les notes d'agrumes en tête offrent une ouverture incisive, suivies d'une touche de vanille et d'une assise boisée affirmée. Ce parfum frais et oriental possède une présence unique et révèle l'énergie, la vigueur et la puissance féminine, dévoilant une femme déterminée et dynamique, aux sentiments secrets et au regard envoûtant.…",
+    "photos": [
+      "photos/leparfumdefrance-1796705829990-1.jpg"
+    ],
+    "id": "leparfumdefrance-secret-love-75ml-1796705829248--taille-unique",
+    "variantGroupId": "leparfumdefrance-secret-love-75ml-1796705829248",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:57:11.491Z",
+    "updatedAt": "2026-12-08T04:57:11.491Z"
+  },
+  {
     "nom": "Black Suit - 75ml",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
