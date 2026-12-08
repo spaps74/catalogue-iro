@@ -6,7 +6,7 @@
     "miseEnPremierePage": false,
     "masqueDuCatalogue": false,
     "categorie": "Mode, Soins de la personne, Cosmétique",
-    "sousCategorie": "Paarfums",
+    "sousCategorie": "Parfums",
     "genre": "Femmes",
     "prixRetail": 15,
     "prixVente": 5,
@@ -24,7 +24,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-08T04:46:16.946Z",
-    "updatedAt": "2026-12-08T04:46:16.946Z"
+    "updatedAt": "2026-12-08T04:47:11.367Z"
   },
   {
     "nom": "Parfum Black Suit",
