@@ -1,5 +1,32 @@
 [
   {
+    "nom": "Black Suit - 75ml",
+    "marque": "LeParfumdefrance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Parfums",
+    "genre": "Hommes",
+    "prixRetail": 15,
+    "prixVente": 5,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 3,
+    "description": "Black Suit est un parfum boisé-épicé sophistiqué qui incarne l'essence même du gentleman moderne : raffiné, sûr de lui et doté d'un charisme naturel. Il s'ouvre sur une explosion vibrante et vivifiante, où le zeste éclatant d'orange se mêle à la fraîcheur aromatique de la lavande, ponctuée par la pointe piquante du poivre. Cette introduction dynamique donne le ton, à la fois audacieux et raffiné, et exhale une élégance intemporelle dès les premiers instants. En son cœur, le parfum révèle une fragrance raffinée et texturée.…",
+    "photos": [
+      "photos/leparfumdefrance-1796705686669-1.jpg"
+    ],
+    "id": "leparfumdefrance-black-suit-75ml-1796705685119--taille-unique",
+    "variantGroupId": "leparfumdefrance-black-suit-75ml-1796705685119",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-12-08T04:54:48.004Z",
+    "updatedAt": "2026-12-08T04:54:48.004Z"
+  },
+  {
     "nom": "Black Legend  - 75ml",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
