@@ -2882,12 +2882,13 @@
     "marque": "RhinoShield",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Coques Téléphones",
     "genre": "",
     "prixRetail": 45,
     "prixVente": 19,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2904,7 +2905,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-01T17:37:29.582Z",
-    "updatedAt": "2026-12-01T17:37:29.582Z"
+    "updatedAt": "2026-12-12T20:59:22.375Z"
   },
   {
     "nom": "MOFT housse fine et support pour ordinateur jusqu’à 16 pouces – Navy",
