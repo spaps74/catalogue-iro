@@ -5862,12 +5862,13 @@
     "marque": "Gamesir",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Manette",
     "genre": "",
     "prixRetail": 100,
     "prixVente": 49,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -5885,7 +5886,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T05:22:15.312Z",
-    "updatedAt": "2026-11-25T05:22:15.312Z"
+    "updatedAt": "2026-12-20T19:30:59.538Z"
   },
   {
     "nom": "Ceinture de soutien dorsale Freetoo noire avec 7 supports et coussin lombaire 3D",
