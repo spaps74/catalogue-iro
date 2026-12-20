@@ -7261,12 +7261,13 @@
     "marque": "Autres",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Casques Bluetooth",
     "genre": "",
     "prixRetail": 40,
     "prixVente": 11,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -7280,7 +7281,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-24T18:31:19.986Z",
-    "updatedAt": "2026-11-24T18:31:19.986Z"
+    "updatedAt": "2026-12-20T19:36:18.773Z"
   },
   {
     "nom": "Casque vélo mixte Victgoal noir avec lunettes magnétiques et éclairage USB",
