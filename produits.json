@@ -2857,12 +2857,13 @@
     "marque": "Trinordic",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Camping",
     "genre": "",
     "prixRetail": 47,
     "prixVente": 27,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2880,7 +2881,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-01T17:46:46.498Z",
-    "updatedAt": "2026-12-01T18:01:09.418Z"
+    "updatedAt": "2026-12-20T19:39:43.969Z"
   },
   {
     "nom": "RhinoShield Coque SolidX avec MagSafe pour iPhone 17 Pro Max Fixation magnétique renforcée, dépasse les normes militaires, absorption des chocs, coins protégés, fine et légère",
