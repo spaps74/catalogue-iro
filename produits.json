@@ -9441,18 +9441,19 @@
     ]
   },
   {
-    "id": "hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons",
     "nom": "Hikenture Valleur-R : matelas de camping ultraléger 1 personne, 4 saisons",
     "marque": "Hikenture",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Camping",
-    "taille": "",
+    "genre": "",
     "prixRetail": 84.99,
     "prixVente": 31,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
+    "gtin": "",
     "stock": 1,
     "description": "Le matelas de camping Hikenture Valleur-R pour une personne est conçu pour le camping, la randonnée et le bivouac. Compact et ultraléger, ce modèle vert est annoncé pour une utilisation 4 saisons, avec une isolation jusqu’à -4 °C. Il est autogonflant et fourni avec un sac de gonflage. Sans boite",
     "photos": [
@@ -9461,7 +9462,14 @@
       "photos/hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons-1794979503951-3.jpg",
       "photos/hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons-1794979505548-4.jpg",
       "photos/hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons-1794979507262-5.jpg"
-    ]
+    ],
+    "id": "hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons",
+    "variantGroupId": "hikenture-hikenture-valleur-r-matelas-de-camping-ultraleger-1-personne-4-saisons",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2026-11-18T05:25:00.588Z",
+    "updatedAt": "2026-12-20T19:32:53.237Z"
   },
   {
     "id": "miboxer-miboxer-fut036w-controleur-wifi-pour-bande-led-monochrome",
