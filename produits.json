@@ -2713,12 +2713,13 @@
     "marque": "Maxonar",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Accessoires",
     "genre": "",
     "prixRetail": 35,
     "prixVente": 15,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2732,7 +2733,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-04T17:09:28.839Z",
-    "updatedAt": "2026-12-04T17:09:28.839Z"
+    "updatedAt": "2026-12-20T19:36:58.471Z"
   },
   {
     "nom": "Supports muraux et plafond Notiela pour Sonos Era 100 noirs et orientables",
