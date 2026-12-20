@@ -5362,12 +5362,13 @@
     "marque": "Tauri",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Divers",
     "genre": "",
     "prixRetail": 27,
     "prixVente": 12,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -5385,7 +5386,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T06:37:54.815Z",
-    "updatedAt": "2026-11-25T06:37:54.815Z"
+    "updatedAt": "2026-12-20T19:35:02.673Z"
   },
   {
     "nom": "Câble Ugreen USB-C vers DisplayPort 1.4 – 8K à 60 Hz – 2 m",
