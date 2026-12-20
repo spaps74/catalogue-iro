@@ -7050,12 +7050,13 @@
     "marque": "Uvex",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Casques d’équitation",
     "genre": "",
     "prixRetail": 129,
     "prixVente": 61,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -7075,7 +7076,7 @@
     ],
     "taille": "L-XL",
     "createdAt": "2026-11-24T19:33:39.191Z",
-    "updatedAt": "2026-11-24T19:33:39.191Z"
+    "updatedAt": "2026-12-20T19:40:27.440Z"
   },
   {
     "nom": "Casque vélo ILM E3-10L gris L/XL avec visière, LED et cadenas – Neuf",
