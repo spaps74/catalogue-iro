@@ -4027,10 +4027,10 @@
     "genre": "",
     "prixRetail": 30,
     "prixVente": 15,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
-    "stock": 1,
+    "stock": 0,
     "description": "Poignée de porte coulissante de marque Autres, de 24 cm, en coloris noir. Prévue pour les portes de grange, les portes en bois et les armoires. Le modèle présenté associe une barre de tirage cylindrique à une plaque rectangulaire avec prise creuse sur l’autre face. Produit neuf.",
     "photos": [
       "photos/autres-1795603344069-1.jpg",
@@ -4045,7 +4045,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T10:42:31.266Z",
-    "updatedAt": "2026-11-25T10:42:31.266Z"
+    "updatedAt": "2026-12-20T15:07:48.281Z"
   },
   {
     "nom": "Lot de 2 bocaux noirs en céramique 260 ml avec couvercles – Autres",
@@ -9655,10 +9655,10 @@
     "genre": "",
     "prixRetail": 22,
     "prixVente": 11,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
-    "stock": 1,
+    "stock": 0,
     "description": "Raclette de douche avec crochet intégré de la marque Dancemoon, idéale pour suspendre vos serviettes et accessoires directement sur votre paroi.\n\n- Type de produit : Raclette de douche\n- Marque : Dancemoon\n- Modèle : JustHang\n- Couleur : Noir\n- Dimensions : 25 cm\n- Poids : 200 g",
     "photos": [
       "photos/dancemoon-dancemoon-justhang-raclette-douche-avec-crochet-integre-25-cm-noir-1794897859546-1.jpg",
@@ -9671,7 +9671,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-17T06:44:19.546Z",
-    "updatedAt": "2026-11-24T18:29:08.743Z"
+    "updatedAt": "2026-12-20T15:07:48.281Z"
   },
   {
     "id": "jott-jott-seda-doudoune-sans-manches-femme-blue-jeans-xs",
