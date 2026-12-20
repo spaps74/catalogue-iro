@@ -1976,12 +1976,13 @@
     "marque": "Hikenture",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Camping",
     "genre": "",
     "prixRetail": 89.99,
     "prixVente": 45,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -1999,7 +2000,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-05T07:35:48.384Z",
-    "updatedAt": "2026-12-05T07:36:44.382Z"
+    "updatedAt": "2026-12-20T19:32:22.657Z"
   },
   {
     "nom": "Casque vélo adulte mixte kinglead gris avec éclairage, clignotants et télécommande",
