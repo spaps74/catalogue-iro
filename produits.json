@@ -2298,12 +2298,13 @@
     "marque": "Homcoice",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Bricolage",
     "genre": "",
     "prixRetail": 69.99,
     "prixVente": 35,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2321,7 +2322,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-04T20:11:34.370Z",
-    "updatedAt": "2026-12-04T20:11:34.370Z"
+    "updatedAt": "2026-12-20T19:37:50.217Z"
   },
   {
     "nom": "JETech Coque rose pour iPad A16 / 10e gén. avec support 3 volets et porte-Pencil",
