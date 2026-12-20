@@ -5694,12 +5694,13 @@
     "marque": "Autres",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Bricolage",
     "genre": "",
     "prixRetail": 59,
     "prixVente": 25,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -5713,7 +5714,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T05:37:49.270Z",
-    "updatedAt": "2026-11-25T05:37:49.270Z"
+    "updatedAt": "2026-12-20T19:38:38.385Z"
   },
   {
     "nom": "HiiPeak Matelas de camping gonflable bleu avec oreiller et pompe à pied",
