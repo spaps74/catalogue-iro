@@ -2037,12 +2037,13 @@
     "marque": "Petsafe",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Pour nos amis les bêtes",
     "genre": "",
     "prixRetail": 142.99,
     "prixVente": 79,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2059,7 +2060,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-05T07:08:56.002Z",
-    "updatedAt": "2026-12-05T07:08:56.002Z"
+    "updatedAt": "2026-12-20T19:37:31.196Z"
   },
   {
     "nom": "BOOX Note Max Tab X C Étui Coque Protection Magnétique Rabat Polyvalente Support Fonction Réveil/Veille Automatique (Noir)",
