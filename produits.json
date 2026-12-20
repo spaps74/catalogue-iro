@@ -2686,12 +2686,13 @@
     "marque": "Maxonar",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "High-Tech",
     "sousCategorie": "Accessoires",
     "genre": "",
     "prixRetail": 35,
     "prixVente": 15,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -2705,7 +2706,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-04T17:10:36.180Z",
-    "updatedAt": "2026-12-04T17:10:36.180Z"
+    "updatedAt": "2026-12-20T19:36:46.744Z"
   },
   {
     "nom": "Câble de charge Maxonar VR 5m USB 3.0 vers USB C pour Meta Quest 3/Oculus Quest 2 - Noir",
