@@ -9628,6 +9628,7 @@
     "marque": "Dancemoon",
     "etatProduit": "Neuf avec étiquettes",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Accessoires",
     "genre": "",
@@ -9649,7 +9650,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-17T06:44:19.546Z",
-    "updatedAt": "2026-12-20T15:07:48.281Z"
+    "updatedAt": "2026-12-27T22:36:17.705Z"
   },
   {
     "id": "jott-jott-seda-doudoune-sans-manches-femme-blue-jeans-xs",
