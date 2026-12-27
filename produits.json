@@ -3968,12 +3968,13 @@
     "marque": "Autres",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Accessoires",
     "genre": "",
     "prixRetail": 13,
     "prixVente": 7,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -3991,7 +3992,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-25T10:45:48.445Z",
-    "updatedAt": "2026-11-25T10:45:48.445Z"
+    "updatedAt": "2026-12-27T19:11:02.846Z"
   },
   {
     "nom": "Poignée de porte coulissante Autres 24 cm – Noir, pour grange et armoires",
