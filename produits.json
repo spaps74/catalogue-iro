@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Veste de running New Balance Fast Flight – Femme XS",
+    "marque": "New Balance",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": true,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Vestes de sport",
+    "genre": "",
+    "prixRetail": 59,
+    "prixVente": 22,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Superbe veste de sport New Balance, légère et confortable, au design original avec imprimé graphique noir, blanc et gris, rehaussé de finitions jaune orangé.\n\nIdéale pour le running, le fitness, la randonnée ou un look sportswear au quotidien.\n\nCaractéristiques :\n\nMarque : New Balance\n\nModèle : Printed Fast Flight Jacket\n\nTaille : XS femme\n\nCoupe : Relaxed Fit, ample et confortable\n\nComposition : 100 % polyester\n\nFermeture zippée intégrale\n\nDeux poches latérales zippées\n\nCol montant\n\nPoignets élastiqués\n\nLogo NB blanc\n\nRéférence : WJ03216 BM\n\nEAN : 0194768171659\n\nÉtat : neuf avec étiquette.",
+    "photos": [
+      "photos/new-balance-1798570819744-1.jpg",
+      "photos/new-balance-1798570824045-2.jpg",
+      "photos/new-balance-1798570827594-3.jpg"
+    ],
+    "id": "new-balance-veste-de-running-new-balance-fast-flight-femme-xs-1798570805335--taille-xs",
+    "variantGroupId": "new-balance-veste-de-running-new-balance-fast-flight-femme-xs-1798570805335",
+    "variantSize": "XS",
+    "tailles": [
+      "XS"
+    ],
+    "taille": "XS",
+    "createdAt": "2026-12-29T19:00:29.653Z",
+    "updatedAt": "2026-12-29T19:00:29.653Z"
+  },
+  {
     "nom": "Woman Love - 75ml",
     "marque": "LeParfumdefrance",
     "etatProduit": "Neuf avec étiquettes",
