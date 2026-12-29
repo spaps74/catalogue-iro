@@ -1738,12 +1738,13 @@
     "marque": "One Step",
     "etatProduit": "Seconde main",
     "miseEnPremierePage": true,
+    "masqueDuCatalogue": false,
     "categorie": "Mode, Soins de la personne, Cosmétique",
     "sousCategorie": "Pantalons larges",
     "genre": "",
     "prixRetail": 119,
     "prixVente": 59,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -1757,7 +1758,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-12-05T14:03:37.016Z",
-    "updatedAt": "2026-12-05T14:11:49.434Z"
+    "updatedAt": "2026-12-29T19:10:34.200Z"
   },
   {
     "nom": "Cycliste AMBUSH Monogram violet – Taille M",
