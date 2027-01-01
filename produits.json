@@ -7052,12 +7052,13 @@
     "marque": "ILM",
     "etatProduit": "Neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Casques vélo et trottinette",
     "genre": "",
     "prixRetail": 89,
     "prixVente": 45,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
     "stock": 1,
@@ -7077,7 +7078,7 @@
     ],
     "taille": "L-XL",
     "createdAt": "2026-11-24T19:38:02.926Z",
-    "updatedAt": "2026-11-24T19:38:02.926Z"
+    "updatedAt": "2027-01-01T13:52:58.962Z"
   },
   {
     "nom": "Casque vélo VTT ILM adulte mixte rose avec visière et éclairages LED USB",
