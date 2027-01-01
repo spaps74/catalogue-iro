@@ -1,5 +1,36 @@
 [
   {
+    "nom": "Glocusent Lampe de Lecture Cou Rechargeable au Lit, 6 Luminosité 3 Couleurs",
+    "marque": "Glocusent",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Accessoires",
+    "genre": "",
+    "prixRetail": 26,
+    "prixVente": 15,
+    "statut": "Disponible",
+    "sku": "",
+    "gtin": "",
+    "stock": 1,
+    "description": "Lampe de lecture Glocusent, idéale pour lire confortablement sans gêner vos proches.\n- Type d’accessoire : Lampe de lecture\n- Marque : Glocusent\n- Couleur : Vert kaki\n- Fonctionnalités : 3 couleurs (blanc froid, blanc chaud, lumière naturelle), 6 niveaux de luminosité, bras articulés pliables\n- Alimentation : Rechargeable via USB-C et micro-USB\n- Autonomie : Jusqu'à 80 heures\nÉtat neuf",
+    "photos": [
+      "photos/glocusent-1798811545260-1.jpg",
+      "photos/glocusent-1798811547038-2.jpg",
+      "photos/glocusent-1798811548646-3.jpg",
+      "photos/glocusent-1798811550371-4.jpg",
+      "photos/glocusent-1798811551985-5.jpg"
+    ],
+    "id": "glocusent-glocusent-lampe-de-lecture-cou-rechargeable-au-lit-6-luminosite-3-couleurs-1798811541404--taille-unique",
+    "variantGroupId": "glocusent-glocusent-lampe-de-lecture-cou-rechargeable-au-lit-6-luminosite-3-couleurs-1798811541404",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
+    "createdAt": "2027-01-01T13:52:33.581Z",
+    "updatedAt": "2027-01-01T13:52:33.581Z"
+  },
+  {
     "nom": "Veste de running New Balance Fast Flight – Femme XS",
     "marque": "New Balance",
     "etatProduit": "Neuf avec étiquettes",
