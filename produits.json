@@ -6554,10 +6554,10 @@
     "genre": "",
     "prixRetail": 59,
     "prixVente": 30,
-    "statut": "Disponible",
+    "statut": "Vendu",
     "sku": "",
     "gtin": "",
-    "stock": 1,
+    "stock": 0,
     "description": "Manette sans fil Gamesir Cyclone 2 noire, compatible PC, Switch, iOS et Android. Elle dispose de sticks TMR, de gâchettes 2-en-1 à effet Hall et microrupteurs, et d’une fréquence de rapport de 1 000 Hz. Son éclairage RGB souligne les poignées et ses sticks sont disposés de façon asymétrique. Un dock de charge est inclus pour la recharger et la poser entre deux sessions. État : Retour Amazon comme neuf.",
     "photos": [
       "photos/gamesir-1795556013411-1.jpg",
@@ -6572,7 +6572,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2026-11-24T21:33:41.892Z",
-    "updatedAt": "2026-11-24T21:34:26.784Z"
+    "updatedAt": "2027-01-01T16:09:45.740Z"
   },
   {
     "nom": "Support mural Notiela noir inclinable et pivotant pour Sonos Five et Play 5 Gen 2",
