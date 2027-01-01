@@ -7812,17 +7812,16 @@
     "updatedAt": "2026-12-20T19:39:05.641Z"
   },
   {
-    "id": "petsafe-chatiere-magnetique-petsafe-staywell-classic-932sgifd-4-positions",
     "nom": "Chatière magnétique PetSafe Staywell Classic 932sgifd blanche – 4 positions",
     "marque": "PetSafe",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
     "categorie": "Maison, Déco, Animaux",
     "sousCategorie": "Pour nos amis les bêtes",
     "genre": "",
-    "taille": "",
-    "prixRetail": 75,
-    "prixVente": 35,
+    "prixRetail": 49,
+    "prixVente": 25,
     "statut": "Disponible",
     "sku": "B00BN6PX5W",
     "gtin": "5011569008548",
@@ -7833,8 +7832,13 @@
       "photos/petsafe-1795465254512-2.jpg",
       "photos/petsafe-1795465256139-3.jpg"
     ],
+    "id": "petsafe-chatiere-magnetique-petsafe-staywell-classic-932sgifd-4-positions",
+    "variantGroupId": "petsafe-chatiere-magnetique-petsafe-staywell-classic-932sgifd-4-positions",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2026-11-23T18:14:46.095Z",
-    "updatedAt": "2026-11-23T20:20:57.938Z"
+    "updatedAt": "2027-01-01T16:08:22.475Z"
   },
   {
     "id": "victgoal-victgoal-casque-velo-vtt-bleu-metallise-avec-visiere-magnetique-et-feu-led-new",
