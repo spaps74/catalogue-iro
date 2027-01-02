@@ -680,23 +680,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1157",
-    "nom": "Moteur trottinette 36V 350W roue tubeless 60/70-7 pour Xiaomi 4 Pro – 60/70-7",
+    "nom": "Amitor – Roue moteur 36 V 350 W pour trottinette Xiaomi 4 Pro, 60/70-7",
     "marque": "Amitor",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Accessoires moto",
+    "genre": "",
     "prixRetail": 119.99,
     "prixVente": 60,
     "statut": "Disponible",
     "sku": "LPNHe091007368",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Roue moteur Amitor 36 V 350 W pour trottinette Xiaomi 4 Pro. Elle est équipée d’un pneu tubeless de dimension 60/70-7. L’ensemble noir présente un liseré rouge et un câble de raccordement avec connecteurs. Produit neuf.",
     "photos": [
       "photos/upstyle-stock-art-1157-1.jpg"
     ],
+    "id": "upstyle-stock-art-1157",
+    "variantGroupId": "upstyle-stock-art-1157",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:20:14.320Z"
   },
   {
     "id": "upstyle-stock-art-1165",
