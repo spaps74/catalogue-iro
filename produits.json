@@ -634,23 +634,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1153",
-    "nom": "Support trépied Starlink Mini – Universel",
+    "nom": "XMoving – Support trépied universel pour Starlink Mini, noir",
     "marque": "XMoving",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Starlink",
+    "genre": "",
     "prixRetail": 39.99,
     "prixVente": 20,
     "statut": "Disponible",
     "sku": "LPNHK580674424",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Ce support trépied universel XMoving est conçu pour le Starlink Mini. De couleur noire, il présente trois pieds déployables et un mât central pour surélever l’installation. Le produit est neuf.",
     "photos": [
       "photos/upstyle-stock-art-1153-1.jpg"
     ],
+    "id": "upstyle-stock-art-1153",
+    "variantGroupId": "upstyle-stock-art-1153",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:19:11.180Z"
   },
   {
     "id": "upstyle-stock-art-1155",
