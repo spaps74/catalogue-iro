@@ -658,6 +658,11 @@
   <button id="catalogAllBtn" type="button" class="yellow" aria-pressed="true" aria-controls="list" onclick="setCatalogView(false)">Tous les produits</button>
   <button id="catalogImportedBtn" type="button" aria-pressed="false" aria-controls="list" onclick="setCatalogView(true)">Importés de Compta Upstyle Stock</button>
 </div>
+<div id="stockPurchaseImport" class="orders-toolbar hidden">
+  <input id="stockPurchaseFile" type="file" accept=".json,application/json" aria-label="Fichier des prix d’achat UPSTYLE" onchange="previewStockPurchaseImport()">
+  <button id="stockPurchaseSubmit" type="button" class="primary" onclick="applyStockPurchaseImport()" disabled>Enregistrer les prix d’achat</button>
+  <span id="stockPurchaseStatus" class="muted" role="status" aria-live="polite"></span>
+</div>
 <input id="catalogSearch" type="search" placeholder="Rechercher nom, marque, état, catégorie, taille, SKU, statut..." oninput="renderList()" style="margin-bottom:10px">
 <div id="list" class="list">Connectez l'API pour charger les produits.</div>
 
@@ -2290,14 +2295,106 @@ async function connect(){
   }
 }
 let showImportedProducts=false;
+let stockPurchaseImport=[];
+
+function isStockImport(product){
+  return [product.id,product.variantGroupId].some(id=>String(id||'').startsWith('upstyle-stock-'));
+}
 
 function catalogViewProducts(){
-  if(!showImportedProducts) return products;
-  return products.filter(product=>[product.id,product.variantGroupId].some(id=>String(id||'').startsWith('upstyle-stock-art-')));
+  return showImportedProducts ? products.filter(isStockImport) : products;
+}
+
+async function previewStockPurchaseImport(){
+  const input=$('stockPurchaseFile');
+  const status=$('stockPurchaseStatus');
+  const submit=$('stockPurchaseSubmit');
+  const file=input.files[0];
+  stockPurchaseImport=[];
+  submit.disabled=true;
+  status.textContent='';
+  if(!file) return;
+  try{
+    if(!purchasePricesReady) throw new Error('Charge le catalogue et les prix privés avant l’import.');
+    if(file.size>500000) throw new Error('Le fichier dépasse 500 Ko.');
+    const data=JSON.parse(await file.text());
+    if(input.files[0]!==file) return;
+    if(data?.format!=='upstyle-prix-achat-v1' || !Array.isArray(data.prix) || !data.prix.length || data.prix.length>2000){
+      throw new Error('Le fichier de prix UPSTYLE est invalide.');
+    }
+    const current=new Map(products.filter(isStockImport).map(product=>[product.id,product]));
+    const prices=new Map();
+    for(const entry of data.prix){
+      const product=current.get(entry?.id);
+      if(!product || !entry.sku || product.sku!==entry.sku || prices.has(entry.id)){
+        throw new Error('Fiche absente ou référence incohérente : '+String(entry?.id||'inconnue'));
+      }
+      if(!Number.isSafeInteger(entry.centimes) || entry.centimes<0 || entry.centimes>1000000000){
+        throw new Error('Prix invalide pour '+entry.sku);
+      }
+      prices.set(entry.id,entry.centimes);
+    }
+    stockPurchaseImport=[...prices.entries()].filter(([id,cents])=>(
+      purchasePrices[id]==null || Math.round(Number(purchasePrices[id])*100)!==cents
+    ));
+    const changed=stockPurchaseImport.length;
+    status.textContent=changed ? changed+' prix privés à enregistrer.' : 'Tous les prix du fichier sont déjà enregistrés.';
+    submit.disabled=!changed;
+  }catch(error){
+    status.textContent=error.message;
+  }
+}
+
+async function applyStockPurchaseImport(){
+  if(!purchasePricesReady || !stockPurchaseImport.length) return;
+  const input=$('stockPurchaseFile');
+  const submit=$('stockPurchaseSubmit');
+  const status=$('stockPurchaseStatus');
+  input.disabled=true;
+  submit.disabled=true;
+  const byPrice=new Map();
+  for(const [id,cents] of stockPurchaseImport){
+    if(!byPrice.has(cents)) byPrice.set(cents,[]);
+    byPrice.get(cents).push(id);
+  }
+  const batches=[];
+  for(const [cents,ids] of byPrice){
+    for(let start=0;start<ids.length;start+=15){
+      batches.push({price:cents/100,ids:ids.slice(start,start+15)});
+    }
+  }
+  const total=stockPurchaseImport.length;
+  let completed=0;
+  let nextBatch=0;
+  const failed=new Set();
+  status.textContent='Enregistrement des prix privés…';
+  await Promise.all(Array.from({length:4},async()=>{
+    while(nextBatch<batches.length){
+      const batch=batches[nextBatch++];
+      try{
+        await req('/admin/purchase-prices',{
+          method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(batch)
+        });
+        for(const id of batch.ids) purchasePrices[id]=batch.price;
+        completed+=batch.ids.length;
+      }catch{
+        for(const id of batch.ids) failed.add(id);
+      }
+      status.textContent=completed+' / '+total+' prix enregistrés.';
+    }
+  }));
+  stockPurchaseImport=stockPurchaseImport.filter(([id])=>failed.has(id));
+  status.textContent=completed+' / '+total+' prix enregistrés.'+
+    (failed.size ? ' Réessaie pour les '+failed.size+' fiches restantes.' : '');
+  input.disabled=false;
+  submit.disabled=!failed.size;
+  if(!failed.size) input.value='';
+  renderList();
 }
 
 function setCatalogView(imported){
   showImportedProducts=imported;
+  $('stockPurchaseImport').classList.toggle('hidden',!imported);
   for(const [id,selected] of [['catalogAllBtn',!imported],['catalogImportedBtn',imported]]){
     const button=$(id);
     button.classList.toggle('yellow',selected);
@@ -2336,7 +2433,7 @@ function renderList(){
                 ${(p.sousCategorie||p.sous_categorie)?' · Sous-catégorie : '+escapeHtmlValue(p.sousCategorie||p.sous_categorie):''}
                 ${p.genre?' · '+escapeHtmlValue(p.genre):''}
                 · Taille${productSizes(p).length>1?'s':''} ${escapeHtmlValue(productSizes(p).join(' / ')||'—')}
-                · ${Number(p.prixVente||0).toFixed(2)} €
+                · ${isStockImport(p) && p.prixVente==null?'Prix de vente à renseigner':Number(p.prixVente||0).toFixed(2)+' €'}
                 ${purchasePricesReady && purchasePrices[p.id]!=null?' · Achat : '+Number(purchasePrices[p.id]).toFixed(2)+' €':''}
                 · ${escapeHtmlValue(p.statut||'')}
                 ${p.sku?' · SKU '+escapeHtmlValue(p.sku):''}${p.gtin?' · GTIN '+escapeHtmlValue(p.gtin):''}
