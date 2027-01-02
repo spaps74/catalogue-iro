@@ -374,23 +374,31 @@
     "updatedAt": "2027-01-02T12:58:58.319Z"
   },
   {
-    "id": "upstyle-stock-art-1119",
-    "nom": "Câble fibre optique USB-C vers USB-C 10 m 10 Gbps USB 3.2 Gen2 PD 60 W",
+    "nom": "Câble fibre optique FIBBR USB-C vers USB-C 10 m – 10 Gbps, PD 60 W",
     "marque": "FIBBR",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Câbles HDMI et autres",
+    "genre": "",
     "prixRetail": 119.99,
-    "prixVente": 60,
+    "prixVente": 50,
     "statut": "Disponible",
     "sku": "spLC0kmiL1m",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Ce câble fibre optique FIBBR de 10 m relie deux ports USB-C. La norme USB 3.2 Gen2 offre un débit annoncé jusqu’à 10 Gbps. Il prend en charge la technologie Power Delivery jusqu’à 60 W. De couleur noire, il possède des connecteurs à boîtier allongé avec un repérage « DISPLAY » visible sur l’un des embouts.",
     "photos": [
       "photos/upstyle-stock-art-1119-1.jpg"
     ],
+    "id": "upstyle-stock-art-1119",
+    "variantGroupId": "upstyle-stock-art-1119",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:04:08.713Z"
   },
   {
     "id": "upstyle-stock-art-1121",
