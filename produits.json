@@ -840,23 +840,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1177",
     "nom": "Casque TV sans fil 2,4 GHz, portée 30 m, balance gauche/droite, optique/RCA/jack 3,5 mm – Noir",
     "marque": "Daysnew",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Accessoires",
+    "genre": "",
     "prixRetail": 80.5,
-    "prixVente": 40.25,
+    "prixVente": 35,
     "statut": "Disponible",
     "sku": "LPNHe042843772",
+    "gtin": "",
     "stock": 1,
     "description": "",
     "photos": [
       "photos/upstyle-stock-art-1177-1.jpg"
     ],
+    "id": "upstyle-stock-art-1177",
+    "variantGroupId": "upstyle-stock-art-1177",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:21:31.804Z"
   },
   {
     "id": "upstyle-stock-art-1179",
