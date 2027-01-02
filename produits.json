@@ -103,23 +103,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1032",
     "nom": "Anti-ronflement réglable 6 niveaux aide au sommeil avec sangle mini portable – Universel",
     "marque": "Peelanmall",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Soin de la personne",
+    "genre": "",
     "prixRetail": 26.21,
-    "prixVente": 13.11,
+    "prixVente": 13,
     "statut": "Disponible",
     "sku": "LPNHK608846391",
+    "gtin": "",
     "stock": 1,
     "description": "",
     "photos": [
       "photos/upstyle-stock-art-1032-1.jpg"
     ],
+    "id": "upstyle-stock-art-1032",
+    "variantGroupId": "upstyle-stock-art-1032",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T12:52:58.585Z"
   },
   {
     "id": "upstyle-stock-art-1046",
