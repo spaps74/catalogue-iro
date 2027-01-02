@@ -894,23 +894,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1182",
-    "nom": "Brosse lissante vapeur 4-en-1, 3 niveaux de vapeur et picots 3D",
+    "nom": "SHEGLAM – Brosse lissante vapeur 4-en-1 avec picots 3D",
     "marque": "SHEGLAM",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Soin de la personne",
+    "genre": "",
     "prixRetail": 91.19,
-    "prixVente": 45.6,
+    "prixVente": 45,
     "statut": "Disponible",
     "sku": "LPNRP094463369",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cette brosse lissante vapeur 4-en-1 SHEGLAM propose 3 niveaux de vapeur et des picots 3D. Son design rose pâle présente une tête rectangulaire allongée et un réservoir translucide visible. Elle est dotée d’un cordon d’alimentation. La photo présente également un flacon à embout fin, une petite brosse et un gant noir.",
     "photos": [
       "photos/upstyle-stock-art-1182-1.jpg"
     ],
+    "id": "upstyle-stock-art-1182",
+    "variantGroupId": "upstyle-stock-art-1182",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:23:45.087Z"
   },
   {
     "id": "upstyle-stock-art-1184",
