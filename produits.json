@@ -3691,7 +3691,7 @@
     "marque": "Naturehike",
     "etatProduit": "Retour Amazon comme neuf",
     "miseEnPremierePage": false,
-    "masqueDuCatalogue": true,
+    "masqueDuCatalogue": false,
     "categorie": "Loisirs",
     "sousCategorie": "Matelas de camping",
     "genre": "",
@@ -3711,7 +3711,7 @@
     "tailles": [],
     "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T14:47:16.058Z"
+    "updatedAt": "2027-01-02T14:59:30.621Z"
   },
   {
     "id": "upstyle-stock-art-1537",
