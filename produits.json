@@ -1376,23 +1376,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1311",
-    "nom": "Matelas gonflable 2 places 10cm épaisseur avec sac pompe – Bleu",
+    "nom": "Matelas gonflable HIKENTURE 2 places bleu, épaisseur 10 cm avec sac-pompe",
     "marque": "HIKENTURE",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Loisirs",
+    "sousCategorie": "Matelas de camping",
+    "genre": "",
     "prixRetail": 82.9,
-    "prixVente": 41.45,
+    "prixVente": 45,
     "statut": "Disponible",
     "sku": "LPNHK602818879",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Ce matelas gonflable HIKENTURE offre deux places et une épaisseur de 10 cm pour le camping. Son coloris bleu et sa surface à boudins transversaux caractérisent son design. Il est fourni avec un sac-pompe pour le gonflage. État du produit : retour Amazon comme neuf.",
     "photos": [
       "photos/upstyle-stock-art-1311-1.jpg"
     ],
+    "id": "upstyle-stock-art-1311",
+    "variantGroupId": "upstyle-stock-art-1311",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:50:44.451Z"
   },
   {
     "id": "upstyle-stock-art-1318",
