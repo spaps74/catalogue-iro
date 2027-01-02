@@ -38,23 +38,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1009",
-    "nom": "Lampes LED rechargeables dimmables en aluminium sans fil 4400mAh – Noir",
+    "nom": "Lampe de table LED Palmina noire sans fil, rechargeable et dimmable – 4400 mAh",
     "marque": "Palmina",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Décoration",
+    "genre": "",
     "prixRetail": 39.99,
     "prixVente": 20,
     "statut": "Disponible",
     "sku": "LPNHe087031147",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cette lampe de table LED Palmina en aluminium noir fonctionne sans fil et dispose d’une batterie rechargeable de 4400 mAh. Son intensité lumineuse est réglable pour adapter l’éclairage à vos envies. Son design épuré associe une tige fine, une base ronde et un abat-jour circulaire. La lumière dirigée vers le bas crée un éclairage chaleureux sur la surface qui l’accueille.",
     "photos": [
       "photos/upstyle-stock-art-1009-1.jpg"
     ],
+    "id": "upstyle-stock-art-1009",
+    "variantGroupId": "upstyle-stock-art-1009",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T12:52:04.755Z"
   },
   {
     "id": "upstyle-stock-art-1010",
