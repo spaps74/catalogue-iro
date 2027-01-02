@@ -1309,23 +1309,33 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1306",
-    "nom": "Onesie femme Disney Lilo & Stitch à capuche – Bleu S",
+    "nom": "Combinaison onesie mixte Disney Lilo & Stitch bleue à capuche – Taille S",
     "marque": "Disney",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Déguisements",
+    "genre": "Mixte",
     "prixRetail": 41.99,
-    "prixVente": 21,
+    "prixVente": 20,
     "statut": "Disponible",
     "sku": "LPNWE451251216",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cette combinaison onesie mixte Disney Lilo & Stitch est proposée en taille S. Son coloris bleu est contrasté par un empiècement bleu clair sur le devant. La capuche reprend les traits de Stitch avec des oreilles en relief. La coupe couvre les bras et les jambes, avec des poignets et des chevilles resserrés.",
     "photos": [
       "photos/upstyle-stock-art-1306-1.jpg"
     ],
+    "id": "upstyle-stock-art-1306",
+    "variantGroupId": "upstyle-stock-art-1306",
+    "variantSize": "S",
+    "tailles": [
+      "S"
+    ],
+    "taille": "S",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:26:49.780Z"
   },
   {
     "id": "upstyle-stock-art-1308",
