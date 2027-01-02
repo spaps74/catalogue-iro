@@ -1168,23 +1168,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1262",
-    "nom": "Gouttes auto-bronzantes visage & corps sans soleil amplificateur de bronzage formule 2026 - Sans taille",
+    "nom": "WisLeap – Gouttes autobronzantes sans soleil pour le visage et le corps",
     "marque": "WisLeap",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Cosmétiques",
+    "genre": "",
     "prixRetail": 10.07,
-    "prixVente": 5.04,
+    "prixVente": 5,
     "statut": "Disponible",
     "sku": "spYP6Z9b4fj",
+    "gtin": "",
     "stock": 22,
-    "description": "",
+    "description": "Ces gouttes autobronzantes WisLeap sont destinées au visage et au corps pour un bronzage sans soleil. La formule est annoncée comme une version 2026 avec effet amplificateur de bronzage.",
     "photos": [
       "photos/upstyle-stock-art-1262-1.jpg"
     ],
+    "id": "upstyle-stock-art-1262",
+    "variantGroupId": "upstyle-stock-art-1262",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:25:19.033Z"
   },
   {
     "id": "upstyle-stock-art-1293",
