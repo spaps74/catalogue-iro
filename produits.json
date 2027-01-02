@@ -496,23 +496,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1129",
-    "nom": "Adaptateur remorque 13 broches",
+    "nom": "Adaptateur de prise remorque Refein 13 broches noir – Neuf",
     "marque": "Refein",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "",
+    "genre": "",
     "prixRetail": 40.33,
-    "prixVente": 20.17,
+    "prixVente": 20,
     "statut": "Disponible",
     "sku": "LPNHK442009933",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cet adaptateur de prise remorque Refein 13 broches est neuf. Son boîtier noir présente un format coudé et un capot de protection rabattable. Les vues montrent les connecteurs et leurs contacts, ainsi qu’une bague de serrage à l’arrière. Vérifiez la correspondance des prises avec votre installation avant l’achat.",
     "photos": [
       "photos/upstyle-stock-art-1129-1.jpg"
     ],
+    "id": "upstyle-stock-art-1129",
+    "variantGroupId": "upstyle-stock-art-1129",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:16:13.277Z"
   },
   {
     "id": "upstyle-stock-art-1132",
