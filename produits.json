@@ -523,23 +523,31 @@
     "updatedAt": "2027-01-02T13:16:13.277Z"
   },
   {
-    "id": "upstyle-stock-art-1132",
-    "nom": "Hotte extractrice mobile hauteur et inclinaison réglables – Argent",
+    "nom": "Hotte extractrice mobile AMZCHEF argentée, hauteur et inclinaison réglables",
     "marque": "AMZCHEF",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Cuisine",
+    "genre": "",
     "prixRetail": 94.42,
-    "prixVente": 47.21,
+    "prixVente": 45,
     "statut": "Disponible",
     "sku": "LPNHK576988976",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cette hotte extractrice mobile AMZCHEF dispose d’une hauteur et d’une inclinaison réglables. Son design argenté associe une tête aux angles arrondis, une grille noire et un contour orange. Elle repose sur un pied avec une base dotée de commandes. État : retour Amazon comme neuf.",
     "photos": [
       "photos/upstyle-stock-art-1132-1.jpg"
     ],
+    "id": "upstyle-stock-art-1132",
+    "variantGroupId": "upstyle-stock-art-1132",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:17:14.831Z"
   },
   {
     "id": "upstyle-stock-art-1133",
