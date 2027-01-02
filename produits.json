@@ -821,23 +821,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1173",
-    "nom": "Câble diagnostic OBD2 interface USB pour BMW Série 3 – E46/E60",
+    "nom": "Crumye – Câble de diagnostic OBD2 vers USB pour BMW E46/E60",
     "marque": "Crumye",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Câbles HDMI et autres",
+    "genre": "",
     "prixRetail": 29.99,
     "prixVente": 15,
     "statut": "Disponible",
     "sku": "spLciL2MK1O",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Câble de diagnostic Crumye avec interface USB, pour BMW E46/E60 selon la compatibilité indiquée. Il comporte un connecteur OBD2 et une prise USB-A. Sa gaine transparente laisse apparaître le blindage tressé du câble. Produit neuf.",
     "photos": [
       "photos/upstyle-stock-art-1173-1.jpg"
     ],
+    "id": "upstyle-stock-art-1173",
+    "variantGroupId": "upstyle-stock-art-1173",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:22:45.651Z"
   },
   {
     "nom": "Casque TV sans fil 2,4 GHz, portée 30 m, balance gauche/droite, optique/RCA/jack 3,5 mm – Noir",
