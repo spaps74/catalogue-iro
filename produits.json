@@ -130,23 +130,31 @@
     "updatedAt": "2027-01-02T12:54:26.535Z"
   },
   {
-    "id": "upstyle-stock-art-1046",
     "nom": "Bouchons d’oreilles en silicone lavables et réutilisables – 2 tailles",
     "marque": "SUPCEAT",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Mode, Soins de la personne, Cosmétique",
+    "sousCategorie": "Soin de la personne",
+    "genre": "",
     "prixRetail": 20.52,
-    "prixVente": 10.26,
+    "prixVente": 10,
     "statut": "Disponible",
     "sku": "spLD0PIN824",
+    "gtin": "",
     "stock": 3,
     "description": "",
     "photos": [
       "photos/upstyle-stock-art-1046-1.jpg"
     ],
+    "id": "upstyle-stock-art-1046",
+    "variantGroupId": "upstyle-stock-art-1046",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T12:55:03.152Z"
   },
   {
     "id": "upstyle-stock-art-1053",
