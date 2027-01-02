@@ -3687,23 +3687,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1533",
-    "nom": "Double Inflatable Mattress with Pump 200x150x25cm – Portable Camping Bed",
+    "nom": "Matelas gonflable double Naturehike avec pompe 200 × 150 × 25 cm",
     "marque": "Naturehike",
-    "etatProduit": "",
+    "etatProduit": "Retour Amazon comme neuf",
+    "miseEnPremierePage": false,
     "masqueDuCatalogue": true,
-    "categorie": "",
+    "categorie": "Loisirs",
+    "sousCategorie": "Matelas de camping",
+    "genre": "",
     "prixRetail": 89.99,
     "prixVente": 45,
     "statut": "Disponible",
     "sku": "spLc9K470JM",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Ce matelas gonflable double Naturehike avec pompe mesure 200 × 150 × 25 cm et est destiné au camping. Il présente un dessus clair à reliefs et des côtés marron avec le logo de la marque. Un sac de rangement est visible sur la photo pour ce modèle portable. État : retour Amazon comme neuf.",
     "photos": [
       "photos/upstyle-stock-art-1533-1.jpg"
     ],
+    "id": "upstyle-stock-art-1533",
+    "variantGroupId": "upstyle-stock-art-1533",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T14:47:16.058Z"
   },
   {
     "id": "upstyle-stock-art-1537",
