@@ -3584,23 +3584,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1528",
-    "nom": "MagSafe Phone Ring Grip Stand Compatible with MagSafe – Black",
+    "nom": "GripMate – Anneau de maintien et support téléphone noir compatible MagSafe",
     "marque": "GripMate",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "High-Tech",
+    "sousCategorie": "Coques Téléphones",
+    "genre": "",
     "prixRetail": 18.68,
-    "prixVente": 9.34,
+    "prixVente": 10,
     "statut": "Disponible",
     "sku": "spLD12pOlIi",
+    "gtin": "",
     "stock": 1,
-    "description": "",
+    "description": "Cet anneau de maintien GripMate noir est compatible avec MagSafe. Il sert de prise en main et de support pour téléphone. Son design associe un anneau circulaire à une languette articulée. L’inscription GripMate est visible sur le contour de l’anneau.",
     "photos": [
       "photos/upstyle-stock-art-1528-1.jpg"
     ],
+    "id": "upstyle-stock-art-1528",
+    "variantGroupId": "upstyle-stock-art-1528",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T14:37:46.526Z"
   },
   {
     "id": "upstyle-stock-art-1529",
