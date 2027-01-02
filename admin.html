@@ -654,6 +654,10 @@
 
 <div class="box">
 <h2>Articles</h2>
+<div class="orders-toolbar" role="group" aria-label="Catalogue à afficher">
+  <button id="catalogAllBtn" type="button" class="yellow" aria-pressed="true" aria-controls="list" onclick="setCatalogView(false)">Tous les produits</button>
+  <button id="catalogImportedBtn" type="button" aria-pressed="false" aria-controls="list" onclick="setCatalogView(true)">Importés de Compta Upstyle Stock</button>
+</div>
 <input id="catalogSearch" type="search" placeholder="Rechercher nom, marque, état, catégorie, taille, SKU, statut..." oninput="renderList()" style="margin-bottom:10px">
 <div id="list" class="list">Connectez l'API pour charger les produits.</div>
 
@@ -2285,9 +2289,28 @@ async function connect(){
     btn.textContent='Charger le catalogue';
   }
 }
+let showImportedProducts=false;
+
+function catalogViewProducts(){
+  if(!showImportedProducts) return products;
+  return products.filter(product=>[product.id,product.variantGroupId].some(id=>String(id||'').startsWith('upstyle-stock-art-')));
+}
+
+function setCatalogView(imported){
+  showImportedProducts=imported;
+  for(const [id,selected] of [['catalogAllBtn',!imported],['catalogImportedBtn',imported]]){
+    const button=$(id);
+    button.classList.toggle('yellow',selected);
+    button.setAttribute('aria-pressed',String(selected));
+  }
+  $('catalogSearch').value='';
+  renderList();
+  updateProductNavigationButtons();
+}
+
 function renderList(){
   const q=( $('catalogSearch')?.value || '' ).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  const list=products.filter(p=>{
+  const list=catalogViewProducts().filter(p=>{
     if(!q) return true;
     const hay=[
       p.nom,p.marque,p.categorie,productSizes(p).join(' '),p.sku,p.gtin,p.ean,p.upc,p.statut,p.masqueDuCatalogue===true?'Masquée':'',p.description,p.prixVente,p.prixRetail
@@ -2789,7 +2812,8 @@ function updateProductNavigationButtons(){
     return;
   }
 
-  const index=products.findIndex(p=>p.id===editing);
+  const visibleProducts=catalogViewProducts();
+  const index=visibleProducts.findIndex(p=>p.id===editing);
 
   prevBtn.classList.remove('hidden');
   nextBtn.classList.remove('hidden');
@@ -2802,7 +2826,7 @@ function updateProductNavigationButtons(){
     prevBtn.textContent='← Produit précédent';
   }
 
-  if(index<0 || index>=products.length-1){
+  if(index<0 || index>=visibleProducts.length-1){
     nextBtn.disabled=true;
     nextBtn.textContent='Dernier produit';
   }else{
@@ -2815,10 +2839,11 @@ function updateProductNavigationButtons(){
 function editPreviousProduct(){
   if(!editing) return;
 
-  const index=products.findIndex(p=>p.id===editing);
+  const visibleProducts=catalogViewProducts();
+  const index=visibleProducts.findIndex(p=>p.id===editing);
   if(index<=0) return;
 
-  const previous=products[index-1];
+  const previous=visibleProducts[index-1];
   if(!previous) return;
 
   edit(previous.id);
@@ -2834,10 +2859,11 @@ function editPreviousProduct(){
 function editNextProduct(){
   if(!editing) return;
 
-  const index=products.findIndex(p=>p.id===editing);
-  if(index<0 || index>=products.length-1) return;
+  const visibleProducts=catalogViewProducts();
+  const index=visibleProducts.findIndex(p=>p.id===editing);
+  if(index<0 || index>=visibleProducts.length-1) return;
 
-  const next=products[index+1];
+  const next=visibleProducts[index+1];
   if(!next) return;
 
   edit(next.id);
