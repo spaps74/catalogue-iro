@@ -347,23 +347,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1116",
-    "nom": "Canapé gonflable hamac d'air étanche anti-fuite – Vert",
+    "nom": "Canapé gonflable SHENKEY vert – Hamac d’air étanche et anti-fuite",
     "marque": "SHENKEY",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Jardin",
+    "genre": "",
     "prixRetail": 45.98,
-    "prixVente": 22.99,
+    "prixVente": 25,
     "statut": "Disponible",
     "sku": "spLc7l0mN1I",
+    "gtin": "",
     "stock": 3,
-    "description": "",
+    "description": "Ce canapé gonflable SHENKEY de type hamac d’air est proposé en bleu pastel. Sa forme allongée et son dossier surélevé à une extrémité permettent une installation en position semi-allongée. Ce modèle est étanche et anti-fuite. Article neuf avec étiquettes.",
     "photos": [
       "photos/upstyle-stock-art-1116-1.jpg"
     ],
+    "id": "upstyle-stock-art-1116",
+    "variantGroupId": "upstyle-stock-art-1116",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T12:58:58.319Z"
   },
   {
     "id": "upstyle-stock-art-1119",
