@@ -569,23 +569,31 @@
     "updatedAt": "2027-01-02T12:45:13.712Z"
   },
   {
-    "id": "upstyle-stock-art-1138",
-    "nom": "Décoration de table herbe de pampa et fleurs artificielles – Vert",
+    "nom": "Naunauya – Décoration de table pampa et fleurs artificielles, vert",
     "marque": "Naunauya",
-    "etatProduit": "",
-    "masqueDuCatalogue": true,
-    "categorie": "",
+    "etatProduit": "Neuf avec étiquettes",
+    "miseEnPremierePage": false,
+    "masqueDuCatalogue": false,
+    "categorie": "Maison, Déco, Animaux",
+    "sousCategorie": "Décoration",
+    "genre": "",
     "prixRetail": 14.98,
-    "prixVente": 7.49,
+    "prixVente": 8,
     "statut": "Disponible",
     "sku": "spLc7KM1OIP",
+    "gtin": "",
     "stock": 6,
-    "description": "",
+    "description": "Cette décoration de table Naunauya associe herbe de pampa et fleurs artificielles dans des tons verts, beiges et crème. Le bouquet présente un feuillage vert arrondi et des tiges aux épis plumeux pour un ensemble volumineux. Les tiges sont réunies par un lien visible à la base. L’article est neuf avec étiquettes.",
     "photos": [
       "photos/upstyle-stock-art-1138-1.jpg"
     ],
+    "id": "upstyle-stock-art-1138",
+    "variantGroupId": "upstyle-stock-art-1138",
+    "variantSize": "",
+    "tailles": [],
+    "taille": "",
     "createdAt": "2027-01-02T12:45:13.712Z",
-    "updatedAt": "2027-01-02T12:45:13.712Z"
+    "updatedAt": "2027-01-02T13:18:09.321Z"
   },
   {
     "id": "upstyle-stock-art-1144",
